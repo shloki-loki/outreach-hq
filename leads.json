@@ -254577,15 +254577,15 @@
    "key": "usbank|operations manager 1|india",
    "type": "job",
    "company": "U.S. Bank",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "usbank.com",
+   "company_url": "https://www.usbank.com",
    "company_linkedin": "https://www.linkedin.com/company/us-bank",
    "company_note": "",
    "title": "Operations Manager 1",
    "tier": "2 - Product / Program / BD",
    "location": "Chennai, Tamil Nadu, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492959039",
    "source_url": "https://in.linkedin.com/jobs/view/operations-manager-1-at-u-s-bank-4492959039",
@@ -254601,7 +254601,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-21",
    "open": true,
-   "jd": "",
+   "jd": "At U.S. Bancorp India, we’re on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at—all from Day One.\n Job Description\n Provides leadership and governance over specialized servicing functions, ensuring consistent execution, control adherence, and operational stability. This role is accountable for directing staff performance, balancing risk and efficiency, and driving quality outcomes through effective oversight, coaching, and cross‑functional coordination\n Key Responsibilities\n Team Management & Task Allocation – Assign daily work, manage queues, balance workloads, and ensure operational coverage across the team.\n KPI & SLA Management – Monitor productivity, turnaround times, and service levels; drive team performance to achieve operational targets.\n Quality Control & Performance Management – Conduct quality reviews, provide coaching and feedback, and ensure compliance with servicing guidelines.\n Training, Reporting & Issue Resolution – Support employee development, prepare performance reports/MIS, and resolve daily operational hurdles and escalations.\n Basic Qualifications\n Bachelor’s degree or equivalent work experience \n 5 to 7 years experience in operations, or related financial functions\n Preferred Skills/Experience\n Strong experience in Mortgage Default Servicing operations.Hands-on knowledge of Collections & Recovery processes.\n Understanding of Litigation workflows and related servicing activities.\n Exposure to Bankruptcy operations and documentationExperience managing KPI, SLA, Quality, and Compliance metrics.\n Strong people leadership, communication, stakeholder management, and problem-solving skills.\n If there’s anything we can do to accommodate a disability during any portion of the application or hiring process, please refer to our disability accommodations for applicants.\n Posting may be closed earlier due to high volume of applicants.\n This is an U.S. Bancorp India posting. U.S. Bancorp India is a part of the U.S. Bank family.\nSeniority level Not Applicable | Employment type Full-time | Industries Banking",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -254616,8 +254616,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -254627,15 +254627,53 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Operations Manager 1 at U.S. Bank, but asks 5-7 yrs and you have 1.3 yrs.",
+    "fit_notes": "The posting asks for a \"Bachelor's degree or equivalent work experience\" and \"5 to 7 years experience in operations, or related financial functions\". Shlok has about 1.3 years of experience. While his operational experience at Ola Electric aligns broadly with operational leadership, the 5-7 years requirement makes this a strict reject based on his 3-year maximum rule.",
+    "pay_notes": "Pay is not stated in the job posting.",
+    "culture_notes": "Ratings and specific culture flags were not found in the provided evidence.",
+    "hook": "U.S. Bank recently launched the USBDC stablecoin.",
+    "hook_source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXIwdWFJNWlvbHBYRzVfWUFqd0JWeUVnRzMzWmI4dUFrQnJfNDNTYlYzdFRNRFZQTEl6X3N3bmVERTdXZ1JaZk9hMThNTllyNk0xM0RwdWVDRDlWa2piLVVyTXhhMDdOWE55Z2RPQnlxUS1uNGlvMEFtcGM1WUZIcXlLa25BQlM2bGxSUHBQYkFiSWRmNTdUZEE1V3VuRnViSTV3bkIxeHNzMkN2?oc=5",
+    "researched_at": "2026-11-28T22:48:36+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "How U.S. Bank migrated 119 TB from Oracle Exadata to Amazon RDS for Oracle - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN243Qkx5emVyWmRQZno5OFlGZWl0LWdsTmpQRGFDV2I1TlpKZXlRV3pxeEI5NVJoYWR1SV8zd09tNDlOSVAtdk1SbEQzTnl4UHloSTZ4Y0FTYUY4RjBNR0JYcWhsdVVaQS16NTluS1ZaOFlkdGpxNlNoRk9qRUFaZ2M4TFNhQWM0VTYzWXh0bDY3Z3VPT1dJRHRmTU5lYnRNa0M3alhfQ01TT0R2bU9zYjVB?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "U.S. Bank launches USBDC stablecoin - U.S. Bank",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXIwdWFJNWlvbHBYRzVfWUFqd0JWeUVnRzMzWmI4dUFrQnJfNDNTYlYzdFRNRFZQTEl6X3N3bmVERTdXZ1JaZk9hMThNTllyNk0xM0RwdWVDRDlWa2piLVVyTXhhMDdOWE55Z2RPQnlxUS1uNGlvMEFtcGM1WUZIcXlLa25BQlM2bGxSUHBQYkFiSWRmNTdUZEE1V3VuRnViSTV3bkIxeHNzMkN2?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Scoop: Unvetted AI agents are accessing U.S. bank accounts - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnNLdVQzR0wzZWk5Skk4SnFhWmFwM0RLcjJIZFotWm1vRXBWTVRJNnpOUWl4T0p3UnQ4UUNPODVuX1k4OGV1dVdGRWJWWHFXQXZCUFF2dDlUb094Y1c1YXRTUGJwSUNBMlBuN21LNWtWSGwya3JrRFFtTG81WXFURzhhT1l0SXgtTDhMRlZTeHBLQ2tsTGVQV3hrejRUNDQ?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "U.S. Bank risk chief heads to Amex - Banking Dive",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamRUek44SUJWU3dqNkdmWHFZMWx4ZzlEZkJZQS1IX19ScUV1eTQ2c1RsZGVRckRtREhVZ3BYOHVPd0JRQTUta2RxMWdSMk5WRUNrcjJ4NVdqN2syYVVoVGdRdjBCU3owLWJHZThZTV96ellGMjI2SWJ5VEpaQi1LOQ?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "U.S. Bancorp reports third quarter 2026 results - U.S. Bank",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWJyb1g5Z280d1ZCdVNQYzZFRXFXMmdHY3ZGelZnVEVBREowRWdleE9vWklCZUJJWnMwZEJ5RnlPOVZxbzl5Y210RXJ1UUhMWXE2YzQtTnY5S0Q1YU5yTGtiTGJNS2VqVEk3RHo4bFNvVjg0RFRRUVhjaDZvckc2X25TX2hNRUpLdEk2eU5zcjhwRHhxaWo5RHBUVGU0QmNzMUQ1R1RSSlllSndJTjVTMU4tQWdBZk8zSVFHTA?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Inside U.S. Bank's 20-plus debit card designs, from puppies to college pride - U.S. Bank",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUjJwdEx4dEg1SXl1TjE4ZnV5UFBhbTZnRUk3N2Q3c3VWZFdxZW9nZGxIVUdzRWdGTXJVUEFseVJxZkc5bFlwWE1VVzJfX1E1YlJaSjZKcF9QRWRybk9KX0RPeVBxeWNXa1lydXp4WTlBRWpuaTAtZ1FwaTVLYTllb3pFY3JaTEljakVrM05tamlNMGRpaFJvT0IwRGhhQ0RlMnBEdDRCS1preFNiTmZaZXNXbDlzUzVPVEJTdG1SNGRfRlJPYUktaTVxSE9uRGZxeFVQUDBnbUthWnB4dlM4Zg?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -254659,14 +254697,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:48:36+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (The posting asks for 5 to 7 years of experience in operations, which exceeds Shlok's 1.3 years.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:48:36+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting asks for 5 to 7 years of experience in operations, which exceeds Shlok's 1.3 years."
   },
   {
    "id": "L1884",

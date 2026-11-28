@@ -15452,6 +15452,15 @@
    "title": "Diagnosis: Bounces 28 Nov: 7 in one day, two at updraft.com",
    "detail": "Bounces come from the founder-v2 campaign addresses. Check which email grade the bouncing addresses carry (guess vs verified) and pause guess-grade addresses in the campaign if bounce rate passes 5%. Updraft.com is already recorded as a bouncing domain, so both its remaining addresses should be skipped. Shlok decides on the pause.",
    "ref": "I0119"
+  },
+  {
+   "id": "J1718",
+   "at": "2026-11-28T20:11:32+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Reoon quota, Gemini quota and Apify cap all exhausted 28 Nov",
+   "detail": "Writer stopped at 14:27 IST because free Gemini quota is used on all four models. people-finder stopped at 14:24 because Apify spend is $3.55 against a $3.50 cap. send-track recheck hangs at 100s on L0105 because the Reoon verifier quota is used up. research-worker had 6 errors from Gemini 503 at 14:24. These explain why no new drafts or contacts were added today.",
+   "ref": ""
   }
  ]
 }

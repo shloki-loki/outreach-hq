@@ -254727,7 +254727,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Coimbatore, Tamil Nadu, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492536636",
    "source_url": "https://in.linkedin.com/jobs/view/operations-manager-onsite-at-vmax-wellness-4492536636",
@@ -254743,7 +254743,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-27",
    "open": true,
-   "jd": "",
+   "jd": "About The Company\n VMax Wellness is a fast-growing health and wellness company with a mission to empower individuals to live healthier lives. We provide personalized fitness and nutrition plans tailored to unique needs, backed by a passionate team of experts.\nOur goal: impact 1 million lives by addressing lifestyle diseases and promoting long-term well-being.\n Role Overview\n As our Dynamic Operations Manager , you will serve as the engine room of our business, seamlessly bridging the gap between strategic execution and exceptional client experience. You will take complete ownership of the client journey—driving sustained retention and maximizing outcomes for our active partners by embedding rigorous service delivery standards and continuous QA compliance into everyday processes.\nBeyond optimizing workflows and maintaining robust MIS reporting for data-driven decisions, your true impact lies in your leadership: building team capacity, optimizing productivity, and cultivating a high-performance culture.\n Key Responsibilities\n Client Journey & Retention Ownership: Oversee the post-onboarding lifecycle for active partners, ensuring flawless service delivery, proactive problem-solving, and maximum value realization to drive long-term retention. \n Operational Excellence & QA: Establish, monitor, and refine rigorous service delivery standards. Implement continuous Quality Assurance (QA) compliance frameworks to maintain the highest levels of accuracy and compliance. \n Data-Driven Process Management: Design and optimize scalable workflows. Build, maintain, and analyze robust MIS reporting to provide leadership with actionable insights for strategic decision-making. \n Team Leadership & Capacity Building: Lead, mentor, and inspire a growing operations team. Foster a high-performance culture focused on accountability, skill development, and optimal productivity. \n Cross-Functional Synergy: Act as a critical liaison between frontline operations, account management, and product teams to ensure client feedback directly informs our technology roadmap. \n What We Are Looking For\n The Experience: Proven experience in an operations management role, ideally within Healthtech, SaaS, or a high-growth B2B services environment. \n The Mindset: A rare mix of strategic vision and a willingness to roll up your sleeves. You look at a messy process and see an opportunity to automate, document, and streamline. \n Analytical Rigor: Strong proficiency in data analysis and MIS management. You don’t just report numbers; you understand the story behind them. \n People-First Leadership: A track record of managing teams not just through KPIs, but through coaching, empathy, and clear expectation-setting. \n Communication Mastery: Exceptional communication and stakeholder management skills, with the ability to confidently interface with active partners and executive leadership alike. \n What We Offer\n A pivotal role with high visibility and a direct impact on the company’s growth trajectory. \n A collaborative, forward-thinking work culture that values autonomy and innovative thinking. \n Competitive compensation and professional development opportunities. \n Skills: service delivery,compliance,management,operations,leadership\nSeniority level Mid-Senior level | Employment type Full-time | Industries Wellness and Fitness Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -254758,8 +254758,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 35,
+    "total": 43,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -254769,15 +254769,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Operations Manager at VMax Wellness in Coimbatore, asks mid-senior level; outside Bengaluru and pay unknown.",
+    "fit_notes": "The posting asks for \"Proven experience in an operations management role, ideally within Healthtech, SaaS, or a high-growth B2B services environment\" and managing an operations team. Shlok's operations work at Ola Electric like [sop] and [ceo-coo] aligns with process management and optimization, but the role is onsite in Coimbatore, Tamil Nadu, which violates Shlok's location preference of Bengaluru or remote first.",
+    "pay_notes": "Pay is not stated in the job posting, and no evidence or estimates were found for VMax Wellness.",
+    "culture_notes": "No reviews or culture data found for VMax Wellness.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:48:58+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -254801,14 +254811,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:48:58+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 43: rejected (Role is onsite in Coimbatore (outside Bengaluru/remote) and does not meet Shlok's location preference, pay is not stated, and the company is an early-stage wellness firm unlikely to clear the Rs 24.5 LPA fixed pay requirement for 1.3 years of experience.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:48:58+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Role is onsite in Coimbatore (outside Bengaluru/remote) and does not meet Shlok's location preference, pay is not stated, and the company is an early-stage wellness firm unlikely to clear the Rs 24.5 LPA fixed pay requirement for 1.3 years of experience."
   },
   {
    "id": "L1885",

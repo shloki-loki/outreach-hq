@@ -238799,7 +238799,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Lucknow, Uttar Pradesh, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491829654",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-laundry-legend-4491829654",
@@ -238815,23 +238815,23 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Laundry Legend is a fast-growing professional laundry and dry-cleaning brand in India, operating through a network of 60+ franchises across the country. The company delivers high-quality, reliable, and convenient garment care solutions for both individual customers and business clients, using modern equipment and standardized operating procedures. Strict quality control systems ensure consistent service excellence across all locations. Franchise partners benefit from a proven, scalable business model with full setup guidance, training, marketing support, integrated technology systems, and ongoing operational assistance. Laundry Legend focuses on centralized branding, process-driven operations, trusted vendor partnerships, and expanding corporate tie-ups that help drive recurring business.\n Role Description - Business Development Manager (BDM) \n Business Growth: Identify, pursue and convert new business opportunities to drive sustainable revenue growth.\n Lead Generation: Proactively build a pipeline through networking, market research, referrals, outreach and industry connections.\n Client Relationship Management: Build genuine, long-term relationships with clients by understanding their business needs and offering relevant solutions.\n Opportunity Management: Manage the business development cycle end-to-end, from the first conversation and proposal to negotiation and closure.\n Strategic Partnerships: Identify and develop partnerships, collaborations and new channels that strengthen the company's market presence.\n Market Intelligence: Understand market trends, customer expectations and competitor activity to identify emerging opportunities.\n Revenue & Target Ownership: Take ownership of business goals, pipeline development, follow-ups and conversion performance.\n Internal Collaboration: Work closely with internal teams to ensure smooth handovers, client satisfaction and successful execution.\n Market Expansion: Explore new segments, geographies and avenues for business growth.\n What We're Looking For: \n Proven experience in business development, sales, or client acquisition.\n Excellent communication, negotiation, and presentation skills.\n Strong networking and relationship-building abilities.\n A result-oriented mindset with a passion for growth.\n Ability to work independently and thrive in a fast-paced environment.\n Qualifications & Skills \n Bachelor's degree in business, Marketing, Management, or a related field (preferred).\n Proven experience in business development, sales, client acquisition, or a similar role.\n Strong communication, presentation, interpersonal, and negotiation skills.\n Ability to identify business opportunities and convert prospects into long-term clients.\n A proactive, self-driven approach with a strong sense of ownership and accountability.\n Comfortable networking, conducting client meetings, and building professional relationships.\n Strong commercial understanding with the ability to think strategically and act practically.\n Good organizational skills, with the ability to manage multiple leads, priorities, and follow-ups.\n Proficiency in MS Office / CRM tools is an added advantage.\n 📍 Location: Lucknow / Vadodara\n 💰 Salary & Benefits - 3lpa \n 💼 Experience: 2-3 years\n 📩 Interested candidates: Send your resume to ( hr@laundrylegend.in )\nSeniority level Mid-Senior level | Employment type Full-time | Industries Laundry and Drycleaning Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
    "stretch": false,
    "pay": {
-    "stated": null,
-    "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "stated": "3lpa",
+    "min_lpa": 3.0,
+    "max_lpa": 3.0,
+    "basis": "stated",
+    "source": "https://in.linkedin.com/jobs/view/business-development-manager-at-laundry-legend-4491829654",
+    "fit": "Below range (stated)"
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 18,
+    "total": 32,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -238841,15 +238841,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Laundry Legend, asks 2-3 yrs and pays 3 LPA, which misses your Rs 24.5 LPA minimum.",
+    "fit_notes": "The posting asks for: \"Proven experience in business development, sales, or client acquisition\" and \"Experience: 2-3 years\". Shlok has S&OP, inventory, and supply chain execution facts like [sop] and [ceo-coo], but this role pays only 3 LPA (stated in posting) and is located in Lucknow or Vadodara, failing location and pay requirements.",
+    "pay_notes": "Stated as 3 LPA in the posting, which is well below Shlok's Rs 24.5 LPA requirement.",
+    "culture_notes": "No company website or reviews found in web search; operates through a network of 60+ franchises across India.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:41:09+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -238873,14 +238880,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:41:09+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 32: rejected (Pay is 3 LPA, far below Shlok's Rs 24.5 LPA minimum; location is Lucknow/Vadodara (not Bengaluru or remote); and the role is clearly low-paid and junior relative to his target.)"
     }
    ],
-   "updated_at": "2026-11-19T01:14:59+05:30",
+   "updated_at": "2026-11-28T22:41:09+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Pay is 3 LPA, far below Shlok's Rs 24.5 LPA minimum; location is Lucknow/Vadodara (not Bengaluru or remote); and the role is clearly low-paid and junior relative to his target."
   },
   {
    "id": "L1762",

@@ -250211,15 +250211,15 @@
    "key": "lenskartcom|program manager|india",
    "type": "job",
    "company": "Lenskart.com",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "lenskart.com",
+   "company_url": "https://www.lenskart.com",
    "company_linkedin": "https://in.linkedin.com/company/lenskart-com",
    "company_note": "",
    "title": "Program Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Delhi, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491693732",
    "source_url": "https://in.linkedin.com/jobs/view/program-manager-at-lenskart-com-4491693732",
@@ -250235,7 +250235,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-27",
    "open": true,
-   "jd": "",
+   "jd": "Program Manager – Business Operations & Retail Strategy\n Company: Lenskart | Function: Central Operations\n Reports To: GM – Central Operations & Strategy | Location: Gurgaon | Band: Manager\n Role Summary\n Owns business planning and sales strategy for a set of stores across Lenskart's 2,700+ store network. Converts performance data into AOP inputs and sales excellence programs, working closely with regional leaders (ZM/AOM) and tech teams to drive revenue growth and productivity.\n Key Responsibilities\n • Business Planning: Own the store-level business plan — revenue, footfall, conversion, ATV targets. Drive\n structured WBR/MBR reviews with AOMs/ZMs to diagnose performance trends, agree on corrective actions, and ensure consistent follow-through.\n • Sales Strategy & Excellence: Identify what drives sales performance across stores — category mix, staffing\n productivity, merchandising, local demand patterns — and build strategies to close gaps.\n • AOP Planning: Lead ground-up input into the Annual Operating Plan. Translate store and regional trends into realistic, ambitious targets, and track performance against AOP through the year.\n • Program Management: Design and run structured programs (incentive schemes, productivity drives, category\n push programs, staffing/training interventions) tied to sales outcomes. Own program governance — timelines, adoption, impact tracking.\n • Tech Partnership & Product Enablement: Partner with tech and product stakeholders to identify productivity\n bottlenecks and co-build tools/products (dashboards, automation, store-facing apps) that improve store efficiency and decision-making speed.\n • Revenue Enablement: Partner with ZM/AOM leaders to unblock store-level constraints (staffing, merchandising,\n service levels) that hold back revenue. Maintain a region-wise tracker of enablement initiatives and their impact.\n • Long-Term Growth: Bring forward-looking recommendations — new categories, productivity levers, market- specific strategies — beyond the current year's plan.\n What You Bring\n • 2–5 years in business/program management, retail strategy, or sales operations (consulting, e-commerce, or retail background preferred).\n • Strong Excel/Sheets skills; Power BI or SQL is a bonus.\n • Demonstrated ability to convert data into concrete business programs with measurable impact.\n • Experience or strong interest in working with tech/product teams to build productivity-focused solutions.\n • Comfortable driving alignment across regional and cross-functional teams without formal authority.\n Key Stakeholders\n ZMs/AOMs, Central Operations, Circle Heads, Analytics, Finance (AOP), Category & Merchandising, Warehouse\n Team, Tech & Product\nSeniority level Mid-Senior level | Employment type Full-time | Industries Retail, Retail Apparel and Fashion, and Technology, Information and Media",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -250250,8 +250250,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 45,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -250261,15 +250261,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Program Manager at Lenskart in Gurgaon, asks 2-5 yrs; location is outside Bengaluru and pay is unknown.",
+    "fit_notes": "The posting asks for '2–5 years in business/program management, retail strategy, or sales operations (consulting, e-commerce, or retail background preferred).' His Ola Electric S&OP and planning experience ([sop], [ceo-coo]) map to the business planning and program management requirements, but he has only 1.3 years of experience and the role asks for a minimum of 2 years.",
+    "pay_notes": "Pay is not stated in the posting, and no credible salary evidence was found in the search results.",
+    "culture_notes": "Retail operations at Lenskart scaling across 2,700+ stores; no specific culture ratings or employee reviews found in the provided sources.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:45:18+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -250293,14 +250303,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:45:18+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (Location is Gurgaon (not Bengaluru or remote-first), pay is unknown and unlikely to clear Rs 24.5 LPA for a mid-senior retail ops role, and the experience floor asks for 2-5 years while he has 1.3 years.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:45:18+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Location is Gurgaon (not Bengaluru or remote-first), pay is unknown and unlikely to clear Rs 24.5 LPA for a mid-senior retail ops role, and the experience floor asks for 2-5 years while he has 1.3 years."
   },
   {
    "id": "L1851",

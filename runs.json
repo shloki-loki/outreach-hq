@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-26T15:30:00+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
-   "stats": {
-    "sent": 10,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-26T15:46:52+05:30",
    "agent": "lead-scout/scrape",
    "ok": true,
@@ -3386,6 +3376,41 @@
    "ok": true,
    "summary": "outside the sending window; 53 approved email(s) wait for the next run",
    "stats": {}
+  },
+  {
+   "at": "2026-11-28T22:49:19+05:30",
+   "agent": "research-worker",
+   "ok": true,
+   "summary": "27 researched (2 qualified, 25 rejected), 6 closed postings binned, 5 left for a person, 2 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
+   "stats": {
+    "researched": 27,
+    "qualified": 2,
+    "rejected": 25,
+    "binned": 6,
+    "left_for_a_person": 5,
+    "errors": 2,
+    "models": {
+     "research": [
+      "gemini-2.5-flash",
+      "gemini-3.8-flash"
+     ],
+     "judge": [
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite"
+     ],
+     "reader": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash"
+     ]
+    }
+   }
   }
  ]
 }

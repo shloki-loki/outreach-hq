@@ -241784,7 +241784,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Meerut, Uttar Pradesh, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492130618",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-son-of-swaad-4492130618",
@@ -241800,7 +241800,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-28",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Son of Swaad is one of India’s fastest-growing pure vegetarian quick service restaurant (QSR) chains, built around its signature pure soya chaap and an extensive multi-cuisine menu. With 48+ outlets across 22+ cities, the brand offers a proven franchise model and a complete vegetarian dining experience for families, youth, and office-goers. The menu features North Indian favorites, innovative chaap dishes, Chinese selections, snacks, mocktails, and more, catering to diverse tastes. Guided by a philosophy of purity, taste, and operational consistency, Son of Swaad supports aspiring entrepreneurs with structured training, strong brand backing, and established market demand. The company is focused on scalable growth and aims to shape India’s modern pure-food movement.\n Role Description This is a full-time, on-site Business Development Manager role based in Meerut. The Business Development Manager will identify and pursue new franchise and outlet expansion opportunities, build and manage relationships with potential partners, and support deal negotiations. The role includes conducting market research, analyzing local competition and demand, and preparing proposals and presentations for prospective franchisees. The individual will collaborate with operations and marketing teams to ensure smooth onboarding of new partners, alignment with brand standards, and achievement of sales and growth targets. Regular reporting on pipeline status, performance metrics, and regional growth opportunities will be a key part of the day-to-day responsibilities.\n Qualifications \n Candidates should possess business development and sales skills, including lead generation, pipeline management, and deal closing.\n Candidates should possess relationship management and communication skills, including stakeholder engagement, negotiation, and presentation abilities.\n Candidates should possess market research and analytical skills to evaluate locations, competition, consumer trends, and financial viability.\n Candidates should possess planning and organizational skills, including territory management, reporting, and time management.\n Prior experience in F&B, QSR, retail, or franchise development is highly beneficial.\n Bachelor’s degree in Business, Marketing, Hospitality Management, or a related field is preferred.\n Ability to work on-site in Meerut, travel within the region as required, and collaborate effectively with cross-functional teams.\n Strong proficiency in basic office tools (e.g., spreadsheets, presentations) and comfort with CRM or sales tracking systems.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Food and Beverage Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -241815,8 +241815,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 35,
+    "total": 43,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -241826,15 +241826,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Son of Swaad in Meerut, but on-site outside Bengaluru and unstated pay.",
+    "fit_notes": "The posting asks for candidates with 'business development and sales skills, including lead generation, pipeline management, and deal closing' and 'relationship management and communication skills'. It prefers 'Prior experience in F&B, QSR, retail, or franchise development' and a 'Bachelor’s degree in Business, Marketing, Hospitality Management, or a related field'. Shlok has strong quantitative operations and strategy experience at Ola Electric ([sop], [ceo-coo]), but no direct franchise development or QSR sales experience. Furthermore, the role is on-site in Meerut, violating his location preference.",
+    "pay_notes": "Pay is not stated in the job posting.",
+    "culture_notes": "No company website, employee reviews, or culture data found in the search results.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:42:25+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -241858,14 +241865,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:42:25+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 43: rejected (Location is Meerut (not Bengaluru or remote), work mode is on-site, pay is unstated and unlikely to meet Rs 24.5 LPA for a QSR chain franchise role, and it does not use his core operational strategy or analytics skills.)"
     }
    ],
-   "updated_at": "2026-11-19T15:09:24+05:30",
+   "updated_at": "2026-11-28T22:42:25+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Location is Meerut (not Bengaluru or remote), work mode is on-site, pay is unstated and unlikely to meet Rs 24.5 LPA for a QSR chain franchise role, and it does not use his core operational strategy or analytics skills."
   },
   {
    "id": "L1785",

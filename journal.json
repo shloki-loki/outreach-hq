@@ -15461,6 +15461,15 @@
    "title": "Reoon quota, Gemini quota and Apify cap all exhausted 28 Nov",
    "detail": "Writer stopped at 14:27 IST because free Gemini quota is used on all four models. people-finder stopped at 14:24 because Apify spend is $3.55 against a $3.50 cap. send-track recheck hangs at 100s on L0105 because the Reoon verifier quota is used up. research-worker had 6 errors from Gemini 503 at 14:24. These explain why no new drafts or contacts were added today.",
    "ref": ""
+  },
+  {
+   "id": "J1719",
+   "at": "2026-11-28T20:11:34+05:30",
+   "by": "supervisor",
+   "kind": "review",
+   "title": "Daily review 2026-11-28",
+   "detail": "Agents ran: follow-up/track every 20 min through 20:05 IST, send-track/send every 20 min (10 per run, 130 sent today, then the cap of 60 speculative notes reached from 16:28), follow-up/digest 16:44, lead-scout/scrape 15:03 (6529 jobs, 3 new leads), lead-scout 11:31 (0 researched), send-track 11:31 (0 drafted), follow-up 11:56 (6 follow-ups drafted), research-worker 14:24 (23 researched, 0 qualified), people-finder 14:24 (stopped at Apify cap), writer 14:27 (stopped, Gemini free quota used), live-check 13:12, supervisor/check 17:23. GitHub workflows last 15 all succeeded. Did not run: nothing missing within expected windows. Problems today: I0118 send-track no draftable leads (catch-all emails, verifier quota out; diagnosed), I0117 naukri returned no jobs (403; diagnosed), I0119 seven bounces in the day, two at updraft.com (new, diagnosed). 35 older issues remain open, all with remedies, none verified gone today so none resolved. Changes made to system: none. Funnel: 2277 leads, 97 qualified, 931 researched, 896 emails sent (537 cold), 28 applied, 18 people replied, 1 interview, 0 offers. Reply rate 3.4%, bounce rate 4.2%. 94 drafts waiting to approve, 53 approved waiting for the next send window, 1 follow-up due, 1 reply flagged as please do not spam (CtrlB). Verifier credits: Reoon quota exhausted, Apify $3.55 of $3.50 cap used. Needs Shlok: approve the 94 drafts, decide on pausing guess-grade addresses, top up Reoon and Gemini quota or accept the stall.",
+   "ref": ""
   }
  ]
 }

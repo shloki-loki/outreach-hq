@@ -1649,7 +1649,7 @@
    "opened_at": "2026-11-28T11:31:17+05:30",
    "last_seen": "2026-11-28T11:31:17+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "The three leftover leads (L0105 Zamp, L1556 Nat Habit, L0077 Composio) have only catch-all addresses scoring under 80, and the verifier quota is used up so the recheck hangs. Top up or wait for the Reoon quota reset, then rerun find-email --recheck. Otherwise skip these three leads.",
    "resolved_at": null
   },
   {

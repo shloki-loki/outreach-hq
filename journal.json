@@ -15434,6 +15434,15 @@
    "title": "Diagnosis: Source 'naukri' returned no jobs",
    "detail": "Naukri returns 403 to the scraper, same cause as I0012/I0039. The Naukri path will stay empty until it goes through a logged-in browser or Apify. Nothing to fix in code; ignore unless Naukri leads matter.",
    "ref": "I0117"
+  },
+  {
+   "id": "J1716",
+   "at": "2026-11-28T20:11:14+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: send-track 28 Nov: no draftable leads, recheck hangs",
+   "detail": "The three leftover leads (L0105 Zamp, L1556 Nat Habit, L0077 Composio) have only catch-all addresses scoring under 80, and the verifier quota is used up so the recheck hangs. Top up or wait for the Reoon quota reset, then rerun find-email --recheck. Otherwise skip these three leads.",
+   "ref": "I0118"
   }
  ]
 }

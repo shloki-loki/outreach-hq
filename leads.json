@@ -99724,7 +99724,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "nj@listed.fans",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "AI Startup row 554 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -99756,9 +99756,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Nikunj Jain"
+    },
+    {
+     "at": "2026-11-28T19:46:08+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "nj@listed.fans does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-27T16:03:46+05:30",
+   "updated_at": "2026-11-28T19:46:08+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

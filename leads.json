@@ -237570,7 +237570,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Kochi, Kerala, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4490887357",
    "source_url": "https://in.linkedin.com/jobs/view/growth-manager-at-keyvalue-4490887357",
@@ -237586,7 +237586,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-26",
    "open": true,
-   "jd": "",
+   "jd": "We are looking for a Growth Manager to drive business growth for CoFee, our in-house SaaS product that simplifies fee collection and financial management.\n This role sits at the intersection of product, marketing, sales, and business strategy. You will be responsible for analysing the overall growth funnel, identifying business challenges, developing effective solutions, and driving their execution.\n We are looking for someone who can go beyond analysing data and providing recommendations to take ownership of problems, implement solutions, and deliver measurable business outcomes.\n What You Will Do \n Drive growth initiatives across product, marketing, and sales to improve customer acquisition, conversion, retention, and revenue.\n Proactively identify business challenges, growth bottlenecks, and opportunities through data analysis and business understanding.\n Analyse problems, identify root causes, propose effective solutions, and take ownership of their execution and outcomes.\n Develop and implement data-driven growth strategies aligned with business goals.\n Analyse the complete customer journey to identify opportunities for improving lead generation, sales conversion, product adoption, and retention.\n Evaluate marketing campaigns, acquisition channels, costs, and ROI to improve marketing effectiveness.\n Analyse sales performance, pipeline efficiency, and conversion rates to identify gaps and drive improvements.\n Study product usage and customer behaviour to identify opportunities to improve engagement and customer experience.\n Collaborate with marketing, sales, product, and leadership teams to implement solutions and drive business growth.\n Track key growth metrics, build dashboards, and translate data insights into actionable business decisions.\n What Makes You a Great Fit \n 4+ years of experience in Growth Strategy, Growth Analytics, Business Analytics, Revenue Operations, or similar roles.\n Strong analytical and problem-solving skills, with the ability to identify business challenges, understand root causes, and develop practical solutions.\n Proven experience in driving growth initiatives and taking ownership of execution and measurable outcomes.\n Good understanding of marketing analytics, sales funnels, customer acquisition, conversion optimisation, and retention.\n Ability to translate data insights into actionable strategies that improve business performance.\n Proficiency in Excel/Google Sheets, SQL, and data visualisation tools such as Power BI, Tableau, or Looker Studio.\n Familiarity with business and growth metrics such as CAC, LTV, conversion rates, retention, churn, and ROI.\n Strong business acumen, strategic thinking, and decision-making skills.\n Good communication and collaboration skills, with the ability to work effectively across teams.\n Good to Have \n Experience working in B2B SaaS, FinTech, or other technology-driven product companies.\n Familiarity with CRM and analytics tools such as HubSpot, Salesforce, Google Analytics, Mixpanel, or Amplitude.\n Experience with growth experiments, funnel optimisation, and go-to-market strategies.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Software Development",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -237601,8 +237601,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 45,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -237612,15 +237612,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Growth Manager for CoFee at KeyValue, asks 4+ yrs; violates your 3-year maximum rule.",
+    "fit_notes": "The posting asks for '4+ years of experience in Growth Strategy, Growth Analytics, Business Analytics, Revenue Operations, or similar roles', which exceeds Shlok's ~1.3 years of experience. While his data analysis and optimization facts ([sop], [ceo-coo]) show strong analytical capability, the hard experience requirement is a direct mismatch against his rule of rejecting roles requiring more than 3 years minimum.",
+    "pay_notes": "Pay is not stated in the posting.",
+    "culture_notes": "No specific company culture or employee ratings found in the provided evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:40:05+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -237644,14 +237651,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:40:05+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (The posting asks for 4+ years of experience, which exceeds Shlok's 1.3 years and violates his rule.)"
     }
    ],
-   "updated_at": "2026-11-19T01:14:59+05:30",
+   "updated_at": "2026-11-28T22:40:05+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting asks for 4+ years of experience, which exceeds Shlok's 1.3 years and violates his rule."
   },
   {
    "id": "L1752",

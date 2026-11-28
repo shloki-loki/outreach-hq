@@ -237843,7 +237843,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Jaipur, Rajasthan, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491858885",
    "source_url": "https://in.linkedin.com/jobs/view/operations-manager-4491858885",
@@ -237859,7 +237859,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Ridhi Wealth Financial Services Pvt. Ltd. is a growing financial services organization committed to helping clients manage and grow their wealth through tailored advisory and investment solutions. The company focuses on delivering transparent, ethical, and client-centric services across a range of financial products. Ridhi Wealth emphasizes long-term relationships built on trust, clear communication, and sound financial planning. Team members are encouraged to contribute ideas, improve processes, and support the company’s mission of providing reliable financial guidance to individuals and businesses.\n Role Description The Operations Manager is a full-time, on-site role based in Jaipur, responsible for overseeing day-to-day operational activities and ensuring smooth functioning of business processes. This role includes managing workflows, coordinating between advisory, sales, and back-office teams, and monitoring service delivery to clients. The Operations Manager will implement and refine standard operating procedures, track key performance indicators, and address operational bottlenecks to improve efficiency and client experience. The role also involves supervising staff, scheduling and workload allocation, ensuring compliance with internal policies and regulatory requirements, and preparing regular operational reports for management. The Operations Manager will collaborate closely with leadership to support strategic initiatives and operational improvements.\n Qualifications \n Candidates should possess strong operations management and process improvement skills, with experience in organizing workflows and optimizing day-to-day activities.\n Candidates should possess solid analytical and problem-solving abilities, including comfort with data analysis, reporting, and using metrics to drive decisions.\n Candidates should possess effective people management skills, such as team supervision, performance monitoring, and cross-functional coordination.\n Candidates should possess clear written and verbal communication skills, along with stakeholder management and client service orientation.\n Candidates should possess familiarity with financial services or related industries, including basic knowledge of compliance, risk awareness, and regulatory considerations.\n Candidates should possess proficiency with office productivity tools (e.g., spreadsheets, presentations, and CRM or operations software) and strong organizational skills.\n Relevant bachelor’s degree in business, finance, management, or a related field; prior experience in operations or administration is highly preferred.\n Ability to work on-site in Jaipur, manage multiple priorities, and maintain a detail-oriented, accountable, and ethical approach to work.\nSeniority level Mid-Senior level | Employment type Full-time",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -237874,8 +237874,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 25,
+    "total": 37,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -237885,15 +237885,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Operations Manager at Ridhi Wealth Financial Services in Jaipur, onsite; fails location rule (Jaipur vs Bengaluru/remote) and pay is unstated.",
+    "fit_notes": "The posting asks for candidates to \"possess strong operations management and process improvement skills\" and \"familiarity with financial services or related industries\", preferring a \"Relevant bachelor's degree in business, finance, management\". Shlok brings strong operations and process experience from Ola Electric (e.g., [sop], [ceo-coo]), but the role is fully on-site in Jaipur, violating Shlok's strict location rule of Bengaluru or remote-first.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "Ridhi Wealth Financial Services Pvt. Ltd. is a growing financial services organization focused on transparent, ethical, and client-centric services; no employee reviews or glassdoor data found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:40:27+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -237917,14 +237927,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:40:27+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 37: rejected (Location is Jaipur (onsite), failing the Bengaluru or remote-first rule, and the role is outside Shlok's preferred priority areas with pay and experience unstated.)"
     }
    ],
-   "updated_at": "2026-11-19T01:14:59+05:30",
+   "updated_at": "2026-11-28T22:40:27+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Location is Jaipur (onsite), failing the Bengaluru or remote-first rule, and the role is outside Shlok's preferred priority areas with pay and experience unstated."
   },
   {
    "id": "L1754",

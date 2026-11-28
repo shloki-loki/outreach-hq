@@ -238567,7 +238567,7 @@
    "key": "hobfit|business development manager|india",
    "type": "job",
    "company": "Hobfit",
-   "company_domain": "",
+   "company_domain": "hobfit.com",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/hobfit-wellness",
    "company_note": "",
@@ -238575,7 +238575,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Faridabad, Haryana, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491837266",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-hobfit-4491837266",
@@ -238591,7 +238591,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-19",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Hobfit is a tech-enabled health platform that focuses on science-backed, holistic care for women, combining medical support, AI-powered workouts, and habit-based coaching. The company helps users manage weight loss, PCOS, thyroid issues, blood pressure, fatigue, hormonal imbalances, and gynecological concerns through personalized care that integrates medical expertise, movement, and culturally relevant nutrition. Hobfit serves a growing community of over 500,000 users across multiple countries, supported by a network of doctors, dieticians, and certified coaches. Its platform offers AI-driven home workouts, biomarker-based personalization, integrated lab tests, and in-app tools such as period and calorie trackers, alongside strong community support and access to experts.\n Role Description The Business Development Manager will be responsible for driving growth, partnerships, and revenue opportunities for Hobfit’s women’s health platform. This full-time, on-site role based in Faridabad includes identifying and pursuing new business channels, building and managing relationships with healthcare partners, corporates, and other strategic stakeholders, and negotiating win-win agreements. The role involves analyzing market trends, developing go-to-market initiatives, collaborating with product, marketing, and operations teams to align business objectives, and tracking performance against sales and growth targets. The Business Development Manager will also prepare presentations and proposals, maintain an organized pipeline, and represent Hobfit at meetings, events, and industry forums.\n Qualifications \n Strong business development and sales skills, including lead generation, pipeline management, and deal negotiation.\n Proficiency in market research, data analysis, and strategic planning to identify growth opportunities and optimize business performance.\n Excellent communication, presentation, and relationship-building abilities to collaborate effectively with internal teams and external partners.\n Experience in healthtech, digital health, wellness, or related industries is preferred, with an understanding of consumer-facing platforms.\n Bachelor’s degree in Business, Marketing, Healthcare Management, or a related field; MBA or equivalent advanced degree is a plus.\n Demonstrated ability to work in a fast-paced environment, take initiative, and deliver on targets with integrity and accountability.\n Comfort with technology, including CRM tools, productivity software, and online collaboration platforms.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Wellness and Fitness Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -238606,8 +238606,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -238617,15 +238617,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Hobfit in Faridabad, on-site, asks mid-senior level; outside your Bengaluru/remote location rule.",
+    "fit_notes": "The posting asks for \"Strong business development and sales skills, including lead generation, pipeline management, and deal negotiation\" and \"Experience in healthtech, digital health, wellness, or related industries is preferred\". While he has strong data analysis and business skills from his Ola Electric experience (e.g., [sop], [ceo-coo]), the role is physically located in Faridabad, Haryana, violating his location preference of Bengaluru or remote first. Furthermore, pay is not stated.",
+    "pay_notes": "Pay is not stated in the posting.",
+    "culture_notes": "No company culture reviews or ratings found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:40:48+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -238649,14 +238656,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:40:48+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (Role is on-site in Faridabad, Haryana, which violates his location preference (Bengaluru or remote first). Pay is not stated, and the role is outside his target focus areas.)"
     }
    ],
-   "updated_at": "2026-11-19T01:14:59+05:30",
+   "updated_at": "2026-11-28T22:40:48+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Role is on-site in Faridabad, Haryana, which violates his location preference (Bengaluru or remote first). Pay is not stated, and the role is outside his target focus areas."
   },
   {
    "id": "L1760",

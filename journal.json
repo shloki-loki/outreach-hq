@@ -15425,6 +15425,15 @@
    "title": "Bounces 28 Nov: 7 in one day, two at updraft.com",
    "detail": "follow-up/track logged bounces at 11:54 (3), 12:45 (1), 13:05 (1), 14:05 (1), 16:45 (1) and 19:46 (1) on 28 Nov. That is more than 2 in a day. Domain notes show updraft.com (M1109 david@, M1190 matt.millar@, both cold) and listed.fans. Overall bounce rate is 4.2% (38 bounces of 896 sent), under the 5% line, but 130 emails went out today from the founder-v2 campaign at 10 per run, so bounces will keep arriving.",
    "ref": "I0119"
+  },
+  {
+   "id": "J1715",
+   "at": "2026-11-28T20:11:11+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Source 'naukri' returned no jobs",
+   "detail": "Naukri returns 403 to the scraper, same cause as I0012/I0039. The Naukri path will stay empty until it goes through a logged-in browser or Apify. Nothing to fix in code; ignore unless Naukri leads matter.",
+   "ref": "I0117"
   }
  ]
 }

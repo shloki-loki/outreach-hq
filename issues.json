@@ -1635,7 +1635,7 @@
    "opened_at": "2026-11-28T02:03:35+05:30",
    "last_seen": "2026-11-28T15:04:00+05:30",
    "count": 2,
-   "remedy": "",
+   "remedy": "Naukri returns 403 to the scraper, same cause as I0012/I0039. The Naukri path will stay empty until it goes through a logged-in browser or Apify. Nothing to fix in code; ignore unless Naukri leads matter.",
    "resolved_at": null
   },
   {

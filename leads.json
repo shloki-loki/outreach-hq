@@ -82693,9 +82693,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-29T00:25:14+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82764,9 +82765,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Kshitij Chaudhary queued (template)"
+    },
+    {
+     "at": "2026-11-29T00:25:14+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T00:05:20+05:30",
+   "updated_at": "2026-11-29T00:25:14+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

@@ -15443,6 +15443,15 @@
    "title": "Diagnosis: send-track 28 Nov: no draftable leads, recheck hangs",
    "detail": "The three leftover leads (L0105 Zamp, L1556 Nat Habit, L0077 Composio) have only catch-all addresses scoring under 80, and the verifier quota is used up so the recheck hangs. Top up or wait for the Reoon quota reset, then rerun find-email --recheck. Otherwise skip these three leads.",
    "ref": "I0118"
+  },
+  {
+   "id": "J1717",
+   "at": "2026-11-28T20:11:28+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Bounces 28 Nov: 7 in one day, two at updraft.com",
+   "detail": "Bounces come from the founder-v2 campaign addresses. Check which email grade the bouncing addresses carry (guess vs verified) and pause guess-grade addresses in the campaign if bounce rate passes 5%. Updraft.com is already recorded as a bouncing domain, so both its remaining addresses should be skipped. Shlok decides on the pause.",
+   "ref": "I0119"
   }
  ]
 }

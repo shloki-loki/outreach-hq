@@ -1663,7 +1663,7 @@
    "opened_at": "2026-11-28T20:11:08+05:30",
    "last_seen": "2026-11-28T20:11:08+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Bounces come from the founder-v2 campaign addresses. Check which email grade the bouncing addresses carry (guess vs verified) and pause guess-grade addresses in the campaign if bounce rate passes 5%. Updraft.com is already recorded as a bouncing domain, so both its remaining addresses should be skipped. Shlok decides on the pause.",
    "resolved_at": null
   }
  ],

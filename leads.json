@@ -241543,15 +241543,15 @@
    "key": "woktowalk|area operations manager|india",
    "type": "job",
    "company": "Wok To Walk India",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "woktowalk.com",
+   "company_url": "https://woktowalk.com",
    "company_linkedin": "https://in.linkedin.com/company/woktowalkindia",
    "company_note": "",
    "title": "Area Operations Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Delhi, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491393077",
    "source_url": "https://in.linkedin.com/jobs/view/area-operations-manager-at-wok-to-walk-india-4491393077",
@@ -241567,7 +241567,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-26",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Wok To Walk is the number one wok kitchen chain in Europe, with more than 190 outlets worldwide and a strong international franchise presence. Founded in Amsterdam in 2004, the brand has grown consistently through its unique fast-casual concept and proven operating system. Wok To Walk focuses on serving quick, fresh, and healthy food, prepared to order and customized to individual preferences. The experience is centered on guest satisfaction, emphasizing flavor, speed, and quality in a vibrant, urban setting. Wok To Walk India is managed by the India Head Office, driving growth and operations across the country.\n Role Description The Area Operations Manager will oversee day-to-day operations across multiple Wok To Walk outlets in Delhi, India, ensuring consistent execution of brand standards and operational procedures. This full-time, on-site role is responsible for monitoring outlet performance, managing store-level teams, and driving sales, profitability, and customer satisfaction. The role includes conducting regular store visits, reviewing operational metrics, implementing process improvements, and ensuring adherence to food safety, hygiene, and quality guidelines. The Area Operations Manager will collaborate with the Head Office on staffing, training, inventory control, and marketing initiatives, while supporting franchise partners or store managers with problem-solving and performance coaching. The role also involves handling escalated customer issues and ensuring a smooth, efficient operation aligned with company values and goals.\n Qualifications \n Strong multi-unit operations management experience in QSR, fast-casual, or restaurant chains, including oversight of daily store performance and compliance.\n Skills in team leadership, staff scheduling, coaching, and performance management, with the ability to build engaged, high-performing outlet teams.\n Experience in inventory management, cost control, and basic financial analysis (P&L review, sales targets, cost optimization).\n Knowledge of food safety, hygiene standards, and quality assurance processes relevant to restaurant operations.\n Excellent communication and interpersonal skills, with the ability to work effectively with store managers, franchise partners, and central office teams.\n Strong problem-solving, decision-making, and organizational skills, with attention to detail and a focus on operational efficiency.\n Comfort with using POS systems and basic digital tools for reporting, scheduling, and performance tracking.\n Bachelor’s degree in Hospitality Management, Business Administration, or a related field is preferred; prior experience in an area or regional manager role is a strong advantage.\n Willingness to be on-site, travel frequently between outlets within Delhi, and work flexible hours as needed, including weekends and peak periods.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Food and Beverage Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -241582,8 +241582,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 35,
+    "total": 43,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -241593,15 +241593,31 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Area Operations Manager at Wok To Walk India in Delhi, but located outside Bengaluru and lacks pay evidence.",
+    "fit_notes": "The posting asks for 'Strong multi-unit operations management experience in QSR, fast-casual, or restaurant chains' and 'Experience in inventory management, cost control, and basic financial analysis'. While his inventory and S&OP work ([sop], [ceo-coo]) map to inventory control, he lacks QSR/restaurant experience and the role is based in Delhi, outside his Bengaluru/remote preference.",
+    "pay_notes": "Pay not stated in the posting; no evidence found in web search.",
+    "culture_notes": "Headcount, ratings, and culture flags were not found in the evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:42:18+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Het populaire Wok to Walk opent eerste échte restaurant en dit wil je er eten - FavorFlav.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTmk3SUtnVWZfaUVnZW5FYTEwcEtSUWR3cTl3TFNVaVZYVTlLWV9OSnNFbWs4VkRJVWE3Umh4WkV2VGdSYk9SMEwtZVF2T3N5UmltTkxkTVJheXpPbDJkMjNHOTZFQnpCYUxCZk5sVjA3empUT3hiSW15OWVIREZ0MUdjSHdZZFZERFdNT0x1cllRX2NiNlEzLU40ZDltOE84THZ3dTgxMFp0d0w0cHRSLWJITlE?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -241625,14 +241641,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:42:18+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 43: rejected (Role is located in Delhi (Shlok wants Bengaluru or remote), pays below the Rs 24.5 LPA threshold for QSR multi-unit operations at this level, and requires restaurant/QSR experience he does not have.)"
     }
    ],
-   "updated_at": "2026-11-19T15:09:24+05:30",
+   "updated_at": "2026-11-28T22:42:18+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Role is located in Delhi (Shlok wants Bengaluru or remote), pays below the Rs 24.5 LPA threshold for QSR multi-unit operations at this level, and requires restaurant/QSR experience he does not have."
   },
   {
    "id": "L1783",

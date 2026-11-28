@@ -251618,7 +251618,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Ahmedabad, Gujarat, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492552814",
    "source_url": "https://in.linkedin.com/jobs/view/associate-product-manager-systems-thinking-at-jetbro-4492552814",
@@ -251634,7 +251634,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-26",
    "open": true,
-   "jd": "",
+   "jd": "Company Overview\n Jetbro is a technology consulting and systems integration firm. We build reliable, scalable digital systems for organizations where technology is central to operations. Our clients range from Fortune 500 companies to high-growth startups across India, Australia and Canada. \n Our 50-member team works across custom product development, enterprise applications and infrastructure-led digital transformation. That spans systems integration, business process automation, cloud, data and applied AI, for industries including FMCG, supply chain, energy, healthcare and education. \n Our philosophy is simple: build systems that work quietly, predictably and under pressure. We value clarity over complexity and reliability over noise. Function over flash. Always. \n Every engagement starts with understanding how the business actually runs. Process Docs , our in-house method, takes a project from raw site notes to observations, process maps, PRDs, screen specs and a signed-off scope. That way the tech team builds exactly what the business needs. \nAbout the Role\n In this role, you turn how a business works into a precise blueprint a tech team can build from. We call this systems thinking: seeing a business as connected parts (people, operations, rules, data and handoffs) and designing how they should work together. The role sits close to a product manager, but starts earlier and goes deeper: on the operations floor. \n You will sit with operators, managers and finance teams, capture what really happens, and map it as a process. Then you will design the better version: the data it needs, the rules it must enforce, the screens people use, and what happens when something fails. Your output is the PRD, BRD and screen specs our engineers implement. \n You will do this work with AI as your main tool. Our Process Docs method runs inside Claude Code, and you will use it daily to capture, structure, review and refine documentation. \n This role suits someone early in their career who wants to learn how real businesses run and how good software is designed for them. \nKey Responsibilities\n Observe and capture. Visit client sites, shadow work and interview people. Record each activity's inputs, outputs, people, timing and problems, including the workarounds and exceptions nobody mentions at first. \n Map processes. Turn observations into step-by-step flows with every handoff, decision point and exception path named. A new employee should be able to follow your map on day one. \n Analyze and decide. Compare options, dig into the hard parts of a problem, and help settle the tech stack and implementation approach before design begins. \n Write PRDs and BRDs. Translate processes into requirements with IDs, business rules, data entities and acceptance criteria. Design the improved process, not a digital copy of the old one. \n Specify screens. For each screen, define entry points, layout, data shown, actions, validations, and empty, loading, error and restricted states. \n Design for correctness. Define the source of truth for each balance and status. Spell out how the system handles concurrent users, duplicate requests, partial fulfilment, cancellations and integration failures. \n Write the scope. Produce a self-contained scope document clients can read and sign off without opening anything else. \n Review and close gaps. Audit documentation for completeness, consistency and depth. Turn every gap into a specific question someone can answer. \n Stay with the build. Answer engineers' questions, review shipped work against acceptance criteria, and keep the PRD in step with what was built. \n Requirements\nMandatory Requirements\n 0–2 years of work experience. Freshers with strong projects (in intern roles) are welcome. \n A degree in engineering, computer science or business, or equivalent proof of ability. We care more about how you think than what you studied. \n Strong critical thinking. You break a problem into parts, test assumptions, and spot what doesn't add up. \n You think beyond the obvious. You look past the process as described to the exceptions, workarounds and knock-on effects behind it. \n You ask sharp questions. In a room with a client, you ask the questions that reveal how the business really works: \"Who decides that?\", \"Why is it done this way?\", \"What happens when this fails?\" \n Strong communication, written and spoken. You can describe a process so someone who wasn't there understands it, and explain a design to a client and an engineer alike. \n Curiosity to learn, by nature. When something is outside your territory, you dive in with confidence and interest rather than waiting to be taught. \n Comfort reasoning about state and rules. Given \"available = on-hand − held − reserved\", you can trace balances through a sequence of actions without error. \n Basic software building ability. You can build and run a small application with persistent storage, using any stack you can defend. \n Hands-on use of AI coding tools, ideally Claude Code. You can direct an AI, check its output, and reject a wrong recommendation. \n Ability to read API contracts, sequence flows and acceptance criteria. \n Willingness to travel to client sites and spend time on factory floors, warehouses and offices. \n Good to Have\n Experience as an Associate Product Manager, or on a team building digital products. This is the strongest signal we look for. An internship in such a role counts. \n Exposure to operations domains: procurement, inventory, warehousing, sales order management, logistics or finance. \n An internship or project with a consulting, ERP or operations team. \n Familiarity with ERPs or low-code platforms such as SAP, Tally, Zoho, Odoo or Mendix, and how they integrate with custom systems. \n Understanding of transactions, idempotency, concurrency and audit trails in business software. \n Working knowledge of data modelling: entities, relationships, keys and constraints. You can sketch a schema for orders, stock and dispatches. \n Experience writing PRDs, user stories, wireframes or test cases. \n Comfort with Markdown, Git and diagram tools. \n Hindi, Gujarati or another regional language, for conversations on client sites. \n What we care about\n Reality over assumption. We document what actually happens, not what the SOP says. Workarounds and edge cases matter more than the happy path. \n Honest gaps. \"I don't know yet\" written down beats a confident guess. We mark unknowns and turn them into answerable questions. \n Specifics, not adjectives. \"3–5 minutes per batch\" beats \"takes some time\". Name the person, the system, the number. \n Failure is part of the design. A good spec says what happens when the network drops, the request repeats, or two people act at once. \n Accountability for AI output. AI makes us fast. You own every line it helps you produce, and you verify it. \n Builds, not decks. Our work is done when an engineer can build from it without guessing. \n About You\n You are at the start of your career and hungry to learn how businesses really work. You ask \"how many?\", \"how often?\" and \"what happens when it breaks?\" without being prompted. \n You enjoy untangling messy systems. You like both the conversation with a warehouse supervisor and the precision of a data model. You notice when two documents disagree on a number, and you fix it. \n You are curious by nature. A new industry, a new tool or an unfamiliar problem excites you more than it worries you, and you pick things up fast. \n You write clearly and briefly. You use AI tools well and are honest about what they got wrong. You would rather ship a spec that holds up under questioning than one that looks polished. \nBenefits\nBenefits\n This role is a strong first step toward a career in product management, consulting, tech sales or technology more broadly. \n Range of experience. You will talk to many clients across industries, and help design and build the systems they run on. Few early-career roles offer this breadth. \n Exposure to top-tie…",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -251649,8 +251649,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 45,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -251660,15 +251660,27 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Associate Product Manager at Jetbro in Ahmedabad, asks 0-2 yrs; your S&OP and supply chain execution work maps to it, but location and unstated pay block it.",
+    "fit_notes": "The posting asks for \"0–2 years of work experience\" and a degree in engineering or equivalent, plus comfort reasoning about state and rules (e.g., inventory balances), basic software building ability, and hands-on use of AI coding tools like Claude Code. Shlok's background matches the operational and systems rigor requested: he owned S&OP production planning and finished goods inventory ([sop], [ceo-coo]), implemented SAP MRP from scratch ([mrp]), and built a Flask REST API ([idekho]). However, the role requires being based in Ahmedabad (onsite/travel to client sites) and does not state pay, which fails his location and compensation criteria.",
+    "pay_notes": "Pay is not stated in the posting, and no external salary benchmarks or evidence exist for Jetbro.",
+    "culture_notes": "No company reviews, Glassdoor ratings, or funding news found for Jetbro; it operates as a 50-member technology consulting and systems integration firm.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:46:51+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo",
+     "mrp",
+     "idekho"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -251692,14 +251704,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:46:51+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (Location is Ahmedabad, Gujarat, which is outside Bengaluru and not remote-first, and pay is unstated with no evidence it clears his Rs 24.5 LPA floor for an early-career APM role at a small systems integration firm.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:46:51+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Location is Ahmedabad, Gujarat, which is outside Bengaluru and not remote-first, and pay is unstated with no evidence it clears his Rs 24.5 LPA floor for an early-career APM role at a small systems integration firm."
   },
   {
    "id": "L1861",

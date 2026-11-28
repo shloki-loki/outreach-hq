@@ -251200,15 +251200,15 @@
    "key": "shipwaybyunicommerce|associate product manager|india",
    "type": "job",
    "company": "Shipway by Unicommerce",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "shipway.in",
+   "company_url": "https://www.shipway.in",
    "company_linkedin": "https://in.linkedin.com/company/shipway",
    "company_note": "",
    "title": "Associate Product Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Gurugram, Haryana, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4491918571",
    "source_url": "https://in.linkedin.com/jobs/view/associate-product-manager-at-shipway-by-unicommerce-4491918571",
@@ -251224,7 +251224,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-27",
    "open": true,
-   "jd": "",
+   "jd": "Associate Product Manager (APM) – Shipway \n Location: Gurugram\n Experience: 2–4 Years\n Function: Product Management\n About Shipway \n Shipway is a technology-driven shipping and logistics platform that helps e-commerce businesses streamline their shipping operations. From courier aggregation and intelligent courier allocation to shipment tracking, NDR management, returns automation and post-order customer experience, Shipway simplifies the complexities of e-commerce logistics.\n We are building solutions that help businesses improve delivery efficiency, reduce operational costs and create seamless post-purchase experiences for their customers.\n Role Overview \n We are looking for a driven and analytical Associate Product Manager to join the Shipway Product team. The role involves working closely with engineering, design, business and operations teams to build, improve and scale product capabilities.\n The ideal candidate should have strong problem-solving abilities, a data-driven mindset and the ability to translate complex business problems into simple, scalable product solutions. We are particularly interested in candidates who are curious about AI and emerging technologies and can identify opportunities to build smarter, more automated product experiences.\n Key Responsibilities \n Product Ownership: Own specific product features and modules end-to-end, from problem discovery and requirement gathering to development, launch and performance tracking.\n Problem Solving: Understand customer pain points, identify product gaps and translate business requirements into actionable product solutions.\n Product Execution: Work closely with engineering and design teams to define product requirements, write PRDs, create user stories and manage product development roadmaps.\n Data & Analytics: Use product metrics, SQL and analytical tools to track feature performance, identify trends and drive data-backed product decisions.\n Customer Insights: Engage with internal stakeholders, customers and business teams to understand user behaviour and continuously improve product experience.\n Cross-functional Collaboration: Coordinate with engineering, sales, customer success and operations teams to ensure successful\nSeniority level Associate | Employment type Full-time | Industries Technology, Information and Internet",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -251239,8 +251239,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 45,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -251250,15 +251250,24 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Associate Product Manager at Shipway, asks 2-4 yrs; your APM experience is limited to an internship.",
+    "fit_notes": "The posting asks for 'Experience: 2–4 Years' and an Associate Product Manager to work with engineering, design, business, and operations. Shlok's product experience is limited to a technical product internship [idekho], while his primary full-time experience is in S&OP and supply chain [sop, mrp]. Furthermore, he has only ~1.3 years of experience against the 2-year minimum.",
+    "pay_notes": "Pay not stated in posting.",
+    "culture_notes": "No company culture ratings or employee reviews found in search evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:46:07+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "idekho"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -251282,14 +251291,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:46:07+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (The posting asks for 2-4 years of experience, and Shlok has ~1.3 years, falling short of the 2-year minimum requirement.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:46:07+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting asks for 2-4 years of experience, and Shlok has ~1.3 years, falling short of the 2-year minimum requirement."
   },
   {
    "id": "L1858",

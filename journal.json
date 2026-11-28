@@ -15803,6 +15803,15 @@
    "title": "Ran",
    "detail": "6334 jobs read, 156 passed rules, 2 new leads",
    "ref": ""
+  },
+  {
+   "id": "J1757",
+   "at": "2026-11-29T00:46:08+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "Source 'wellfound' returned no jobs",
+   "detail": "wellfound: Apify spend this month is $5.00; one more run (up to $0.30) would pass the $3.50 cap",
+   "ref": "I0120"
   }
  ]
 }

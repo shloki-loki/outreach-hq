@@ -15416,6 +15416,15 @@
    "title": "Ran",
    "detail": "sent 0, failed 0. daily cap of 60 speculative notes reached",
    "ref": ""
+  },
+  {
+   "id": "J1714",
+   "at": "2026-11-28T20:11:08+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Bounces 28 Nov: 7 in one day, two at updraft.com",
+   "detail": "follow-up/track logged bounces at 11:54 (3), 12:45 (1), 13:05 (1), 14:05 (1), 16:45 (1) and 19:46 (1) on 28 Nov. That is more than 2 in a day. Domain notes show updraft.com (M1109 david@, M1190 matt.millar@, both cold) and listed.fans. Overall bounce rate is 4.2% (38 bounces of 896 sent), under the 5% line, but 130 emails went out today from the founder-v2 campaign at 10 per run, so bounces will keep arriving.",
+   "ref": "I0119"
   }
  ]
 }

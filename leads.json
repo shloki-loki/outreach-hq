@@ -250325,15 +250325,15 @@
    "key": "cognizant|program manager|india",
    "type": "job",
    "company": "Cognizant",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "cognizant.com",
+   "company_url": "https://www.cognizant.com",
    "company_linkedin": "https://www.linkedin.com/company/cognizant",
    "company_note": "",
    "title": "Program Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Chennai, Tamil Nadu, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4484843116",
    "source_url": "https://in.linkedin.com/jobs/view/program-manager-at-cognizant-4484843116",
@@ -250369,8 +250369,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -250380,15 +250380,55 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Program Manager at Cognizant; asks 12 to 16 years of experience, making it a severe mismatch for your 1.3 years.",
+    "fit_notes": "The posting asks for 'between twelve and sixteen years in technology driven environments delivering complex enterprise scale initiatives'. Shlok has about 1.3 years of experience. While he has relevant supply chain and operational background like SAP MRP implementation ([mrp]) and process order management exposure, the experience gap is insurmountable.",
+    "pay_notes": "Pay was not stated in the job posting.",
+    "culture_notes": "Headcount, ratings, and specific culture flags were not found in the provided evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-28T22:45:32+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Cognizant Reports Third Quarter 2026 Results - Cognizant Technology Solutions",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFFuNWlMck55NzF4WXI1cERDWmplYXZZcGNaaXo4SGhra1pfWjh5YkpYemoyOXZPOWhXelBJeWgxV3JEdFVVWWpSX2xpVGkwX2pYaFlnWDduM3VwLU56VTM5S2lGajRfUUc5RTVLaXktLW82SVA3RXFOdUV0TkpZOVNuOXJmZEI5VjFCU09aR3hwbzFibzUtUjBWV0RWWmI0ZE5DanpyZ3hKQzFIR3ZkaF9PSXJOMl92TTBaNmY3TWlGOVVVSnlj?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "Cognizant cuts Project Leap cost estimate to $180–250 million; headcount rises - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU21tYzNXMk5LenVFTXhaZGZPNFRtR0tCMG9UQWs2eXNsTi1mVjFsbWpyX3VIbVltdl9VMVcyVDhRc0dEc2xwMmxkLWZINDJSTDNSV3JqRFNtOWpYSzRUendYRUgtMDM2UlVkbGhlUE5XaDBZTmQyUDhYenFIWXRReUlEeFlSeUtsdlRzRG9Ddmw5LTltRGRDMmc3ckJaQzFDLXpDbGVqWXdrNUg3WDZCTDRwM2Eyb3NYdm5TWENqSjZPdFRxNkJnaFhYekxRY0pWSkVmNtIB2wFBVV95cUxPSkg5RnBudWtKT2w4V05UcVFKemhURTQ5SHJIMmpvb0NTMjE5SHZqV3J0NzlZay1qbTd6d1Q2TUJBZlpaZHhwempERHNueDRjOEljXzJKZFl5NEZfdDNnc0JWWGhJSkZKRDg5TnUwblpSb2I2RlhwdEZxaVNqRUxCY0FGOUMxSE45bFdtc0Z3SkZLeEtXYVpUOHQybjFCQnRMYTBkX1BhU0Q4YndUeGZpaHJFelNGeEhFUzlyWk9JWGNKeTBWVTdwZmE3QkxuVTVuTWZKbU9pbnRHWmM?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "How Microsoft AI is helping Cognizant scale Delivery Excellence across 10,000 projects - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUUwS1QtbFNPUXJJWDdSVTU5c2pza3FVNFJwdUhva2FWdHVxWUNVQXlVUkxTSXlfcmtIcEdzUnR1a05jTDZ6TlRTanpsNHRFUFpkVVh5OVoyR2ZPczVZSnJ4STR0MnNEUTNOYTMtTnhSSUFpbWNYNHFyNHNQUTZsMVFNaTB5NmJQS1R4VUVtSTlBYVJiTExhWGNHZ2w1alVTb01fcEJJbVowV21KblFsWlctOHhqem1TVmxjalRCZzYtRXZacDBjWW1FV3d5VkE?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Cognizant in talks to take over parts of S&P Global's Capital IQ operations - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjdUa2pFdEh1NTNJLUtvS3FES3VQUE1xcVctRVZUbEd0T1pBdXBIR1lKeF9RUmwzeEhTR3lwYktyME1zSE1KdFZIZUl0MGlyS3JLRXlsc2NqSTdXd05WdElTVy1pTHBtZ1ZWLWIzQjdrQWdwNnRuY1FWOHdFZzdTdHlaQ19BYW1feVl5WFFOc3JBU0JTNTllME4yeHdHOWFJWXpURHhBTUlVMy1xRE01TWZNdXoyMTJwd2hET1JOUzZIb2QyRWROdFZnLTNEd1ZjT19lNDZ0Q29xTGVP0gHiAUFVX3lxTE1jYXRhN1p3a2lPZ3V1bGZGekZtSjFYalk0U3FRZHViX1pqMEgxaGYzVXZsLUlXdGwzTkZDWnFpdklWVHhubHNxbEF0Wll4SXUyUnR3TS1MQ0VXYXBfMnNDUlJOX3lwOHN0YUd5NGFSWm95V2I3VzFoT3pZVjF2M2drUHFZU1ZvVThHSWYxTzY3TndHay1hVktCWU55SlVrS291WG1McnhWQnA4RUxUdGNsLUZFSURodl9NQUFnX05pa0x1NVJvbzVEVkZWbnF0MjUwYndrd1dhc2pmSjlMZTZjUmc?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Cognizant in talks to take over parts of S&P Global's Capital IQ operations, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWxlZTVjNXVZT0FNeGlwRmhwRFJveGR3ZEc2aFZSamJMRVc4VG4xZ3hqX3JtVW1iV1VPOHBuV2lPaEhlMzI5cWFuTW5YdUEzakJJWU5KMmtDWWRtUVk4QkNTQnpydThoaTE2bTVuOC1wX2RLbU5COEpINDRLak90X29mZ013QzI2dmJvMENhcFJtdnl1a2I0Q25WYW0yWk5QUnR3ZDJHOFBzelF4TGdUNlZ6RWllYzYzbDdVdzhPZlQ?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Cognizant splits 68,000 staff into Claude, OpenAI and Gemini units - Channel Dive",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUY2ZGRza09MalY3bjVUUkFaSTNfaDJZcmhxSFhtOWJFX0NudExIVTB6MlFmQjQxMmJFcUU1OG50VE1sblVldklfbmhmbHRFQnA4d2VlQmJMZXpRdlhOLWZkR1hYWDNIUk5KaGxRZGtjZHVXdWpiMlpzcWVvaDFPOXRvXzNmNjhMTlUxQlNQWDlYOEF2b2hyYzBJTzJ2VU5XZ2FhX1ZmVm4?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "mrp"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -250412,14 +250452,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-28T22:45:32+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (The posting explicitly requires 12 to 16 years of experience as a program manager, far exceeding Shlok's 1.3 years.)"
     }
    ],
-   "updated_at": "2026-11-21T01:04:22+05:30",
+   "updated_at": "2026-11-28T22:45:32+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting explicitly requires 12 to 16 years of experience as a program manager, far exceeding Shlok's 1.3 years."
   },
   {
    "id": "L1852",

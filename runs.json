@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T17:09:14+05:30",
-   "agent": "follow-up/digest",
-   "ok": true,
-   "summary": "Outreach HQ 27 Nov: 2 replies, 157 to approve, 8 follow-ups due",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T17:13:29+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3425,6 +3418,13 @@
     "sent": 0,
     "failed": 0
    }
+  },
+  {
+   "at": "2026-11-29T20:12:23+05:30",
+   "agent": "supervisor",
+   "ok": true,
+   "summary": "38 open issues (1 new, 2 diagnosed today), 0 fixed, reply rate 3.0%, bounce rate 5.2%",
+   "stats": {}
   }
  ]
 }

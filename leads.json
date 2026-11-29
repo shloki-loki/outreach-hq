@@ -301430,7 +301430,7 @@
    "key": "credresolve|entrepreneur in residence|india",
    "type": "job",
    "company": "CredResolve",
-   "company_domain": "",
+   "company_domain": "credresolve.com",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/credresolve",
    "company_note": "",
@@ -301507,10 +301507,10 @@
      "title": "Co-founder, CredResolve",
      "role_type": "founder",
      "linkedin_url": "",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "balaji@credresolve.com",
+     "email_status": "catch-all",
+     "email_source": "pattern first on a catch-all domain",
+     "confidence": 55,
      "why": "Co-founder per funding coverage (startuptalky, entrackr); EIR works directly with founders per JD",
      "found_at": "2026-11-29T09:28:35+05:30"
     },
@@ -301520,10 +301520,10 @@
      "title": "Co-founder, CredResolve",
      "role_type": "founder",
      "linkedin_url": "",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "vijay@credresolve.com",
+     "email_status": "catch-all",
+     "email_source": "pattern first on a catch-all domain",
+     "confidence": 55,
      "why": "Co-founder per funding coverage",
      "found_at": "2026-11-29T09:28:40+05:30"
     }
@@ -301559,9 +301559,21 @@
      "actor": "email-finder",
      "event": "contact_added",
      "detail": "Vijay Kumar (founder)"
+    },
+    {
+     "at": "2026-11-29T09:29:02+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Balaji Koustubha: balaji@credresolve.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-11-29T09:29:02+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Vijay Kumar: vijay@credresolve.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-11-29T09:28:40+05:30",
+   "updated_at": "2026-11-29T09:29:02+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:36:30+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",

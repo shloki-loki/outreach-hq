@@ -304379,9 +304379,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 69: qualified"
+    },
+    {
+     "at": "2026-11-29T22:51:46+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 68 -> 78"
     }
    ],
-   "updated_at": "2026-11-29T13:27:14+05:30",
+   "updated_at": "2026-11-29T22:51:46+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -304399,6 +304405,29 @@
     "job_url": "https://www.linkedin.com/jobs/view/4493891895/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:51:46+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 78,
+    "base_score": 68,
+    "missing": [
+     "machine learning",
+     "communication",
+     "ambiguity",
+     "should possess",
+     "developers financial",
+     "financial institutions",
+     "management skills",
+     "estate",
+     "proptech"
+    ],
+    "changes": 1,
+    "pages": 1,
+    "pdf": "resumes/L2269.pdf",
+    "notes": [],
+    "headline": "Business Development | Stakeholder Management | Market Research"
    }
   },
   {

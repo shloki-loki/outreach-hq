@@ -16847,6 +16847,15 @@
    "title": "No follow-up when the first email had a problem",
    "detail": "Shlok, 29 Nov: follow-ups must not go if the mail had problems. A follow-up is now blocked when the first email to that address bounced, got a delay notice, failed or never finished sending, came back with an error, or got an automatic reply that is not a plain out-of-office (for example an ATS 'thank you for your interest', 'no longer with the company', 'please email X instead'). A plain out-of-office still waits 3 more days. Checked in the tracker, the follow-up queue, drafting and at send time. Past cases: career-tree.in (ATS auto-reply) got 2 follow-ups and simbian.ai (out-of-office) got 1. None of the 24 follow-ups queued now are affected. PR 23.",
    "ref": "098c09cd"
+  },
+  {
+   "id": "J1873",
+   "at": "2026-11-29T18:45:14+05:30",
+   "by": "follow-up/track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "0 replies, 0 bounces, 1 follow-ups due",
+   "ref": ""
   }
  ]
 }

@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T04:52:08+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T05:07:14+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3425,6 +3418,16 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 1
+   }
+  },
+  {
+   "at": "2026-11-29T14:25:26+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
+   "stats": {
+    "sent": 0,
+    "failed": 0
    }
   }
  ]

@@ -258728,15 +258728,15 @@
    "key": "yesbank|program manager|india",
    "type": "job",
    "company": "YES BANK",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "yesbank.in",
+   "company_url": "https://www.yesbank.in",
    "company_linkedin": "https://in.linkedin.com/company/yes-bank",
    "company_note": "",
    "title": "Program Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Mumbai Metropolitan Region",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4493203951",
    "source_url": "https://in.linkedin.com/jobs/view/program-manager-at-yes-bank-4493203951",
@@ -258757,7 +258757,7 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-27",
    "open": true,
-   "jd": "",
+   "jd": "The role holder is responsible for identifying and managing various business strategy initiatives across Banking Functions including P&L enhancement opportunities, process improvement areas, large scale transformation and driving business outcomes.\n Liabilities growth strategy: Medium-term deposit strategy covering CASA / TD mix, customer / segment opportunities, franchise economics and sustainable balance growth\n Assets strategic priorities: Asset-product / segment growth strategy; portfolio mix, economics and high-value strategic themes with business sponsors.\n Franchise performance insights: Deposit flow / mix, channel productivity, customer acquisition, retention and competitiveness diagnostics with actionable proposals\n Strategic program execution: Cross-functional initiatives with Retail, Distribution, Products, Digital and Operations; milestones, blockers and validated outcomes.\n Propositions, alliances & innovation: New propositions and channel / ecosystem opportunities; business cases, feasibility and recommendation quality.\n Enterprise strategy: Competitive / sector intelligence, strategic thematic deep-dives and high-quality insight-to-action recommendations\n Digital strategy & emerging technology: Digital / AI use-case identification, opportunity sizing, business case development and operating-model assessment \n Cross-bank priority programs: PMO / strategic execution support on designated enterprise-wide programs, with benefits, risks and dependencies tracked.\n MD & CEO strategic decision support: Rapid, decision-ready analyses; research-backed recommendations and special projects.\n Business performance & insights: P&L / balance-sheet reviews, growth and profitability diagnostics, productivity analysis and strategic interventions\nSeniority level Not Applicable | Employment type Full-time | Industries Banking",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -258772,8 +258772,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 45,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -258783,15 +258783,56 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Program Manager at Yes Bank in Mumbai; asks strategy and transformation, but based in Mumbai and pay is unstated.",
+    "fit_notes": "The posting asks for someone to handle 'business strategy initiatives across Banking Functions including P&L enhancement opportunities, process improvement areas, large scale transformation'. Shlok has strong operational strategy experience at Ola Electric running S&OP planning and production [sop, msl], but the location is Mumbai Metropolitan Region, which fails his location preference (Bengaluru or remote first). Furthermore, no pay is stated.",
+    "pay_notes": "Pay not stated in posting.",
+    "culture_notes": "Company quality and culture flagged with severe issues including an ED search in a loan fraud case [S2] and Supreme Court rulings on AT-1 bonds [S1, S4].",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T13:34:21+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "India's top court voids Yes Bank's $880 million AT-1 bond write-off - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzFfQ2pjUjd1eUVySlhZZlFrZHNJaWdTako1Qmp0UWZuUFhxSHBhVEdNeXVJWGZvR1k1Nm1vdlBtVnFUZm1PNHRHUm8ySHdySFY0T3hMX2dwVnhRNXBMT3NEeTQtTlRfNVMtbURneUNhRmRibU9vRjE0MGQwZl9DZV85UERLTGpJZFdqZTI2SUYwRjJQZmU4a0E3NXo1Y2F1c1Utc0NfNzFZSFVOYk1R?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "ED conducts searches at 17 locations in YES Bank loan fraud case - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOUFyMXpCcVhfc1djQ29SQldyMF9BSzhCT1V4UGY0cnh5V25JN0E3MlJXS0k5NHlfVU9odUlUZ3A1bmwtQlkyc0pxY3k2ME8zX3ZEbUtHX0FiZm93TXdXaDBzaUpGOWh2Yy0zeXpIOVN3RHRIOE13RDdvN3djMmpWRDhmY1l3a1lUdlNlbV9vT2JXcXZn?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Yes Bank makes an important announcement with regards to its AT-1 bonds; Here's what it said - CNBC TV18 - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmNPZ3VjVmc1aTdjeV9lZ2FIUG1WMi1vaUd4YUlYZXNRS3d6ZjlRQ0VtRUpGZkJGeXZ2aEkxWUR1akQtb3NKLVFUWFNpbUhES3p5andWd25vRlBFNHZoWndzY2pXaWoyMWtqV3BLYmJ5Yno0RTVKYW1YRndDUkdBS3JsTVVGREV5aHktZEpacU94Tldfa1dGTGVoRTgwS2NPVS03Z21YZ1FkTUdFQUw1RXdfanNFZw?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Yes Bank AT1 bond verdict: 60 lakh retail shareholders face ₹8,415-crore bill - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGNTNV9FZU1TaUx2a3NxZGdDdUdhUUdnSmRfSTFKNXZzOGdtT05kTzdxRzBnMVlFdUdZUldhdEhNOEp5LVNPbWIxcXpYTlVsa2kxd2s1dXFOamxoOGl1LWNHR0xvXzdHNk5YUHFLdUt5U0s5V2tpbmNEZzViT0RsclpZZmE5UUU2MTZQNEN3MVBfOFpYekRHSERWMzBqRVMweGhOMDE1RWpYUWYyMmFxSHYyVnQtbXRSeEVMWkNMcWl2TVJCNDFv0gHOAUFVX3lxTE9xZGVFTnVNal9vbFFQSjZlX0tvbG42Tmo5b3FPTjg1c2ZpcU1xM0tXaWliTmt1Vl92YmMtTVc4R1k3SFVDbzJCWTktVE40MTFjZ0hVMHNybFZfb3JMeXJhNV8yNVdIdTdmWXpxV21HbnNMNnhUVXo4NFNHaGxUR2gwTlNvb0tJSE9nOE45THpqRmZtTV8xd0xNSkVfQUJTRG9NQllCX215cEVIM1JZVVhNdDJELUdrYWstVl9vQXZjM1dnRWRWQVVmaWpzVkpR?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "India's Yes Bank bondholders press for compliance with top court's AT-1 order - ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeHZSRS1vZ2pFODVzVl90ZnJuTHJFQkQwWFdnU1RVTHYwNVpzakNoeHBqRTBPc19nRmctRzNveXBXZXpZUUhCS0E3c1lCMWRlVUtkMHl1RW4xVDBNakJ3YkdfWl9LM1AyZzVOYjF5N3VvSHozajVoUHNzYXVDeVFIWUVNQzBtZkZUUUtsaW5wVUdKTmdxMFlhUU5QdkNLM1Qzcm5POXpoNnc3RGpvYmU1aUlTbkdtRkplVS1zQl95c1lTc3BQOG5RYUtWTjJtMkpvMkJDQkMtQXhlWU5abUlVUTFXZlBCenfSAewBQVVfeXFMTUZObl9VM3JhajZFMVR6SHpSQ1pabkRNcWhlRlRoMlltdU9QWUxPVmRDbVlBZ3c2ZklYdDRWZHI5SUZTWUFaZUZCWHF6dWQ3eENhdC1oYnJlR3NaVFVmQXpwMEVEcFY3UnJJYVhPZUZBLU9kUWQtSWdXcmxzT2hZTUE2WnNLN19GR1RJczRDWG54NjVQYWVXb1R1X1VXVWFmRlJ3U1ZoUWNaYUZpTkdsT3NsQjFEb0p1dEp6UzJQWVEwemZCNDQyR0tPNW44Vkp0YTd1TXhIN3lOUEF3QzVOLVJNcFZwYmxaUDhEMGo?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Yes Bank Returns To Bond Market After 2020 AT1 Write-Off - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkYtVFRHQ2RyM2RlNXA0cHZGQmN1SUZOSmdnX2RtX1BidVVBZjVBUEVRRjVsN1ZQcGRjb19hMGZfRVR1OUl4cjNscUhrZXpsWnV2U1dWZU9CU09GSjRKWW1ncXowbThXV1F0UFNaYjVIVEVkSXAtdDBQYmhkOUxqbXB0eDA4TzZyczlpOXlVakNhUmN0bVJKdzJaTXZCdVVQajhuMQ?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -258815,14 +258856,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T13:34:21+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (Role is located in Mumbai Metropolitan Region, violating Shlok's location preference (Bengaluru or remote first), and the company is facing significant legal and fraud controversies.)"
     }
    ],
-   "updated_at": "2026-11-21T14:22:18+05:30",
+   "updated_at": "2026-11-29T13:34:21+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Role is located in Mumbai Metropolitan Region, violating Shlok's location preference (Bengaluru or remote first), and the company is facing significant legal and fraud controversies."
   },
   {
    "id": "L1903",

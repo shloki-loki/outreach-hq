@@ -238100,15 +238100,45 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 67: qualified"
+    },
+    {
+     "at": "2026-11-29T22:52:15+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 62 -> 62"
     }
    ],
-   "updated_at": "2026-11-29T22:48:31+05:30",
+   "updated_at": "2026-11-29T22:52:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "resume": {
+    "made_at": "2026-11-29T22:52:15+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 62,
+    "base_score": 62,
+    "missing": [
+     "product management",
+     "requirements gathering",
+     "powerpoint",
+     "communication",
+     "ownership",
+     "ambiguity",
+     "consumer brands",
+     "messaging channels",
+     "release note",
+     "feature"
+    ],
+    "changes": 1,
+    "pages": 1,
+    "pdf": "resumes/L1734.pdf",
+    "notes": [],
+    "headline": "Program Management | Market Research | Process Improvement"
+   }
   },
   {
    "id": "L1735",

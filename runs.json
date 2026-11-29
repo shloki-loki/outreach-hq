@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T05:36:19+05:30",
-   "agent": "follow-up/track",
-   "ok": false,
-   "summary": "inbox scan failed: TimeoutError: The read operation timed out",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T05:45:15+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3434,6 +3427,31 @@
    "stats": {
     "sent": 0,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-29T15:04:32+05:30",
+   "agent": "lead-scout/scrape",
+   "ok": true,
+   "summary": "6301 jobs read, 150 passed rules, 4 new leads",
+   "stats": {
+    "fetched": 6301,
+    "passed_rules": 150,
+    "new": 4,
+    "updated": 9,
+    "closed": 0,
+    "by_source": {
+     "alerts": 40,
+     "greenhouse": 3703,
+     "lever": 120,
+     "ashby": 2026,
+     "linkedin": 109,
+     "instahyre": 217,
+     "yc": 93,
+     "naukri": 0,
+     "wellfound": 0,
+     "hiringcafe": 0
+    }
    }
   }
  ]

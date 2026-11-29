@@ -83682,9 +83682,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Mansi Gupta queued (template)"
+    },
+    {
+     "at": "2026-11-29T11:59:33+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Mansi Gupta"
     }
    ],
-   "updated_at": "2026-11-29T00:05:20+05:30",
+   "updated_at": "2026-11-29T11:59:33+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

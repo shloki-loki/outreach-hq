@@ -16082,6 +16082,15 @@
    "title": "Run failed",
    "detail": "inbox scan failed: abort: socket error: [SYS] unknown error (_ssl.c:2406)",
    "ref": ""
+  },
+  {
+   "id": "J1788",
+   "at": "2026-11-29T07:28:43+05:30",
+   "by": "follow-up/track",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "inbox scan failed: abort: socket error: [SYS] unknown error (_ssl.c:2406)",
+   "ref": ""
   }
  ]
 }

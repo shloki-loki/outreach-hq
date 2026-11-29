@@ -57520,9 +57520,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -57603,9 +57604,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Tonmoy Shingal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-26T17:34:05+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -57712,9 +57719,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -57795,9 +57803,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Vishal Chopra"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-26T17:35:36+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -84853,9 +84867,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84954,9 +84969,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Ankit Shrivastava"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T12:08:58+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -86009,9 +86030,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86122,9 +86144,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Allwyn Sequeira"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T12:15:40+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -88115,9 +88143,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88180,9 +88209,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Shreya Rajpal awaiting approval"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-27T16:14:41+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -88302,9 +88337,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88367,9 +88403,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Shashwat Sehgal awaiting approval"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-27T16:14:47+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -88502,9 +88544,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88573,9 +88616,15 @@
      "actor": "follow-up",
      "event": "bounced",
      "detail": "shashidhar@twopointo.capital does not exist; needs a new address"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-26T16:24:09+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -88682,9 +88731,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88747,9 +88797,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Sameer Sadana"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T15:45:29+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -88869,9 +88925,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88946,9 +89003,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Manas Gupta"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T15:47:40+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -89094,9 +89157,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89213,9 +89277,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Abhishek Kumar Jha"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T15:49:50+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -89322,9 +89392,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89387,9 +89458,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Ayush Srivastava"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T15:51:32+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -89925,9 +90002,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89990,9 +90068,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Umair Mohammed"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T15:58:06+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -90398,9 +90482,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -90475,9 +90560,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Pranav Chopra"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:05:31+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -90727,9 +90818,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -90768,9 +90860,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Abhinav Agarwal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-26T15:21:34+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -90877,9 +90975,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -90942,9 +91041,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Suparn Goel"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:08:41+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -91064,9 +91169,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91117,9 +91223,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Apurv Kaushal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-26T16:28:57+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -91556,9 +91668,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91633,9 +91746,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Ravi Choudhary"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:11:50+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -91742,9 +91861,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91801,9 +91921,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Prabudh Kakkar"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:13:52+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -91910,9 +92036,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91969,9 +92096,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Kalyan Kumar"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:15:54+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -92091,9 +92224,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92162,9 +92296,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Niken Patel"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-28T16:17:39+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -92271,9 +92411,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92330,9 +92471,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Kapil Bardeja"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:10:44+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -92582,9 +92729,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92641,9 +92789,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Deepak Agarwal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:14:03+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -93179,9 +93333,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93238,9 +93393,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Kulbir Uppal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:21:02+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -93360,9 +93521,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93431,9 +93593,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Aditya Grover"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:25:35+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -93683,9 +93851,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93742,9 +93911,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Ayush Banka"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:29:05+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -93851,9 +94026,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93910,9 +94086,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Ryan Wang"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:31:17+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -94019,9 +94201,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94078,9 +94261,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Pranjay Mittal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:32:34+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -94187,9 +94376,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94246,9 +94436,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Jyoti Bansal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:34:03+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -95213,9 +95409,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95272,9 +95469,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Arvinder Singla"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:48:49+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -95680,9 +95883,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95739,9 +95943,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Nitin Bajaj"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:52:24+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -95861,9 +96071,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95932,9 +96143,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Jyoti Prakash Gadia"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:54:33+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -96041,9 +96258,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96100,9 +96318,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Aseem Chandra"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:56:19+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -96209,9 +96433,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96268,9 +96493,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Rishabh Agarwal"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T10:57:58+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -96416,9 +96647,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96511,9 +96743,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Rahul Gupta"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:00:09+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -96633,9 +96871,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96704,9 +96943,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Narahari Payala"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:02:13+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -96969,9 +97214,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97040,9 +97286,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Pawan Kumar"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:07:34+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -97292,9 +97544,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97351,9 +97604,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Deepesh Arora"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:10:53+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -97460,9 +97719,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97519,9 +97779,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Sumit Sahdev"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:12:34+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -97628,9 +97894,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-11-30T00:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97663,9 +97930,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Rahul Garg"
+    },
+    {
+     "at": "2026-11-30T00:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-27T08:05:30+05:30",
+   "updated_at": "2026-11-30T00:05:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

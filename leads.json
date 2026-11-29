@@ -286412,9 +286412,11 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "Why this role (cover note)": "Abracon's Power & Magnetics team needs an Associate Product Manager to bridge technical support, part recommendations, and component launch operations. With a B.Tech in Electrical and Electronics Engineering from IIT Guwahati and a year in strategy and operations at Ola Electric, I've managed hardware launch planning and backend component workflows. During the Bharat Cell launch, cell yield improved from 42% to 67% in 2 months while I ran the production planning behind it. Earlier at InsuranceDekho, I built a Flask REST API and extension that cut form response times by 40%. Abracon's recent expansion of digital customer experience features like account tools for engineers makes this a great environment to build technical product support."
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -286444,9 +286446,15 @@
      "actor": "people-finder",
      "event": "people",
      "detail": "0 people found on LinkedIn"
+    },
+    {
+     "at": "2026-11-29T14:11:26+05:30",
+     "actor": "writer",
+     "event": "apply_kit",
+     "detail": "application note written (free model)"
     }
    ],
-   "updated_at": "2026-11-26T03:47:07+05:30",
+   "updated_at": "2026-11-29T14:11:26+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:07+05:30",
    "live_check": {

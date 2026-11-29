@@ -13913,6 +13913,11 @@
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
+   },
+   "research_attempt": {
+    "at": "2026-11-29T22:44:52+05:30",
+    "why": "model answer failed the checks: years_asked is 3, within the 3-year limit: that is a fit, not a reason to reject (2026-11-29, Shlok). Reject only for another reason, or qualify",
+    "by": "research-worker"
    }
   },
   {

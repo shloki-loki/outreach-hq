@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-26T23:45:22+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 57 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T00:05:19+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3393,6 +3386,19 @@
    "stats": {
     "sent": 10,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-29T09:25:28+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 4 bounces, 1 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 4,
+    "settled": 0,
+    "followups_due": 1
    }
   }
  ]

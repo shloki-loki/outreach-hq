@@ -16784,6 +16784,15 @@
    "title": "Ran",
    "detail": "0 replies, 4 bounces, 1 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J1866",
+   "at": "2026-11-29T18:03:36+05:30",
+   "by": "claude",
+   "kind": "fix",
+   "title": "No more mail after a bounce: Spam folder scanned, bounced companies blocked",
+   "detail": "Debugged the bounces (29 Nov). Not banned or blocked: of 45 real bounce notices since 20 Nov, none were for spam or reputation; 29 'address does not exist', 7 dead domains or servers, 3 Microsoft 'address not in directory', 1 mailbox full; 30 more were delay notices. Cause: the founder campaign uses the old founder sheet, whose addresses were never rechecked by the pipeline: 12.1% bounce on the 'Other Funded startup' rows, 7.7% on 'AI Startup' rows, 0% on Reoon-checked addresses. Recent days: 10, 6 and 9 bounces out of 60 cold emails. Two fixes (PR 22): the tracker now also reads the Gmail Spam folder (mishmashnaturals.com bounce notices sat there, so follow-up 1 and 2 went to a dead mailbox); and after one bounce at a company domain, nobody else there gets a cold email (38 domains blocked; 8 companies had bounced 2-3 times). Rescan caught 4 missed bounces.",
+   "ref": "661dc6b3"
   }
  ]
 }

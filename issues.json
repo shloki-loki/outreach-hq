@@ -1693,6 +1693,20 @@
    "count": 1,
    "remedy": "Cause: Naukri pages return JS shells with no job description and Instahyre returns 403 to plain fetches; the Apify fallback is capped (see I0120). Leads are left unresearched rather than qualified on title alone, which is correct. Remedy: after the 1 Dec Apify reset, let the research worker use Apify for these two sources, or raise the cap.",
    "resolved_at": null
+  },
+  {
+   "id": "I0122",
+   "key": "supervisor:Bounces 29 Nov: 9 in one day (overall 5.2%)",
+   "agent": "supervisor",
+   "severity": "error",
+   "title": "Bounces 29 Nov: 9 in one day (overall 5.2%)",
+   "detail": "Message list shows 9 messages bounced with sent date 29 Nov (track runs saw 1 at 12:45, 1 at 14:05, 1 at 15:05, 4 at 18:03). Overall bounce rate 53 of 1026 = 5.2%, just above the 5% line. Sent 130 today (cap reached by about noon). Bounces come from the old founder sheet (founder_reoutreach, 983 companies), whose addresses were never rechecked; the 29 Nov fix (commit 661dc6b3) now blocks bounced addresses and companies automatically, and Shlok chose to keep founder-v2 sending (log J1869).",
+   "status": "open",
+   "opened_at": "2026-11-29T20:11:57+05:30",
+   "last_seen": "2026-11-29T20:11:57+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

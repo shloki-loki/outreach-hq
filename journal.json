@@ -16964,6 +16964,15 @@
    "title": "Diagnosis: Scout 29 Nov: Naukri/Instahyre postings unreadable, 1 of 12 researched",
    "detail": "Cause: Naukri pages return JS shells with no job description and Instahyre returns 403 to plain fetches; the Apify fallback is capped (see I0120). Leads are left unresearched rather than qualified on title alone, which is correct. Remedy: after the 1 Dec Apify reset, let the research worker use Apify for these two sources, or raise the cap.",
    "ref": "I0121"
+  },
+  {
+   "id": "J1886",
+   "at": "2026-11-29T20:11:57+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Bounces 29 Nov: 9 in one day (overall 5.2%)",
+   "detail": "Message list shows 9 messages bounced with sent date 29 Nov (track runs saw 1 at 12:45, 1 at 14:05, 1 at 15:05, 4 at 18:03). Overall bounce rate 53 of 1026 = 5.2%, just above the 5% line. Sent 130 today (cap reached by about noon). Bounces come from the old founder sheet (founder_reoutreach, 983 companies), whose addresses were never rechecked; the 29 Nov fix (commit 661dc6b3) now blocks bounced addresses and companies automatically, and Shlok chose to keep founder-v2 sending (log J1869).",
+   "ref": "I0122"
   }
  ]
 }

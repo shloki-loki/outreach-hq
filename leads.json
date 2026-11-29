@@ -300617,7 +300617,7 @@
    "key": "cscale|soc program manager|bengaluru",
    "type": "job",
    "company": "CScale",
-   "company_domain": "",
+   "company_domain": "cscale.ai",
    "company_url": "",
    "company_linkedin": "https://www.linkedin.com/company/cscaleai",
    "company_note": "",
@@ -300625,7 +300625,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4478817095",
    "source_url": "https://in.linkedin.com/jobs/view/soc-program-manager-at-cscale-4478817095",
@@ -300641,7 +300641,7 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-28",
    "open": true,
-   "jd": "",
+   "jd": "CScale is building the interconnect for gigawatt-scale AI. As AI scale-up moves toward deployments spanning thousands of accelerators and dozens of racks, the network needs to deliver high bandwidth, predictable low latency, and continuous communication. CScale is building integrated optical interconnect designed for this new scale, enabling accelerators to work together like a single, much larger computer. But at this scale, performance is only part of the challenge. Optical failures are inevitable, and the system needs to keep running. CScale is designing the interconnect for continuity. Lasers will fail. Compute shouldn’t. The ambition is simple: Build AI interconnect you can take for granted. CScale came out of stealth in September 2026 with $145 million in Series C funding, bringing total funding to $188 million.\n Role And Responsibilities\n Be the primary point of contact for SoC program execution, and own the end-to-end plan from concept to release to manufacturing: architecture, IP, RTL, verification, physical design, DFT, tapeout, bring-up, validation, qualification and sampling.\n Build the integrated plan across SoC and chiplet/multi-die design, hardware, firmware, software, foundry, packaging, test and QA.\n Set milestones, phase gates and the critical path (spec freeze, RTL freeze, netlist and timing signoff, tapeout readiness) with engineering leads, and own the gate reviews.\n Front-end: Drive RTL milestones and the RTL change-control process, track lint/CDC/RDC and DFT closure, and own verification closure (coverage, regression health, bug burn-down).\n Physical design: Drive floorplan, bump map, timing and power convergence, IR/EM and signoff, and coordinate netlist, constraint, IP-view and package handoffs across FE, PD, analog and packaging.\n Emulation: Own the emulation and FPGA prototyping plan, and make sure results feed back into RTL and firmware before tapeout.\n SW interfacing: Keep hardware and software aligned on register map, memory map, boot flow and driver/firmware interfaces, and track SW readiness for bring-up.\n Dependencies: Maintain a cross-team dependency tracker with owners and dates, resolve blockers, and escalate with options and a recommendation.\n Manage IP vendors (SerDes, PCIe/Ethernet/UCIe, processor cores, PHYs), the foundry and OSAT partners, holding them to delivery and quality commitments.\n Manage scope, schedule, budget, MPW/mask and resource plans, and drive decisions when they change.\n Identify technical and schedule risks early (IP maturity, timing, power, area, package co-design, test coverage), drive mitigation, and escalate.\n Define program health metrics and build the executive dashboards (bug burn-down, coverage, timing and power convergence, bring-up status).\n Own sample readiness and release-to-manufacturing criteria with engineering and operations, including ATE test, yield and silicon characterization.\n Run the program cadence across global sites and establish program management processes and tools as CScale moves into production.\n Skills And Knowledge\n Strong technical program management: integrated scheduling, critical path ownership, driving issues to closure.\n Working knowledge of the full SoC flow: architecture, IP integration, RTL, verification (UVM, formal, emulation), physical design, STA, DFT, tapeout, post-silicon validation and qualification.\n Enough technical depth to engage engineers on PPA, IP configuration, clocking/reset, power domains and package co-design tradeoffs.\n Familiarity with emulation platforms, firmware/software bring-up, and high-speed interfaces (PCIe, Ethernet, UCIe, SerDes).\n Leads matrixed teams through influence, decides well with incomplete information, and communicates clearly with engineers and executives.\n Proficient with scheduling and tracking tools (MS Project, Jira, Notion).\n Bonus: reliability qualification (JEDEC/AEC), production test, yield ramp.\n Required Experience\n 12+ years in semiconductor product development, including 7+ years leading SoC/ASIC programs, with earlier hands-on engineering experience.\n Has driven multiple SoC programs from concept through tapeout and release to manufacturing, ideally on advanced nodes.\n Experience managing IP vendors, foundries and OSAT partners, and leading programs across global teams.\n Startup or first-generation product experience.\n B.Sc. or higher in EE, Computer Engineering, Physics or a related field.\n Bonus: chiplet/multi-die and advanced packaging (2.5D/3D), silicon photonics or optical engine programs, high-speed connectivity products.\nSeniority level Not Applicable | Employment type Full-time | Industries Semiconductor Manufacturing",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -300656,8 +300656,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 10,
+    "total": 30,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -300667,15 +300667,53 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "SoC Program Manager at CScale, but asks 12+ yrs experience including 7+ yrs leading SoC/ASIC programs.",
+    "fit_notes": "The posting asks for \"12+ years in semiconductor product development, including 7+ years leading SoC/ASIC programs, with earlier hands-on engineering experience\" and \"B.Sc. or higher in EE, Computer Engineering, Physics or a related field\". While Shlok has a B.Tech in Electrical and Electronics Engineering from IIT Guwahati and hardware/cell-launch exposure at Ola Electric ([cell]), his ~1.3 years of total experience is far below the 12-year minimum requirement.",
+    "pay_notes": "Pay is not stated in the posting or company evidence.",
+    "culture_notes": "CScale came out of stealth in September 2026 with $145 million in Series C funding, bringing total funding to $188 million [S3, S4], backed by Nvidia and Intel [S1]. Employee ratings and culture reviews were not found.",
+    "hook": "CScale recently emerged from stealth with a $145 million Series C investment backed by Nvidia and Intel to build integrated optical interconnect for gigawatt-scale AI [S3, S4, S5].",
+    "hook_source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3ZhSTZ4RFBkOEtQeFNWZnQ0cEl3Vk1Ucjc1Qi01UFdURnNqRDZxZl9YWjN6eU9JMklWVzN6dkVRdUFMOUpmaTJPOG1oMEpPcHh3VTRYNE13ZjlQVzJyTFllSXVlaG1HVDVtQVlyMkRUZEl5Slg0X2c2NlhJY2RobUZ6MHdNNGF5M0owN1Noc2RXWTZYc1BlOVhfaFJOcDJRTVh3NHB3?oc=5",
+    "researched_at": "2026-11-29T13:25:48+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "CScale raises $145 million for AI networking, with backing from Nvidia and Intel - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcmllMmxkQV9WNjNPVmRwcWJXbThtVXpWZVFmWmlOY1dFUmczX3JWMkJQN3dmLS1naDVhN2JreURXZTVGM3o4dC1uVXJta1BSNFVaaThSV3NwYXA3WDIyUS1kNHplY1R0SWYxMnVobUp1WUFsTFdBQ2VPVXM5R280SkI3YS02MS11SzFsYkZBV0diU2ZvNURWQ2JidnNyR0taQWNvaGVRMVhfVW1PWVM5Z011dDJMU0kyejl2emlHZTFWZw?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "NVIDIA-Backed CScale Earns $145M Series C Investment - Photonics Spectra",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZS1Qd0ppTkJiSWNLZGlBbjF2OFdwWnZqcl9VQnloOHFwZzBJR1l2WVZqVzM1eGJkaVB0UGE0djRNc0JBU3RFQ0Uzd2ZIUjlDTVVRcWhKWGR5WHVxZi04YURDRTFDZW9LV3VVTUdBV3F0NWdTWmk5cENwdWlXTVhjNmk2MUYwaVBkdFpkMlBpWm0wdw?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Scale-up interconnect startup CScale launches with $188M in funding - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3ZhSTZ4RFBkOEtQeFNWZnQ0cEl3Vk1Ucjc1Qi01UFdURnNqRDZxZl9YWjN6eU9JMklWVzN6dkVRdUFMOUpmaTJPOG1oMEpPcHh3VTRYNE13ZjlQVzJyTFllSXVlaG1HVDVtQVlyMkRUZEl5Slg0X2c2NlhJY2RobUZ6MHdNNGF5M0owN1Noc2RXWTZYc1BlOVhfaFJOcDJRTVh3NHB3?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Optical interconnect startup CScale emerges from stealth following investment from Nvidia and Intel - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeWJzMk8xVmxoRzBNRHE5T29nTTZ4VHZGNVZxeUhJMWVrcnZPVzgyenQ1MG14eDNqaGhIMi1OMjFPQVNwdFo1U0R1UE1JS202dzRTSDE2SjRSRjF3V3BRYVZ6aXlMQ0VXbkpVVVB6LWo3RUVnUkRvVGVPWUM5VVhaUGxSSmN5Q2lrb2JYZklZMUJ2UzJxaXI1MEZkNTZwMS1aallmdGo2R3ZhZGIwZXVnLXdfc3h1SUdEMnRQLTFCTThob1RjU3FtcTl3bzFwcU9RSUxGMjN6dkd2RFk?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "CScale drives optical interconnect for AI, gigawatt-class AI datacentres come next - Computer Weekly",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORjJsZk1Pd0FLWWl6QlotSW5DcHFWc2x2eXdGaXhfZ2JBdENlVVNRMVRMSzlad21ROFY4Unp0dEtyMnZfdFljVFNncHNKUXlnMDItaDlGNFdGOFBBa18tNUxoN3Nnb3M0aDUtY21qZWpYbVRyR3FIMTctMHpoWnZaS0pkXzRVOFQxZERzcGs4ZHNGWmJWX3YwNjQxWTNra0JJUDd5cnhNRHRRZ3VCbEJfb0VrSTBHNnRGSklmVzdpQlNYd3RlNUtZbmY1b1J5cXl0S011UQ?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "CScale bets AI factories can ride out laser failures at gigawatt scale - Fierce Network",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXBzT0IwZWJJX1JuT1cweHhFU0sxVVQ3b2M0elpRcm8ydFVodl92QUZHRjkxTVdfbDIyTFB0aFZ6N094Zm91V1Q4cndjdFM4dDRocXpCWFgwSnc4SVZDTmZEeXl2djZQOUFEcWxVR2dZV3BMUElnUkxibzl3dDY4UDkyOG5Mb0E2UXNkN1RXMnNfaHZscVRQVDZiWlJESDNFLXA5XzVjbnpxMnBR?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -300699,9 +300737,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-11-29T13:25:48+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 30: rejected (The posting requires 12+ years of semiconductor product development experience, including 7+ years leading SoC/ASIC programs, which exceeds Shlok's ~1.3 years of experience and his 3-year maximum rule.)"
     }
    ],
-   "updated_at": "2026-11-28T02:03:29+05:30",
+   "updated_at": "2026-11-29T13:25:48+05:30",
    "research_attempt": {
     "at": "2026-11-28T03:13:29+05:30",
     "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4478817095",
@@ -300711,7 +300755,8 @@
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting requires 12+ years of semiconductor product development experience, including 7+ years leading SoC/ASIC programs, which exceeds Shlok's ~1.3 years of experience and his 3-year maximum rule."
   },
   {
    "id": "L2260",

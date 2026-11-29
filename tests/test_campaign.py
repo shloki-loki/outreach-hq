@@ -53,6 +53,46 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(campaign.check(subject, body, "Neha", "Co2"), [])
         self.assertTrue(campaign.check(subject, body.replace("Co2", "{company}"), "Neha", "Co2"))
 
+    def test_one_bounce_stops_cold_email_to_that_company(self):
+        # Shlok, 2026-11-29: after a bounce at a company, nobody else there gets a cold email.
+        from outreach.messages import bounced_domains
+        data = store.load("messages")
+        data["messages"] += [
+            {"id": "M0002", "lead_id": "L0001", "contact_id": "C1", "to": "asha@co1.com", "kind": "cold",
+             "status": "bounced", "sent_at": (now() - timedelta(days=1)).isoformat()},
+            {"id": "M0003", "lead_id": "L0009", "contact_id": "C1", "to": "x@gmail.com", "kind": "cold",
+             "status": "bounced", "sent_at": (now() - timedelta(days=1)).isoformat()},
+            {"id": "M0004", "lead_id": "L0001", "contact_id": "C2", "to": "vikram@co1.com", "kind": "cold",
+             "status": "approved", "approved_at": now().isoformat(), "email_status": "verified"},
+        ]
+        store.save("messages", data)
+        self.assertEqual(bounced_domains(data["messages"]), {"co1.com"})  # free-mail never counts
+        picked = campaign.targets(campaign.load("founder-v2"), store.load("leads")["leads"], data["messages"], 60)
+        self.assertNotIn("co1.com", {c["email"].split("@")[1] for _, c in picked})
+        self.assertIn("neha@co2.com", {c["email"] for _, c in picked})
+        message, _ = send.pick_next(load_config("settings"), 0)
+        self.assertIsNone(message)
+        self.assertEqual(store.find(store.load("messages")["messages"], "M0004")["status"], "skipped")
+
+    def test_inbox_scan_reads_the_spam_folder_too(self):
+        # A bounce notice Gmail filed under Spam was missed, so follow-ups kept going (mishmashnaturals.com).
+        from datetime import date
+        from outreach import mailbox
+        selected = []
+
+        class FakeImap:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def login(self, *a): pass
+            def select(self, folder, readonly=False):
+                selected.append(folder)
+                return "OK", [b"0"]
+            def search(self, *a): return "OK", [b""]
+
+        with patch.object(mailbox, "_imap", lambda box: FakeImap()):
+            mailbox.scan_inbox(mailbox.Mailbox("a@x.invalid", "x", "n"), date(2026, 11, 1), set(), set())
+        self.assertEqual(selected, ["INBOX", '"[Gmail]/Spam"'])
+
     def test_connection_failures_are_retried_next_run_but_bounces_are_not(self):
         data = store.load("messages")
         data["messages"] += [

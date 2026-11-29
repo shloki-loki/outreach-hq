@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from . import mailbox, store
-from .messages import suppressed
+from .messages import bounced_domains, suppressed
 from .util import ROOT, load_config, now, now_iso, parse_iso, today
 
 RESUME = ROOT / "assets" / "Shlok_Agrawal_Resume.pdf"
@@ -52,6 +52,7 @@ def pick_next(settings: dict, sent_this_run: int) -> tuple[dict | None, str]:
     new_done = sum(1 for m in done if m.get("kind") == "cold")
     follow_done = len(done) - new_done
     guess_done = sum(1 for m in done if m.get("kind") == "cold" and m.get("email_status") in UNVERIFIED)
+    dead = bounced_domains(messages)
     guess_cap = cfg.get("unverified_per_day", 2)
     speculative_done = sum(1 for m in done if m.get("kind") == "cold" and m.get("speculative"))
     held = ""
@@ -74,6 +75,10 @@ def pick_next(settings: dict, sent_this_run: int) -> tuple[dict | None, str]:
             continue
         if message["email_status"] in ("bounced", "invalid"):
             held = f"{message['id']}: {message['to']} is now marked {message['email_status']}"
+            _hold(message["id"], "skipped", held)
+            continue
+        if message.get("kind") == "cold" and message["to"].lower().rsplit("@", 1)[-1] in dead:
+            held = f"{message['id']}: another address at {message['to'].rsplit('@', 1)[-1]} bounced; no more cold email there"
             _hold(message["id"], "skipped", held)
             continue
         if message.get("kind") == "cold":

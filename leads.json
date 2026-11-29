@@ -255924,9 +255924,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Suryansh Agarwal (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-29T22:52:57+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 63 -> 67"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-11-29T22:52:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -255951,6 +255957,30 @@
     "job_url": "https://www.linkedin.com/jobs/view/4492918940/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:52:57+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 67,
+    "base_score": 63,
+    "missing": [
+     "project management",
+     "product management",
+     "communication",
+     "ownership",
+     "analytical",
+     "attention to detail",
+     "life insurance",
+     "ethos",
+     "issues",
+     "consumers"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L1871.pdf",
+    "notes": [],
+    "headline": "Program Management | Cross-functional Collaboration | Process Improvement"
    }
   },
   {

@@ -246868,9 +246868,15 @@
      "actor": "writer",
      "event": "apply_kit",
      "detail": "application note written (free model)"
+    },
+    {
+     "at": "2026-11-29T20:58:19+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 64 -> 68"
     }
    ],
-   "updated_at": "2026-11-29T14:00:51+05:30",
+   "updated_at": "2026-11-29T20:58:19+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -246883,6 +246889,30 @@
     "at": "2026-11-23T18:11:36+05:30",
     "result": "keep",
     "reason": "experience not stated"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:58:18+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 68,
+    "base_score": 64,
+    "missing": [
+     "product management",
+     "communication",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "ambiguity",
+     "exxonmobil's affiliates",
+     "demand balances",
+     "supply issues",
+     "what's possible"
+    ],
+    "changes": 2,
+    "pages": 1,
+    "pdf": "resumes/L1806.pdf",
+    "notes": [],
+    "headline": "S&OP | Supply Chain Management | Demand Planning | Inventory Planning"
    }
   },
   {

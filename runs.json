@@ -1,31 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T15:53:22+05:30",
-   "agent": "lead-scout/scrape",
-   "ok": true,
-   "summary": "6817 jobs read, 315 passed rules, 22 new leads",
-   "stats": {
-    "fetched": 6817,
-    "passed_rules": 315,
-    "new": 22,
-    "updated": 18,
-    "closed": 0,
-    "by_source": {
-     "alerts": 48,
-     "greenhouse": 3695,
-     "lever": 117,
-     "ashby": 2023,
-     "linkedin": 623,
-     "instahyre": 218,
-     "yc": 101,
-     "naukri": 0,
-     "wellfound": 0,
-     "hiringcafe": 0
-    }
-   }
-  },
-  {
    "at": "2026-11-27T16:03:12+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3433,6 +3408,16 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 1
+   }
+  },
+  {
+   "at": "2026-11-29T18:25:26+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
+   "stats": {
+    "sent": 0,
+    "failed": 0
    }
   }
  ]

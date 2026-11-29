@@ -262904,14 +262904,44 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 76: qualified"
+    },
+    {
+     "at": "2026-11-29T22:50:27+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 57"
     }
    ],
-   "updated_at": "2026-11-29T22:48:49+05:30",
+   "updated_at": "2026-11-29T22:50:27+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:50:26+05:30",
+    "by": "resume-tailor (gemini-3.5-flash)",
+    "base": "d18698a822",
+    "score": 57,
+    "base_score": 59,
+    "missing": [
+     "stakeholder management",
+     "p&l",
+     "pricing",
+     "ownership",
+     "collaboration",
+     "attach rate",
+     "venue category",
+     "category strategy",
+     "venues",
+     "wedding"
+    ],
+    "changes": 3,
+    "pages": 1,
+    "pdf": "resumes/L1926.pdf",
+    "notes": [],
+    "headline": "Strategy and Operations | Supply Chain Management | GTM | Program Management"
    }
   },
   {

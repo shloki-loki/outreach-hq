@@ -302562,7 +302562,7 @@
    "posted_at": null,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "open": true,
+   "open": false,
    "jd": "One platform that reads legal documents the way senior counsel does Consulting, Customer Success, Demo, Founder's Office, Onboarding, Product Operations, Product Ops, QA, Quality Assurance, Testing",
    "exp_min": null,
    "exp_max": null,
@@ -302620,13 +302620,24 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "instahyre: rule score 66"
+    },
+    {
+     "at": "2026-11-29T13:18:06+05:30",
+     "actor": "research-worker",
+     "event": "posting_closed",
+     "detail": "moved to the Bin: the posting says \"This job is no longer accepting\""
     }
    ],
-   "updated_at": "2026-11-29T00:46:00+05:30",
+   "updated_at": "2026-11-29T13:18:06+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
+   },
+   "bin": {
+    "at": "2026-11-29T13:18:06+05:30",
+    "reason": "the posting says \"This job is no longer accepting\"",
+    "by": "research-worker"
    }
   },
   {

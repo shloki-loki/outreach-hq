@@ -1679,6 +1679,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0121",
+   "key": "lead-scout:Scout 29 Nov: Naukri/Instahyre postings unreadable, 1 of 12 researched",
+   "agent": "lead-scout",
+   "severity": "warn",
+   "title": "Scout 29 Nov: Naukri/Instahyre postings unreadable, 1 of 12 researched",
+   "detail": "Naukri pages return 200 but are JS shells with no JD (L2222 Suguna, L1895 OYO); Instahyre 403 (L2278 Naraci). Other top unresearched leads are open=false (closed). Left unresearched rather than qualified on title alone. Apify not used (tools not loaded; Apify spend already at monthly cap per people-finder).",
+   "status": "open",
+   "opened_at": "2026-11-29T09:29:11+05:30",
+   "last_seen": "2026-11-29T09:29:11+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

@@ -298237,9 +298237,11 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "Why this role (cover note)": "Scaling credit risk strategies for slice's new bank model requires breaking down unstructured business problems into clear, data-backed decisions. At Ola Electric, I worked directly with leadership on fulfilment operations, using SQL and data analysis to solve core operational bottlenecks. I led a pan-India inventory rebalancing based on sales run rates, unlocking 27% of working capital. I also built a lotting algorithm for truck dispatches that cut order-to-delivery time from 32 to 14 days. Turning complex data into measurable business impact is where I thrive, and I'm eager to bring this approach to slice as it expands its banking platform after raising $100M."
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -298263,9 +298265,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 73: qualified"
+    },
+    {
+     "at": "2026-11-29T14:10:16+05:30",
+     "actor": "writer",
+     "event": "apply_kit",
+     "detail": "application note written (free model)"
     }
    ],
-   "updated_at": "2026-11-28T03:04:47+05:30",
+   "updated_at": "2026-11-29T14:10:16+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",

@@ -304063,15 +304063,15 @@
    "key": "mcaffeine|product manager|india",
    "type": "job",
    "company": "mCaffeine",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "mcaffeine.com",
+   "company_url": "https://www.mcaffeine.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Product Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Mumbai Metropolitan Region",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4493897761",
    "source_url": "https://www.linkedin.com/jobs/view/4493897761/",
@@ -304102,7 +304102,7 @@
    },
    "score": {
     "rules": 62,
-    "research": null,
+    "research": 62,
     "total": 62,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
@@ -304113,15 +304113,57 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Product Manager for ERP at mCaffeine, asks 2+ yrs; your supply chain and SAP MRP execution work maps directly.",
+    "fit_notes": "The posting asks for '2+ years of product management experience' and 'Working understanding of supply chain, warehouse, inventory, logistics or order-to-cash workflows preferred'. Shlok has 1.3 years (which fits since his rule treats 2 years as a fit), and his deep operational execution and MRP implementation match the ERP backend supply chain scope directly via [mrp], [sop], and [ceo-coo].",
+    "pay_notes": "No pay stated in the posting or evidence.",
+    "culture_notes": "Ratings, review counts, and culture flags were not found in the available sources.",
+    "hook": "Gopi Bhalla and Dharna Durga recently interrogated mCaffeine's Tarun Sharma in their 'By The Blues' campaign.",
+    "hook_source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUhKelVIcEFYcEdFYm9wRmJVZk1SV0hPLXlzcnVnMF8tOGJRbzhxZFFDU0VDQ0RRTDdtRzEtRWM5Z3lWSEJmTW0ycmVzSUJNbk9ULUo1S09TLVNkeXRLdnZxWml2ampPSWtaSzRGNUc0REMzcGNiTnFOUjBLZFlHcU9GSGcyLWNpVk44WGtMYXdncGluX1dlZzJqMWxDNkcxLU9lckxGR01tQjg?oc=5",
+    "researched_at": "2026-11-29T20:53:44+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "mCaffeine brings back FIR favourites Gopi and Dharna for ‘By The Blues’ campaign - MediaNews4U",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUhKelVIcEFYcEdFYm9wRmJVZk1SV0hPLXlzcnVnMF8tOGJRbzhxZFFDU0VDQ0RRTDdtRzEtRWM5Z3lWSEJmTW0ycmVzSUJNbk9ULUo1S09TLVNkeXRLdnZxWml2ampPSWtaSzRGNUc0REMzcGNiTnFOUjBLZFlHcU9GSGcyLWNpVk44WGtMYXdncGluX1dlZzJqMWxDNkcxLU9lckxGR01tQjg?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "FIR Meets mCaffeine: The Case Of The Lotion That Smells Like Goa - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2FNb1Z0eHZ2ODBJb0YtaWJBbHlfVGlPUGkyMXpXZ2JQRWN0bk5BUUpjN3NadlpUT0p4SEdWendOa3hjbC1Fd0s2R2xYa3U2TF9LQVc2WU5PSTdnNDd4SmJpVVcwaXFKQ3NHZEFldEp0aXY1Y0lBNVB2RDhzalQwNS1sVVpDbmxTMmtYNThDSUh4U1RGeElIZTZRMkhLQzhRVVlUUUFBTzc4VXh1VHBiSFZOV0NEZDVjOVMxQVpCUnZJSEM0?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "mCaffeine launches bodycare campaign 'Shower With Benefits' - afaqs!",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVhLY3ItcVpoSUs3OFBna1diQ3E1R3ZYZjFOeUNDQ0hpd1pMdTFMVnpqbGlheGg2eVBLRkxTSXdGbjFhdTBzdE5EZ2xvV1I2dURIcnFPOTBwcW05RUF1WHpBOE44dHZTWU5SVXQ1ZmItZm5ROW8td0d5MTE5X0gtMGdlNE1lOUdRZnJldzlURlpadzJJM0ZodWd0REIzYWE2LUlob3NZOHY?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "mCaffeine brings back the legendary FIR? new campaign with an iconic cast! - Adgully",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSlJTTHplWGFfMG1IVWNCdFZwYjVzQTY2cWRMSUQybHpmVG9oVEgyeVdJRjJlaTFvUGZHMlV4ZVdQQUU0ZWNRVm5aRU1oTXZud2U5SkQxRkJ3Uk5lRTFJeE5NVUFWSnFMcnNDRDgyNVRBWnVnVW1JSndwLTROV3J6S0FITnZ6ZEltQU5Fb2VEczRBVXB0ek5QNlJsYUZGWWc?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Gopi Bhalla and Dharna Durga interrogate mCaffeine's Tarun Sharma over the ‘Goa-scented' lotion - https://www.manifest-media.in/",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVV0OS1QcmlfUzFIUzZSSDYyRXEtbF80eXhFQ3otWF9oYnJlV1EyWkpHc2lTSTlJYWk3RFk5QWRNdElZZXlLZkotcWJRb3BjTDlyOGpYZ2NuQWFPeGVHOWhlSC1xRHUySnEycTJZakdTdGhsRlhZbjVlY0E0VHdhM1F1a1JJbUlKXzlneGFHNi01TWhpdVY5TEtqWE5JaXVPLXduNThIbHRKb2VBZ0lESzFucC1uZ2xVTXk5TmJMeGRKR2c?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Grapevine: Adani Group, mCaffeine, Dashverse, Technosport, others in news - VCCircle",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeFVOR3JYdjNVcDJ2d2Q4ZENDUWRrR2pRX25sblE3X3ljNUY0ZnRFLXNFeXgyNmhqQmVYM0V3T2FLRG1CRl9ZTjlVZG14MFNFN0pLOExxRDVEZklLWGZvYnpoRF9hV2c4cTJCOGNRVlVWZzI0NHYza1pBRHZodmgzV2Ywd2p4SHBwbVNCSk9DUXRDczA5ODg00gGfAUFVX3lxTE1VRjIxY2t1NzhZZlBMOFJKbVVmNFRzdXlEQkVWYXU4RVY2TFZjc3FwNFExaE1EUkFscXRmREdWOW1PdWRPRXJZOFNBVE85OEVxUmEzYy14NkREc3NzZUFjYmRjdTEyWlVlZE1kdVpoX0VrSXNVMGV6M2w3b3YyWjVxaV9xcWp2MXZoV2FfU1dPOWM4ajVZR1lqaTkyNmNOQQ?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "mrp",
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -304145,9 +304187,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 62"
+    },
+    {
+     "at": "2026-11-29T20:53:44+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 62: qualified"
     }
    ],
-   "updated_at": "2026-11-29T15:04:29+05:30"
+   "updated_at": "2026-11-29T20:53:44+05:30",
+   "reject_reason": null
   },
   {
    "id": "L2281",

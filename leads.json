@@ -62172,7 +62172,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "abhishek@claimfriendy.com",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "AI Startup row 96 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -62276,9 +62276,15 @@
      "actor": "follow-up",
      "event": "replied",
      "detail": "siddharth@91trucks.com: Shlok thanks for the email . I am currently on travel.. have added my Product team lead and BU head sales basis their requirement anyone of them will reach out "
+    },
+    {
+     "at": "2026-11-29T18:02:55+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "abhishek@claimfriendy.com does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-25T13:37:25+05:30",
+   "updated_at": "2026-11-29T18:02:55+05:30",
    "live_check": {
     "at": "2026-11-24T15:20:12+05:30",
     "state": "unknown",
@@ -62376,7 +62382,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "labdhi@mishmashnaturals.com",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "AI Startup row 310 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -62511,9 +62517,27 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Kanika Singh Chopda"
+    },
+    {
+     "at": "2026-11-29T18:02:55+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "labdhi@mishmashnaturals.com does not exist; needs a new address"
+    },
+    {
+     "at": "2026-11-29T18:02:55+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "labdhi@mishmashnaturals.com does not exist; needs a new address"
+    },
+    {
+     "at": "2026-11-29T18:02:55+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "labdhi@mishmashnaturals.com does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-27T17:01:27+05:30",
+   "updated_at": "2026-11-29T18:02:55+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

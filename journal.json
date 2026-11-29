@@ -16973,6 +16973,15 @@
    "title": "Bounces 29 Nov: 9 in one day (overall 5.2%)",
    "detail": "Message list shows 9 messages bounced with sent date 29 Nov (track runs saw 1 at 12:45, 1 at 14:05, 1 at 15:05, 4 at 18:03). Overall bounce rate 53 of 1026 = 5.2%, just above the 5% line. Sent 130 today (cap reached by about noon). Bounces come from the old founder sheet (founder_reoutreach, 983 companies), whose addresses were never rechecked; the 29 Nov fix (commit 661dc6b3) now blocks bounced addresses and companies automatically, and Shlok chose to keep founder-v2 sending (log J1869).",
    "ref": "I0122"
+  },
+  {
+   "id": "J1887",
+   "at": "2026-11-29T20:12:13+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Bounces 29 Nov: 9 in one day (overall 5.2%)",
+   "detail": "Cause: unverified addresses on the old founder sheet (12% bounce there vs about 4% on pipeline-verified addresses). Already mitigated by the 29 Nov bounce-block (PR 22). Remedy for Shlok: if the rate stays above 5% for another day, pause founder-v2 until its remaining ~1,272 addresses are rechecked with the verifier (credits permitting); his 29 Nov call was to keep sending.",
+   "ref": "I0122"
   }
  ]
 }

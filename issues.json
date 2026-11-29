@@ -1705,7 +1705,7 @@
    "opened_at": "2026-11-29T20:11:57+05:30",
    "last_seen": "2026-11-29T20:11:57+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: unverified addresses on the old founder sheet (12% bounce there vs about 4% on pipeline-verified addresses). Already mitigated by the 29 Nov bounce-block (PR 22). Remedy for Shlok: if the rate stays above 5% for another day, pause founder-v2 until its remaining ~1,272 addresses are rechecked with the verifier (credits permitting); his 29 Nov call was to keep sending.",
    "resolved_at": null
   }
  ],

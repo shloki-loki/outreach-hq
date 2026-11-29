@@ -215257,9 +215257,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Ankita Ghosh: ankita.ghosh@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-11-29T21:00:05+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 85 -> 85"
     }
    ],
-   "updated_at": "2026-11-27T16:02:56+05:30",
+   "updated_at": "2026-11-29T21:00:05+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -215279,6 +215285,23 @@
     "job_url": "https://www.linkedin.com/jobs/view/4489763260/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T21:00:05+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 85,
+    "base_score": 85,
+    "missing": [
+     "analytical",
+     "personal care",
+     "fresh"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L1556.pdf",
+    "notes": [],
+    "headline": "Program Management | Strategy | Cross-functional Collaboration"
    }
   },
   {

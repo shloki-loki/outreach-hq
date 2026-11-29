@@ -40288,9 +40288,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 67: qualified"
+    },
+    {
+     "at": "2026-11-29T22:52:01+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 84 -> 88"
     }
    ],
-   "updated_at": "2026-11-15T21:54:09+05:30",
+   "updated_at": "2026-11-29T22:52:01+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -40309,6 +40315,22 @@
     "job_url": "https://www.ycombinator.com/companies/shortloop/jobs/auaDPwt-founder-s-office-gtm-partnerships",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:52:00+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 88,
+    "base_score": 84,
+    "missing": [
+     "answer calls",
+     "dealerships"
+    ],
+    "changes": 1,
+    "pages": 1,
+    "pdf": "resumes/L0273.pdf",
+    "notes": [],
+    "headline": "Program Management | GTM | AI Agents | Cross-functional Collaboration"
    }
   },
   {

@@ -293268,7 +293268,8 @@
      "Portfolio URL": "https://shlokagrawal-portfolio.vercel.app",
      "Resume/CV": "Attach resume from https://shlokagrawal-portfolio.vercel.app/resume",
      "Naukri URL": "NEEDS SHLOK",
-     "GitHub URL": "NEEDS SHLOK"
+     "GitHub URL": "NEEDS SHLOK",
+     "Why this role (cover note)": "Kirana Club's effort to rethink B2B fulfilment across millions of retailers requires sharp 3PL allocation and logistics cost control. At Ola Electric, a scooter took 32 days from order to delivery; I built the lotting algorithm for truck dispatches that brought it down to 14 days. Working with executive leadership on fulfilment routes, I also cut logistics spend by 34% by raising truck utilization. With Meesho's quarterly losses narrowing on surging marketplace order volumes, scaling supply chain efficiency for Kirana Club is an operational problem I'm equipped to own."
     }
    },
    "first_contacted_at": null,
@@ -293305,9 +293306,15 @@
      "actor": "send-track",
      "event": "apply_kit",
      "detail": "application answers prepared"
+    },
+    {
+     "at": "2026-11-29T14:01:33+05:30",
+     "actor": "writer",
+     "event": "apply_kit",
+     "detail": "application note written (free model)"
     }
    ],
-   "updated_at": "2026-11-27T16:04:28+05:30",
+   "updated_at": "2026-11-29T14:01:33+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",

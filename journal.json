@@ -16307,6 +16307,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 1 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J1813",
+   "at": "2026-11-29T11:02:18+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "ref": ""
   }
  ]
 }

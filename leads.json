@@ -304237,7 +304237,7 @@
    "key": "brightmoney|product manager|bengaluru",
    "type": "job",
    "company": "Bright Money",
-   "company_domain": "",
+   "company_domain": "brightmoney.co",
    "company_url": "",
    "company_linkedin": "",
    "company_note": "",
@@ -304245,7 +304245,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4495583587",
    "source_url": "https://www.linkedin.com/jobs/view/4495583587/",
@@ -304276,8 +304276,8 @@
    },
    "score": {
     "rules": 63,
-    "research": null,
-    "total": 63,
+    "research": 35,
+    "total": 46,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -304287,15 +304287,36 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "UI PM at Bright Money asks 3-5 yrs in consumer mobile apps; your Strategy & Ops background lacks consumer UI/UX product ownership.",
+    "fit_notes": "The posting asks for '3-5 years in Product Management on consumer-facing mobile or web products' and fluency in Figma/UI design surfaces. It explicitly lists non-fit profiles including 'B2B, enterprise, or internal-tools PMs without consumer product experience'. Shlok has 1.3 years in Strategy & Operations (S&OP planning, inventory) and an internal tool technical internship [idekho], lacking consumer mobile app PM experience.",
+    "pay_notes": "No salary details provided in the job posting or verified company sources.",
+    "culture_notes": "Bright Money reports a fast-paced execution culture combining consulting rigor with fintech speed, operating 5 days in-office in Bengaluru.",
+    "hook": "Bright Money builds an AI-led fintech platform targeting US middle-income consumers with agentic UX flows for credit access.",
+    "hook_source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFE2eGhMdkR5RjRtVzhMLUF3M3E2Q1IzYUROMWEzeDdHWnY5b2RLbldUdlhNajlzSlNRYUNNRlJ6QURhZkR2d1hnSkJhdTJtNHZVQktPX0xXQW1vYjNTT0U3WVJ3RjZ5Wm91N0ZsVS0zLXA2UjJvVzBVcUotZXZQSG1uUnhKMExSSElhY0JHUzdtWGRHc3dNTkhsWWJWdmRPWHZaQUdhVm43Z09nQ1VKbkpneEgyTUVyVHV4UHc1aFZVODRZQ3I2bi1Qa9IB2AFBVV95cUxNYUZKS0M2VUFRRE1QX1EySUxoczRvcUI1VHU4aXhyV1gyQktaY0xCampfS2JfdzdIV1FKNWNTRk9qT0JNY1B2S2lacTBxdVJpcmRzbUV6THRneC0yalJObnpIWDBBU2l0YnVRc0NNZUxQY0dTbG13cjZaWXZZemc1S3E0T25yQ3lLZDI5TlNPNmV4MkZuOXJzX0hJbnl2bGgzd1NFYlMwRW9NS1dINnpWd0k1Z2pndmVjeVFabFZFN2dRdzJDQnRXZ2lwdmluOG1JQVVEUjcteVY?oc=5",
+    "researched_at": "2026-11-29T20:52:37+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Bengaluru-based Bright Money builds AI-led fintech platform for US consumers - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaFE2eGhMdkR5RjRtVzhMLUF3M3E2Q1IzYUROMWEzeDdHWnY5b2RLbldUdlhNajlzSlNRYUNNRlJ6QURhZkR2d1hnSkJhdTJtNHZVQktPX0xXQW1vYjNTT0U3WVJ3RjZ5Wm91N0ZsVS0zLXA2UjJvVzBVcUotZXZQSG1uUnhKMExSSElhY0JHUzdtWGRHc3dNTkhsWWJWdmRPWHZaQUdhVm43Z09nQ1VKbkpneEgyTUVyVHV4UHc1aFZVODRZQ3I2bi1Qa9IB2AFBVV95cUxNYUZKS0M2VUFRRE1QX1EySUxoczRvcUI1VHU4aXhyV1gyQktaY0xCampfS2JfdzdIV1FKNWNTRk9qT0JNY1B2S2lacTBxdVJpcmRzbUV6THRneC0yalJObnpIWDBBU2l0YnVRc0NNZUxQY0dTbG13cjZaWXZZemc1S3E0T25yQ3lLZDI5TlNPNmV4MkZuOXJzX0hJbnl2bGgzd1NFYlMwRW9NS1dINnpWd0k1Z2pndmVjeVFabFZFN2dRdzJDQnRXZ2lwdmluOG1JQVVEUjcteVY?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "Bright Money Review: Is The App Worth It To Pay Down Credit Card Debt? - Well Kept Wallet",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KSU1BZnVnZTVvdFV3Rm1hVDdIZ1AyVWxrMkJMOUlwZE9zcUpkVkxza0R3WG4tQ3hXSUdKOXRfUjZXQTFwNU9va2lIQ1JoU05UR3VMQVZ4T0R6X0k?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "idekho",
+     "alcheringa"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -304319,9 +304340,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 63"
+    },
+    {
+     "at": "2026-11-29T20:52:37+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 46: rejected (The role requires 3-5 years of dedicated consumer mobile UI product management experience and explicitly excludes candidates from internal tools or non-consumer PM backgrounds; Shlok's experience is in Strategy & Operations.)"
     }
    ],
-   "updated_at": "2026-11-29T15:04:29+05:30"
+   "updated_at": "2026-11-29T20:52:37+05:30",
+   "reject_reason": "The role requires 3-5 years of dedicated consumer mobile UI product management experience and explicitly excludes candidates from internal tools or non-consumer PM backgrounds; Shlok's experience is in Strategy & Operations."
   },
   {
    "id": "L2283",

@@ -10548,7 +10548,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Meesho PM I on Lever, live; asks 3+ yrs incl. 1 yr product management, which you do not have.",
     "fit_notes": "Posting opened 2026-11-15 on jobs.lever.co, apply button live. Needs A/B testing, PRDs, backlog and roadmap ownership. Only InsuranceDekho product internship maps; no full-time PM experience.",
     "pay_notes": "No pay stated in posting; not researched further since experience rules it out.",
@@ -10558,7 +10558,7 @@
     "researched_at": "2026-11-15T13:04:27+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -10750,10 +10750,16 @@
      "actor": "lead-scout",
      "event": "reopened",
      "detail": "posting is live again"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-29T15:04:29+05:30",
-   "reject_reason": "Asks 3+ years overall incl. 1+ year as a PM; Shlok has 1.3 years and no full-time PM role.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "closed",
@@ -11384,7 +11390,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Fampay, asks 2-4 yrs PM experience; your background is in supply chain operations, not product management.",
     "fit_notes": "The posting asks for '2–4 years of experience in Product Management, preferably in FinTech or B2C consumer products' and 'Experience owning features or product areas end-to-end with measurable impact'. Shlok has about 1.3 years of total experience [about 1.3 years in total] primarily in supply chain, strategy, and operations ([sop], [ceo-coo]) rather than dedicated software or fintech product management. While he has technical familiarity from past internships ([idekho]), he lacks the requested 2+ years of formal PM tenure.",
     "pay_notes": "Pay not stated in the posting, and no specific salary figures were found in the evidence sources.",
@@ -11410,7 +11416,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -11440,15 +11446,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The posting requires 2-4 years of experience in Product Management and B2C product experience, while Shlok has 1.3 years of total experience in supply chain operations and strategy rather than formal product management.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-17T23:36:20+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting requires 2-4 years of experience in Product Management and B2C product experience, while Shlok has 1.3 years of total experience in supply chain operations and strategy rather than formal product management."
+   "reject_reason": null
   },
   {
    "id": "L0073",
@@ -25499,7 +25511,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager for Bookings and Payments at Zoca, asks 2-4 yrs PM experience; your background is in S&OP and operations.",
     "fit_notes": "The posting asks for '2 to 4 years in product management, with real ownership of a bookings, scheduling, checkout or payments product'. Shlok has about 1.3 years of experience primarily in Operations and S&OP (facts [sop], [ceo-coo]), and although he has technical skills like SQL and a technical product internship [idekho], he does not meet the explicit 2-4 years PM requirement.",
     "pay_notes": "Pay not stated in the posting; no evidence found.",
@@ -25520,7 +25532,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -25550,15 +25562,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (The role requires 2 to 4 years of dedicated product management experience with a bookings, scheduling, checkout, or payments product, which exceeds Shlok's 1.3 years of experience and lack of formal PM background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-16T12:38:24+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role requires 2 to 4 years of dedicated product management experience with a bookings, scheduling, checkout, or payments product, which exceeds Shlok's 1.3 years of experience and lack of formal PM background."
+   "reject_reason": null
   },
   {
    "id": "L0171",
@@ -26893,7 +26911,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Guidewire Software, asks 2+ yrs cloud PM; you have 1.3 yrs and lack cloud-infrastructure PM experience.",
     "fit_notes": "The posting asks for '2+ years of product management experience' and '2+ years working with the architecture and security of cloud solutions'. Shlok has ~1.3 years of total experience [experience] and his background is in S&OP planning, supply chain, and execution at Ola Electric ([msl], [o2d], [sop], [mrp], [ceo-coo], [rebalance], [cell]), rather than building cloud-native data infrastructure products. While he built a Flask REST API and Chrome extension at InsuranceDekho [idekho], he does not meet the explicit 2+ years PM and cloud architecture experience requirement.",
     "pay_notes": "Pay is not stated in the posting, and no specific salary figures for this role were found in the evidence.",
@@ -26941,7 +26959,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -26971,20 +26989,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (The posting specifically requires 2+ years of product management experience and 2+ years working with cloud solution architecture and security, whereas Shlok has ~1.3 years total experience and lacks technical cloud infrastructure PM background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-18T13:29:33+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-17T00:32:22+05:30",
-    "why": "error: Gemini unreachable: The read operation timed out",
-    "by": "research-worker"
-   },
-   "reject_reason": "The posting specifically requires 2+ years of product management experience and 2+ years working with cloud solution architecture and security, whereas Shlok has ~1.3 years total experience and lacks technical cloud infrastructure PM background."
+   "reject_reason": null
   },
   {
    "id": "L0180",
@@ -27574,7 +27593,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager at MakeMyTrip in Gurgaon, but asks 3-4 years experience.",
     "fit_notes": "The posting asks for \"Engineering & Management graduates from reputed institutes with 3 to 4 years of experience in product management roles\". Shlok has ~1.3 years of experience and no MBA. While the role asks for proficiency in SQL, Excel, and PowerPoint (which he has), the minimum experience requirement of 3 years is a reject per his rule.",
     "pay_notes": "Pay is not stated in the posting or evidence.",
@@ -27620,7 +27639,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -27650,20 +27669,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 49: rejected (The role asks for 3 to 4 years of experience, exceeding Shlok's ~1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T14:58:51+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-25T14:59:57+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role asks for 3 to 4 years of experience, exceeding Shlok's ~1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L0184",
@@ -28018,7 +28038,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager at Leah in Mumbai, asks 3+ yrs; your technical internship and product experience do not bridge the gap.",
     "fit_notes": "The posting asks for '3+ years of experience in product management role'. Shlok has about 1.3 years of total experience, primarily in Strategy & Operations at Ola Electric, alongside an engineering internship at InsuranceDekho ([idekho]). He has no full-time product management experience.",
     "pay_notes": "Pay is not stated in the posting ('Competitive salary aligned with experience, skills, and the impact of the role').",
@@ -28066,7 +28086,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -28096,20 +28116,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 43: rejected (The posting asks for 3+ years of experience, which exceeds Shlok's 1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T15:00:15+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-25T15:03:24+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "The posting asks for 3+ years of experience, which exceeds Shlok's 1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L0187",
@@ -28419,7 +28440,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager at Phenom, asks 3-4 yrs and product development background; your experience is 1.3 yrs.",
     "fit_notes": "The posting asks for \"3-4 years of prior work experience in product development\" and \"Background in Computer Science or Engineering\", plus Python, SQL, and working with APIs. While Shlok has Python, SQL, and an engineering degree (B.Tech in Electrical and Electronics Engineering from IIT Guwahati) along with technical product intern experience at InsuranceDekho ([idekho]), the 3-4 years minimum requirement exceeds his ~1.3 years of total experience. Having an MBA is also listed as highly desirable.",
     "pay_notes": "Pay is not stated in the job posting and no salary figures were found in the evidence sources.",
@@ -28467,7 +28488,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -28497,20 +28518,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 49: rejected (The role requires 3-4 years of prior work experience in product development, which exceeds Shlok's ~1.3 years of experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T15:00:34+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-25T15:05:04+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role requires 3-4 years of prior work experience in product development, which exceeds Shlok's ~1.3 years of experience."
+   "reject_reason": null
   },
   {
    "id": "L0190",
@@ -28970,7 +28992,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager - Supply Chain at Purplle.com, asks 3-6 yrs of PM experience; your ~1.3 yrs falls short.",
     "fit_notes": "The posting asks for \"3 to 6 years of experience in a product management role\" and \"BE / B.Tech from a reputed institute. MBA is a plus but not mandatory.\" While his B.Tech from IIT Guwahati covers the education requirement, his ~1.3 years of total experience and lack of formal product management experience violate the strict 3-year minimum requirement.",
     "pay_notes": "Pay is not stated in the job posting.",
@@ -28985,7 +29007,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -29015,15 +29037,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 46: rejected (The posting explicitly requires 3 to 6 years of experience in a product management role, which exceeds Shlok's ~1.3 years of experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-25T15:06:21+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting explicitly requires 3 to 6 years of experience in a product management role, which exceeds Shlok's ~1.3 years of experience."
+   "reject_reason": null
   },
   {
    "id": "L0194",
@@ -31989,7 +32017,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Chief of Staff at SRKP Group, asks 3-6 yrs and Big 4 consulting; your 1.3 yrs and lack of consulting block it.",
     "fit_notes": "The posting asks for '3-6 years of experience in Management Consulting, Founder's Office, Strategy, Business Operations, or Chief of Staff roles' and states 'Need only ex big 4s/ or Big 4 candidates who worked with Promoters/MDs/CXO etc'. Shlok has about 1.3 years of experience and no consulting background. While he worked directly with the CEO and COO at Ola Electric ([ceo-coo]) and owned S&OP planning ([sop]), he fails both the hard experience minimum and the explicit consulting/Big 4 requirement.",
     "pay_notes": "Pay is not stated in the posting, and no external salary evidence was found for SRKP Group.",
@@ -32007,7 +32035,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -32037,20 +32065,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 56: rejected (The posting strictly asks for 3-6 years of experience (he has 1.3 years, making it a severe stretch) and explicitly requires 'ex big 4s/ or Big 4 candidates who worked with Promoters/MDs/CXO etc' which he lacks.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-16T02:51:47+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-15T01:49:21+05:30",
-    "why": "error: Gemini HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "The posting strictly asks for 3-6 years of experience (he has 1.3 years, making it a severe stretch) and explicitly requires 'ex big 4s/ or Big 4 candidates who worked with Promoters/MDs/CXO etc' which he lacks."
+   "reject_reason": null
   },
   {
    "id": "L0217",
@@ -34718,7 +34747,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Program Manager at Klimb.io, asks 3-6 years; your background is 1.3 years in supply chain operations rather than technical program management.",
     "fit_notes": "The posting asks for \"3-6 Years\" of experience and requires \"Strong experience in technical program management, PMO, and SDLC\" as well as experience in an \"NBFC startup environment\". Shlok has about 1.3 years of experience. While he has strong execution and cross-functional operations experience at Ola Electric (e.g., [sop], [ceo-coo]), his background is in S&OP planning, inventory, and logistics rather than technical program management or PMO/SDLC roles in NBFCs.",
     "pay_notes": "Pay is not stated in the posting.",
@@ -34733,7 +34762,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -34763,15 +34792,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 45: rejected (The posting asks for 3-6 years of experience, and requires technical program management, PMO, and SDLC experience in a fast-paced NBFC/startup environment, which exceeds Shlok's 1.3 years of experience and does not align with his supply chain and S&OP background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-18T23:26:24+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting asks for 3-6 years of experience, and requires technical program management, PMO, and SDLC experience in a fast-paced NBFC/startup environment, which exceeds Shlok's 1.3 years of experience and does not align with his supply chain and S&OP background."
+   "reject_reason": null
   },
   {
    "id": "L0237",
@@ -35890,7 +35925,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Technical Program Manager at Razorpay asks 3-5 yrs in tech program management and agile SDLC; your 1.3 yrs is in supply chain ops.",
     "fit_notes": "The posting requires '3-5 years of experience in a technical project/program management role' and an 'in-depth technical understanding of the agile software development lifecycle' to lead engineering teams. Shlok has 1.3 years in operations and S&OP strategy [sop, ceo-coo] with software exposure limited to a Flask API internship [idekho], leaving a major domain and experience gap.",
     "pay_notes": "Pay is not mentioned in the posting and no salary evidence for Razorpay TPM roles was provided.",
@@ -35938,7 +35973,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -35968,15 +36003,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (Asks for 3-5 years in software technical program management and agile SDLC, which Shlok lacks with 1.3 years in supply chain strategy.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-15T21:57:51+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "Asks for 3-5 years in software technical program management and agile SDLC, which Shlok lacks with 1.3 years in supply chain strategy."
+   "reject_reason": null
   },
   {
    "id": "L0246",
@@ -36654,7 +36695,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Komprise, asks 2-5 yrs and data-storage background; your background is S&OP at Ola Electric.",
     "fit_notes": "The posting asks for '2-5 years of experience working as a product manager with a track record of shipping features' and 'Background in data storage, data management, infrastructure, or cloud'. Shlok has ~1.3 years of experience in Strategy & Operations and Supply Chain at Ola Electric (facts [sop], [ceo-coo], [cell]) and built a Flask REST API as an intern [idekho], but he lacks professional product management experience and data-storage/infrastructure background.",
     "pay_notes": "Pay not stated in the posting or evidence.",
@@ -36700,7 +36741,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -36730,15 +36771,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 62: rejected (The role asks for 2-5 years of experience as a product manager and a background in data storage, data management, infrastructure, or cloud, while Shlok has 1.3 years in S&OP and operations at Ola Electric and lacks product management experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T13:37:19+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The role asks for 2-5 years of experience as a product manager and a background in data storage, data management, infrastructure, or cloud, while Shlok has 1.3 years in S&OP and operations at Ola Electric and lacks product management experience."
+   "reject_reason": null
   },
   {
    "id": "L0251",
@@ -37390,7 +37437,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Bluno, asks around 3 yrs PM experience; you have 1.3 yrs and lack a product/AI background.",
     "fit_notes": "The posting asks for 'Around 3 years of PM experience' and 'AI-native Products: Exposure to AI-powered workflows, LLMs, automation, or AI-driven features.' While Shlok has technical experience like building a Flask REST API and Chrome extension at InsuranceDekho [idekho], he does not have a formal product management background or the requested AI-native product exposure.",
     "pay_notes": "Pay not stated in the posting; no evidence found.",
@@ -37405,7 +37452,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -37435,20 +37482,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 45: rejected (The role asks for around 3 years of PM experience, and Shlok lacks a product management background and relevant AI-native product experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-20T13:35:40+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-19T23:25:57+05:30",
-    "why": "error: Gemini unreachable: The read operation timed out",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role asks for around 3 years of PM experience, and Shlok lacks a product management background and relevant AI-native product experience."
+   "reject_reason": null
   },
   {
    "id": "L0256",
@@ -40271,7 +40319,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Founding PM at YC W23 test-prep startup asks for active AI product building and vibe-coding skills not present in your background.",
     "fit_notes": "Posting asks for 0–2 years experience, product judgment, SQL/PostHog analytics, active AI usage ('built products with it'), and 'knack of vibe coding'. Shlok has 1.3 years in S&OP/operations at Ola Electric [sop, ceo-coo] and built a Flask extension at InsuranceDekho [idekho], but lacks AI product development experience.",
     "pay_notes": "Lead metadata indicates pay is not stated and no third-party compensation estimates were found.",
@@ -40299,7 +40347,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -40356,20 +40404,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (Role requires active AI product building and vibe coding experience, which Shlok lacks coming from an S&OP and operations background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-21T22:13:24+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-20T22:49:04+05:30",
-    "why": "model answer failed the checks: pay basis is 'stated' but the posting states no figure; use estimate or unknown",
-    "by": "research-worker"
-   },
-   "reject_reason": "Role requires active AI product building and vibe coding experience, which Shlok lacks coming from an S&OP and operations background."
+   "reject_reason": null
   },
   {
    "id": "L0276",
@@ -41642,7 +41691,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Senior PM (Cards & Payments) at Series A GoSats asks 4-8 yrs fintech PM experience, far exceeding your 1.3 yrs.",
     "fit_notes": "Posting requires 4-8 years as a PM at a fintech, payments, or card product company, requiring deep knowledge of card issuance, payment rails, and PPI regulations. Shlok has 1.3 years of experience in supply chain/S&OP planning at Ola Electric ([sop], [ceo-coo]) and lack prior full-time PM experience in payments.",
     "pay_notes": "The posting lists ₹1 INR as a placeholder figure; no verifiable pay data was found.",
@@ -41657,7 +41706,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -41714,15 +41763,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 36: rejected (The posting requires 4-8 years of experience as a PM at a fintech or payments company, which exceeds Shlok's experience cutoff of 4 years max (he has 1.3 years).)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T22:23:03+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting requires 4-8 years of experience as a PM at a fintech or payments company, which exceeds Shlok's experience cutoff of 4 years max (he has 1.3 years)."
+   "reject_reason": null
   },
   {
    "id": "L0285",
@@ -41779,7 +41834,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "AI PM at GoSats (YC W22, team of 8), asks 2+ yrs PM experience shipping AI consumer features, which you lack.",
     "fit_notes": "The posting asks for '2+ years as a PM, with deep hands-on AI tooling experience' and having 'built and shipped at least one AI-powered consumer feature'. While Shlok has CS/technical skills and built a Flask API during an internship [idekho], his ~1.3 years of full-time experience is in Strategy & Operations ([sop], [ceo-coo]) rather than AI product management.",
     "pay_notes": "The job posting displays a nominal placeholder pay of ₹1 INR on YC; actual fixed salary is not specified.",
@@ -41796,7 +41851,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -41853,15 +41908,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (Requires 2+ years of experience as a PM shipping AI-powered consumer features and vibe-coding with AI tooling, which Shlok lacks.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-15T21:54:57+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "Requires 2+ years of experience as a PM shipping AI-powered consumer features and vibe-coding with AI tooling, which Shlok lacks."
+   "reject_reason": null
   },
   {
    "id": "L0286",
@@ -41918,7 +41979,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "City Lead at GoSats asks 4-7 yrs in restaurant merchant acquisition; exceeds Shlok's 1.3 yrs in S&OP.",
     "fit_notes": "The posting requires 4–7 years of restaurant supply, merchant acquisition, or city operations (e.g. at Dineout, Magicpin) and existing relationships with Bangalore restaurant owners. Shlok has 1.3 years of experience in manufacturing S&OP and operations [sop, ceo-coo].",
     "pay_notes": "No verified fixed pay benchmark available in lead metadata or evidence.",
@@ -41933,7 +41994,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -41990,15 +42051,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 38: rejected (Posting requires 4–7 years of experience in restaurant supply and merchant acquisition, exceeding the 4-year limit.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T22:25:32+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "Posting requires 4–7 years of experience in restaurant supply and merchant acquisition, exceeding the 4-year limit."
+   "reject_reason": null
   },
   {
    "id": "L0287",
@@ -45217,7 +45284,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Amazon Sr. Program Manager, Delivery Experience (Emerging Stores), Bengaluru; basic qual is 5+ yrs program management.",
     "fit_notes": "LinkedIn posting opened 2026-11-15, open, 200+ applicants. Basic quals: '5+ years of program or project management experience'; MBA preferred. Delivery/logistics process work matches O2D and milk-run facts, but seniority rules it out.",
     "pay_notes": "No pay stated.",
@@ -45227,7 +45294,7 @@
     "researched_at": "2026-11-15T13:04:34+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -45257,20 +45324,21 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 42: rejected (Basic qualification is 5+ years of program or project management.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-15T13:04:34+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-15T01:47:50+05:30",
-    "why": "error: Gemini HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "Basic qualification is 5+ years of program or project management."
+   "reject_reason": null
   },
   {
    "id": "L0311",
@@ -45442,7 +45510,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Wells Fargo Product Manager, Bengaluru; requires 2+ yrs product management, which you do not have.",
     "fit_notes": "Stored JD (LinkedIn, posted 2026-11-06): 'Required Qualifications: 2+ years of product management experience...'. Bank product line/marketing analysis role; little overlap with S&OP or supply-chain facts. Posting not re-opened today; rejected on stated requirement.",
     "pay_notes": "No pay stated.",
@@ -45452,7 +45520,7 @@
     "researched_at": "2026-11-15T13:04:38+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -45482,20 +45550,21 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 45: rejected (Requires 2+ years of product management experience; Shlok has none full-time.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-15T13:04:38+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-15T01:47:57+05:30",
-    "why": "error: Gemini HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "Requires 2+ years of product management experience; Shlok has none full-time."
+   "reject_reason": null
   },
   {
    "id": "L0313",
@@ -49130,7 +49199,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Business Analyst in RBS at Amazon, asks 3+ years experience; you have ~1.3 years.",
     "fit_notes": "The posting asks for '3+ years of business analyst, data analyst or similar role experience', '3+ years of business or financial analysis experience', and 'Knowledge of writing and optimizing SQL queries' [posting]. Shlok has ~1.3 years of experience, which makes 3+ years a stretch/miss, and his core background is in Strategy & Operations (e.g., [sop], [ceo-coo]) rather than dedicated Business Analyst roles.",
     "pay_notes": "Pay not stated in the posting; no reliable pay evidence found in sources.",
@@ -49176,7 +49245,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -49206,15 +49275,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 45: rejected (The posting asks for '3+ years of business analyst, data analyst or similar role experience' and '3+ years of business or financial analysis experience', which exceeds Shlok's ~1.3 years of experience. Furthermore, it sits in a pure Data/Business Analyst tier rather than Shlok's priority Strategy & Operations or Product roles.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T22:33:56+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting asks for '3+ years of business analyst, data analyst or similar role experience' and '3+ years of business or financial analysis experience', which exceeds Shlok's ~1.3 years of experience. Furthermore, it sits in a pure Data/Business Analyst tier rather than Shlok's priority Strategy & Operations or Product roles."
+   "reject_reason": null
   },
   {
    "id": "L0337",
@@ -49995,7 +50070,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "PM II at Zeta asks 3-6 yrs fintech PM experience; Shlok has 1.3 yrs in S&Ops and no fintech PM background.",
     "fit_notes": "The posting requires '3 to 6 years in a Product Management, prior experience building fintech consumer products / platforms at scale'. While Shlok has technical product internship experience [idekho] and technical skills (SQL, Python, Flask), he has only 1.3 years total full-time experience (in S&Ops) and lacks full-time PM and fintech domain experience.",
     "pay_notes": "Pay is not stated in the job posting, and no verified salary data for Zeta was found in the sources.",
@@ -50043,7 +50118,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -50073,20 +50148,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 48: rejected (Posting requires 3 to 6 years of Product Management experience building fintech consumer products/platforms at scale, whereas Shlok has only 1.3 years total experience (in S&Ops) and no fintech PM background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-23T13:58:29+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-22T12:52:11+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "Posting requires 3 to 6 years of Product Management experience building fintech consumer products/platforms at scale, whereas Shlok has only 1.3 years total experience (in S&Ops) and no fintech PM background."
+   "reject_reason": null
   },
   {
    "id": "L0342",
@@ -51603,7 +51679,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Digii, asks 3+ years of PM experience; your technical internship maps partially, but experience falls short.",
     "fit_notes": "The posting asks for '3+ years of product management experience, ideally in B2B or enterprise SaaS, owning multiple modules or major features'. Your experience is about 1.3 years mostly in Strategy & Operations at Ola Electric ([sop], [ceo-coo]) with only one technical product internship at InsuranceDekho ([idekho]). You lack the 3+ years of dedicated PM experience and enterprise SaaS background requested.",
     "pay_notes": "Pay not stated in the posting; no evidence found.",
@@ -51620,7 +51696,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -51650,15 +51726,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The posting asks for 3+ years of product management experience and B2B SaaS background, which is a stretch for your 1.3 years and lacks direct enterprise PM experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T23:40:52+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting asks for 3+ years of product management experience and B2B SaaS background, which is a stretch for your 1.3 years and lacks direct enterprise PM experience."
+   "reject_reason": null
   },
   {
    "id": "L0354",
@@ -53267,7 +53349,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Technical Program Manager at The Walt Disney Company, asks 5-8 yrs; your Ola logistics work is strong, but experience gap is too large.",
     "fit_notes": "The posting asks for '5 or more years of progressively complex related experience' and 'Formal project management certifications'. Shlok has about 1.3 years of experience, making this a clear experience mismatch. While his Ola Electric operations and planning experience ([sop], [ceo-coo]) demonstrate strong execution and planning skills as requested in the requirements ('Evidence of strong planning, delivery, and problem-solving skills'), the years requirement exceeds his profile.",
     "pay_notes": "No salary is stated in the posting, and no pay figure is available in the evidence.",
@@ -53313,7 +53395,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -53343,15 +53425,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 54: rejected (The posting explicitly requires 5 or more years of experience ('Typically has 5 or more years of progressively complex related experience'), while Shlok has about 1.3 years of experience. This is well beyond his max stretch of 4 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T23:43:00+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting explicitly requires 5 or more years of experience ('Typically has 5 or more years of progressively complex related experience'), while Shlok has about 1.3 years of experience. This is well beyond his max stretch of 4 years."
+   "reject_reason": null
   },
   {
    "id": "L0367",
@@ -192036,7 +192124,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "TPM ASIC at Meta, asks 10+ yrs in ASIC development; your 1.3 yrs in S&OP and supply chain does not map to silicon engineering.",
     "fit_notes": "The posting asks for '10+ years of experience in ASIC development' and '2+ years of experience in Program/Product Management or Engineering Management with proven leadership in delivering successful products'. While Shlok has 1.3 years of experience, his background is in S&OP planning, inventory, and supply chain operations at Ola Electric ([sop], [ceo-coo]), which lacks the required semiconductor and ASIC design domain experience.",
     "pay_notes": "Pay is not stated in the job posting or evidence.",
@@ -192082,7 +192170,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -192112,15 +192200,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role requires 10+ years of experience in ASIC development, making it a severe mismatch for Shlok's 1.3 years of experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-16T02:50:30+05:30",
-   "research_attempt": {
-    "at": "2026-11-15T21:41:33+05:30",
-    "why": "error: Gemini unreachable: The read operation timed out",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role requires 10+ years of experience in ASIC development, making it a severe mismatch for Shlok's 1.3 years of experience.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -192184,7 +192273,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Senior Technical Program Manager at NVIDIA, but asks 8+ yrs experience and technical program background you do not have.",
     "fit_notes": "The posting asks for '8+ overall years of program management experience in delivering software products' and 'Bachelor’s degree in engineering, Computer Science, or similar field'. Shlok has ~1.3 years of experience (a major gap against 8+ years) and his background is in S&OP, operations, and supply chain at Ola Electric rather than software program management.",
     "pay_notes": "Pay is not stated in the posting.",
@@ -192230,7 +192319,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -192260,15 +192349,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 33: rejected (The role requires 8+ overall years of program management experience, which significantly exceeds Shlok's 1.3 years of experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T12:53:10+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role requires 8+ overall years of program management experience, which significantly exceeds Shlok's 1.3 years of experience."
+   "reject_reason": null
   },
   {
    "id": "L1376",
@@ -192924,7 +193019,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Tech Infrastructure Program Manager at AWS, but asks 3+ yrs experience which exceeds your 1.3 years.",
     "fit_notes": "The posting asks for '3+ years of technical infrastructure management experience'. While Shlok has strong operational background at Ola Electric like [ceo-coo] and [msl], he has ~1.3 years of experience which falls short of the 3+ years minimum requirement. No MBA or consulting is required.",
     "pay_notes": "Pay is not stated in the job posting and no reliable pay evidence was found for this specific role.",
@@ -192973,7 +193068,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -193003,15 +193098,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 49: rejected (The posting asks for '3+ years of technical infrastructure management experience', which exceeds Shlok's ~1.3 years of experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T15:05:14+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting asks for '3+ years of technical infrastructure management experience', which exceeds Shlok's ~1.3 years of experience."
+   "reject_reason": null
   },
   {
    "id": "L1382",
@@ -197572,7 +197673,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Revenue Operations Analyst at SUSE, asks 3-5 yrs; your Ola supply chain analytics maps, but 10% staff cut underway.",
     "fit_notes": "The posting asks for 'Experience: 3–5 years in Sales Operations, Partner Operations, RevOps, or Commercial Analytics' and hands-on experience with Salesforce (SFDC) and Power BI. Shlok has about 1.3 years of experience and lacks Salesforce administration experience, though his data and analytics work maps to parts of it.",
     "pay_notes": "Pay not stated in posting, and no credible salary evidence found for this specific role in India.",
@@ -197621,7 +197722,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -197651,20 +197752,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (Role asks 3-5 years experience while Shlok has 1.3 years, making it a stretch/mismatch, and recent news shows SUSE is cutting 10% of staff due to AI automation [S1], creating a volatile culture.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-18T13:31:25+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-17T00:47:29+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "Role asks 3-5 years experience while Shlok has 1.3 years, making it a stretch/mismatch, and recent news shows SUSE is cutting 10% of staff due to AI automation [S1], creating a volatile culture."
+   "reject_reason": null
   },
   {
    "id": "L1416",
@@ -199294,7 +199396,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Online Growth Manager at Kofteci Foodkrafts asks 3-5 yrs in digital marketing and Swiggy/Zomato growth, which has no overlap with your facts.",
     "fit_notes": "The posting asks for 3–5 years of experience in online growth, digital marketing, and managing food delivery channels (Swiggy, Zomato). Shlok has 1.3 years in supply chain strategy & operations (S&OP, inventory management, SAP MRP) and no performance marketing or F&B growth background.",
     "pay_notes": "No pay stated in the job posting and no salary benchmark available for Kofteci Foodkrafts.",
@@ -199309,7 +199411,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -199339,15 +199441,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 32: rejected (Requires 3-5 years in digital marketing and Swiggy/Zomato growth, which does not map to any of Shlok's background or facts.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-17T00:50:04+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "Requires 3-5 years in digital marketing and Swiggy/Zomato growth, which does not map to any of Shlok's background or facts."
+   "reject_reason": null
   },
   {
    "id": "L1429",
@@ -201103,7 +201211,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Operations Manager-II at Amazon Easyship, asks 2-3+ yrs and employee management; your 1.3 yrs and lack of full-time team management do not fit.",
     "fit_notes": "The posting asks for '2+ years of employee and performance management experience' and 'Preferred: 3+ years of performance metrics, process improvement or lean techniques experience'. Shlok has about 1.3 years of experience and no full-time team management. While his background using SQL, Excel, and data processes maps to parts of the reporting requirements, the employee management requirements and experience levels are a mismatch.",
     "pay_notes": "Pay not stated in posting; no specific salary figure found in sources for this exact role.",
@@ -201149,7 +201257,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -201179,15 +201287,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role asks for 2+ years of employee and performance management experience and 3+ years of performance metrics, process improvement or lean techniques experience, which exceeds Shlok's ~1.3 years of experience and lacks people management experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T12:56:59+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role asks for 2+ years of employee and performance management experience and 3+ years of performance metrics, process improvement or lean techniques experience, which exceeds Shlok's ~1.3 years of experience and lacks people management experience."
+   "reject_reason": null
   },
   {
    "id": "L1442",
@@ -208735,7 +208849,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Growth Manager at Instahyre in Bangalore, asks 2-3 years of growth marketing experience which does not match your supply chain background.",
     "fit_notes": "The posting asks for \"2-3 years of prior experience in a growth hacking/growth marketing role\" and strong knowledge of digital/performance marketing channels and user acquisition. Shlok's experience is in operations, S&OP, and inventory management (citing [sop], [ceo-coo], [msl]). While he has technical skills like Python/Flask from an internship [idekho], he does not possess the requested growth marketing or user acquisition experience.",
     "pay_notes": "Pay is not stated in the job posting.",
@@ -208750,7 +208864,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -208780,15 +208894,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 45: rejected (The Growth Manager role requires 2-3 years of prior experience in digital/growth marketing and user acquisition, a domain where Shlok lacks direct experience since his background is in S&OP, supply chain, and operations.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-20T22:56:44+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The Growth Manager role requires 2-3 years of prior experience in digital/growth marketing and user acquisition, a domain where Shlok lacks direct experience since his background is in S&OP, supply chain, and operations."
+   "reject_reason": null
   },
   {
    "id": "L1507",
@@ -208845,7 +208965,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Growth Manager at MagTapp (1-5 yrs, Bengaluru) asks for Meta/Google Ads and performance marketing, which your supply chain background lacks.",
     "fit_notes": "The posting requires 2-5 years of experience in performance marketing, Meta/Google Ads, GA4, ASO/SEO, and user acquisition funnels for their exam prep app 'Crack Govt Exam'. Shlok's experience is in S&OP planning, inventory optimization, and supply chain operations at Ola Electric ([sop], [ceo-coo], [mrp]), with no performance marketing or digital user acquisition experience.",
     "pay_notes": "Pay is unstated and no salary benchmark is available for MagTapp Technologies.",
@@ -208871,7 +208991,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -208913,20 +209033,21 @@
      "actor": "lead-scout",
      "event": "reopened",
      "detail": "posting is live again"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T15:53:17+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-20T22:57:47+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "Role requires 2-5 years in performance marketing, Meta/Google Ads execution, and GA4 analytics for consumer edtech, which does not overlap with Shlok's supply chain planning and S&OP background.",
+   "reject_reason": null,
    "bin": {
     "at": "2026-11-24T15:20:12+05:30",
     "reason": "the posting says \"This job is no longer accepting\"",
@@ -209720,7 +209841,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Senior Product Manager at Meraki Labs incubator, asks 3-6 yrs, but requires senior experience beyond your 1.3 yrs.",
     "fit_notes": "The posting asks for '3-6 Years' of experience for a Senior Product Manager role. While he has product experience from his technical product internship [idekho], he does not meet the 3-year minimum experience requirement.",
     "pay_notes": "Pay not stated in the posting.",
@@ -209737,7 +209858,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -209767,15 +209888,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 43: rejected (The posting asks for 3-6 years of experience, exceeding his ~1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-24T16:25:31+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The posting asks for 3-6 years of experience, exceeding his ~1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L1515",
@@ -219455,7 +219582,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Program Manager II in Long Term Capacity Planning at Amazon, asks 2+ years of people management; you lack full-time team management.",
     "fit_notes": "The posting asks for '2+ years of employee and performance management experience' in the Basic Qualifications. Shlok has about 1.3 years of total experience and does not have people management of a full-time team. While his work on S&OP and logistics planning ([sop], [ceo-coo]) matches the capacity planning and supply chain aspects, the explicit requirement for employee/performance management is a direct mismatch for his experience level and background.",
     "pay_notes": "Pay not stated in the posting; no reliable estimated pay figures from the provided evidence.",
@@ -219504,7 +219631,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -219534,15 +219661,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 47: rejected (The posting asks for '2+ years of employee and performance management experience', which Shlok does not have as he lacks people management of a full-time team.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T12:57:53+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting asks for '2+ years of employee and performance management experience', which Shlok does not have as he lacks people management of a full-time team."
+   "reject_reason": null
   },
   {
    "id": "L1592",
@@ -221396,7 +221529,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Category Manager for Premium Notebooks at Lenovo, asks 3-7 yrs; your S&OP and supply-chain work is strong but experience is short.",
     "fit_notes": "The posting asks for '3-7 Years' of experience. Shlok has about 1.3 years of experience, making 3-7 years a hard reject based on his criteria (more than 4 years is a reject). While his background in S&OP and inventory management maps well to supply and demand alignment ([sop], [ceo-coo]), the experience gap is too large.",
     "pay_notes": "Pay not stated in posting and no company-specific salary data provided in evidence.",
@@ -221445,7 +221578,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -221475,15 +221608,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (Lenovo's Category Manager role requires 3-7 years of experience, exceeding Shlok's ~1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-20T23:10:14+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "Lenovo's Category Manager role requires 3-7 years of experience, exceeding Shlok's ~1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L1607",
@@ -223560,7 +223699,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Category Manager at Licious, asks 1-2 yrs; your S&OP work maps well, but you lack D2C P&L ownership.",
     "fit_notes": "The posting asks for '1-2 years of experience in category management, preferably in D2C, FMCG or food & beverage ideally with ownership of a standalone category and P&L'. Shlok has S&OP production planning and supply chain execution experience [sop, ceo-coo], but explicitly lacks quick-commerce, D2C or P&L ownership.",
     "pay_notes": "Pay is not stated in the posting, and no concrete compensation figures were found in the evidence.",
@@ -223609,7 +223748,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -223639,10 +223778,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 47: rejected (The posting explicitly asks for 1-2 years of experience in category management, preferably in D2C, FMCG or food & beverage with P&L ownership. Shlok lacks D2C/FMCG category management and P&L ownership.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-17T23:25:14+05:30",
-   "reject_reason": "The posting explicitly asks for 1-2 years of experience in category management, preferably in D2C, FMCG or food & beverage with P&L ownership. Shlok lacks D2C/FMCG category management and P&L ownership.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -224053,7 +224198,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Performance Marketing & Growth at Blood, asks 3-5+ yrs and quick-commerce ad buying; your background is S&OP and supply chain.",
     "fit_notes": "The posting asks for \"3-5+ years running growth marketing / performance marketing for a D2C or e-commerce brand, ideally with quick commerce experience in India\" and hands-on ad buying with Blinkit, Zepto, Instamart. It also asks for P&L understanding as a good-to-have. Shlok has 1.3 years of experience and his facts are heavily operational ([sop], [ceo-coo], [msl], [o2d], [cell]), focusing on S&OP, supply chain, inventory, and logistics rather than performance marketing, paid ads, or quick-commerce user acquisition.",
     "pay_notes": "Pay not stated in the posting; no external pay evidence available.",
@@ -224099,7 +224244,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -224129,10 +224274,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 47: rejected (The role requires 3-5+ years of hands-on D2C/quick-commerce performance marketing (Blinkit, Zepto, ads, RoAS), which does not match Shlok's S&OP, supply chain, and founder's office background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-17T23:25:30+05:30",
-   "reject_reason": "The role requires 3-5+ years of hands-on D2C/quick-commerce performance marketing (Blinkit, Zepto, ads, RoAS), which does not match Shlok's S&OP, supply chain, and founder's office background.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -226676,7 +226827,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Revenue Operations Analyst II at SUSE, asks 3-5 yrs; your SAP MRP work maps, but experience is too high.",
     "fit_notes": "The posting asks for '3-5 years in sales operations, partner operations, RevOps, or commercial analytics' and CRM proficiency with Salesforce (SFDC). Shlok has about 1.3 years of experience and lacks Salesforce experience, though his SAP MRP [mrp] and inventory planning work [sop] show operations and analytics background. He does not have an MBA.",
     "pay_notes": "Pay not stated in posting; evidence has no salary figures.",
@@ -226725,7 +226876,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -226755,15 +226906,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 49: rejected (The role asks for 3-5 years of experience, which exceeds Shlok's ~1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-25T14:54:07+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The role asks for 3-5 years of experience, which exceeds Shlok's ~1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L1649",
@@ -232043,7 +232200,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager, Growth at Viven in Bangalore asks 2-6 years of consumer growth experience; your background is S&OP and supply chain at Ola Electric.",
     "fit_notes": "The posting asks for \"Consumer Growth Track Record: You've owned growth for a consumer product and can point to activation, retention or referral metrics\" and \"Product Taste and AI Fluency: You use AI tools daily and understand what makes AI products different\". Shlok has strong technical skills (C++, Python, Flask from [idekho]) and execution experience, but his core 1.3 years of experience are in supply chain, S&OP planning, and logistics ([sop], [ceo-coo]), not consumer product growth or A/B testing growth loops.",
     "pay_notes": "Pay is not stated in the posting or in fetched evidence.",
@@ -232091,7 +232248,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -232121,15 +232278,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 50: rejected (Viven's Product Manager, Growth role requires consumer growth track record, experimentation rigor, and AI product background that does not match Shlok's supply chain and operations background at Ola Electric.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-21T22:27:16+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "Viven's Product Manager, Growth role requires consumer growth track record, experimentation rigor, and AI product background that does not match Shlok's supply chain and operations background at Ola Electric."
+   "reject_reason": null
   },
   {
    "id": "L1692",
@@ -234645,7 +234808,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "RevOps Specialist at Sanas, asks 3+ yrs experience; your background is S&OP and supply chain, not Salesforce admin.",
     "fit_notes": "The posting asks for '3+ years of experience in Revenue Operations, Sales Operations, CRM administration, Deal Desk, or Order Management, ideally in a SaaS or subscription business' and 'Strong hands-on Salesforce (SFDC) experience'. Shlok has ~1.3 years of experience, lacks Salesforce administration experience, and his background is in S&OP and supply chain operations at Ola Electric ([sop], [mrp], [ceo-coo]).",
     "pay_notes": "Pay is not stated in the posting, and no specific salary figures are available in the search evidence for this role.",
@@ -234691,7 +234854,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -234721,20 +234884,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (The role requires 3+ years of Revenue Operations, CRM administration, or Deal Desk experience, whereas Shlok has ~1.3 years of experience. Furthermore, it is a pure RevOps/Salesforce administration role which does not leverage his core strategy, S&OP, or supply chain execution background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T13:29:54+05:30",
-   "research_attempt": {
-    "at": "2026-11-18T23:09:42+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role requires 3+ years of Revenue Operations, CRM administration, or Deal Desk experience, whereas Shlok has ~1.3 years of experience. Furthermore, it is a pure RevOps/Salesforce administration role which does not leverage his core strategy, S&OP, or supply chain execution background."
+   "reject_reason": null
   },
   {
    "id": "L1713",
@@ -236998,7 +237162,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Program Manager at Precision Development in Odisha, but asks 5+ yrs and Odia fluency which you do not have.",
     "fit_notes": "The posting asks for 'Atleast five years of experience in roles related to strategy, program management, and implementation' and states 'Language fluency: Odia (Mandatory)'. While your experience in strategy execution and operations maps somewhat to general program management, you fall significantly short of the 5-year minimum experience requirement and lack Odia fluency.",
     "pay_notes": "Pay not stated in the posting.",
@@ -237013,7 +237177,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -237043,15 +237207,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 31: rejected (The posting explicitly requires at least five years of experience, whereas you have about 1.3 years, and also requires fluency in Odia.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T14:24:25+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting explicitly requires at least five years of experience, whereas you have about 1.3 years, and also requires fluency in Odia."
+   "reject_reason": null
   },
   {
    "id": "L1732",
@@ -237329,7 +237499,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager-1 at MoEngage in Bangalore, asks 3+ yrs of PM experience; your background is S&OP and operations, not B2B SaaS PM.",
     "fit_notes": "The posting asks for '3+ years of product management experience in a B2B SaaS environment' and 'Experience you've owned something end-to-end'. Shlok has ~1.3 years of experience primarily in Strategy & Operations at Ola Electric (facts [sop], [ceo-coo], [cell]), but does not have the 3+ years of formal B2B SaaS product management experience required.",
     "pay_notes": "Pay not stated in the posting, and no specific salary figures were found in company evidence.",
@@ -237375,7 +237545,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -237405,15 +237575,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (The posting explicitly asks for '3+ years of product management experience', which exceeds Shlok's ~1.3 years of experience and represents a stretch/mismatch for a PM-1 role requiring a solid PM background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T13:30:13+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting explicitly asks for '3+ years of product management experience', which exceeds Shlok's ~1.3 years of experience and represents a stretch/mismatch for a PM-1 role requiring a solid PM background."
+   "reject_reason": null
   },
   {
    "id": "L1735",
@@ -237472,7 +237648,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager II at SurveyMonkey asking 3-5 years; your Ops and SQL background does not match the required B2B SaaS PM experience.",
     "fit_notes": "The posting asks for '3-5 years in product management' and 'B2B SaaS experience strongly preferred', plus 'Experience working on Role based permissions, platform initiatives across enterprise security, identity and access management preferred'. Shlok has about 1.3 years of total experience, primarily in Strategy & Operations at Ola Electric ([sop], [ceo-coo]), with only a brief technical product internship ([idekho]). He lacks the 3-5 years of dedicated PM experience and enterprise security background requested.",
     "pay_notes": "Pay not stated in the posting; no reliable evidence available for this role in India.",
@@ -237520,7 +237696,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -237550,15 +237726,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role asks for 3-5 years of product management experience with a preference for B2B SaaS and enterprise security/identity background, which exceeds Shlok's ~1.3 years of total experience and lacks direct PM product surface ownership.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T12:59:45+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role asks for 3-5 years of product management experience with a preference for B2B SaaS and enterprise security/identity background, which exceeds Shlok's ~1.3 years of total experience and lacks direct PM product surface ownership."
+   "reject_reason": null
   },
   {
    "id": "L1736",
@@ -238682,7 +238864,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Program Manager, SWA Claims at Amazon in Bengaluru, but asks 3+ years experience while you have 1.3 years.",
     "fit_notes": "The posting asks for \"3+ years of program or project management experience\", \"3+ years of working cross functionally with tech and non-tech teams experience\", and \"3+ years of defining and implementing process improvement initiatives using data and metrics experience\". Shlok has about 1.3 years of total experience. While his experience at Ola Electric with S&OP planning ([sop]) and logistics execution ([ceo-coo]) demonstrates cross-functional execution and data-driven process improvement, the 3+ year minimum experience requirement is a strict mismatch for his current tenure.",
     "pay_notes": "Pay was not stated in the posting, and no specific India salary figure was found in the evidence for this role.",
@@ -238731,7 +238913,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -238761,15 +238943,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 58: rejected (Amazon's Program Manager role requires 3+ years of experience, whereas Shlok has about 1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T13:31:13+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "Amazon's Program Manager role requires 3+ years of experience, whereas Shlok has about 1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L1746",
@@ -242660,7 +242848,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager 2 at Curefit in Bengaluru, asks 3+ years experience; your background is 1.3 years in operations and supply chain.",
     "fit_notes": "The posting asks for '3+ years of experience in product management, ideally within consumer or enterprise applications where operational complexity meets user empathy' and a bachelor's or master's degree from a highly regarded institution. Your IIT Guwahati background satisfies the tier 1 education requirement, and your technical internship at InsuranceDekho [idekho] involved building a Flask REST API and Chrome extension, but your main experience is in operations and supply chain ([sop], [ceo-coo]) rather than the requested 3+ years of PM experience.",
     "pay_notes": "Pay not stated in the job posting.",
@@ -242677,7 +242865,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -242707,10 +242895,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (The posting asks for 3+ years of experience in product management, whereas you have about 1.3 years and primarily operational/supply chain experience rather than dedicated PM experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-19T23:16:48+05:30",
-   "reject_reason": "The posting asks for 3+ years of experience in product management, whereas you have about 1.3 years and primarily operational/supply chain experience rather than dedicated PM experience.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -243811,7 +244005,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "BDM at Picky Assist Inc, asks 3-4 yrs, but your 1.3 years falls short of their minimum.",
     "fit_notes": "The posting asks for '3 - 4 years' prior industry related business development experience'. It does not require an MBA or consulting. Shlok has ~1.3 years of experience, which violates his rule against roles requiring more than 3 years minimum.",
     "pay_notes": "Pay not stated in the posting, and no pay evidence found in sources.",
@@ -243832,7 +244026,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -243862,15 +244056,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 43: rejected (The posting explicitly asks for 3 - 4 years of prior business development experience, exceeding Shlok's ~1.3 years and violating his strict rule.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T22:42:39+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting explicitly asks for 3 - 4 years of prior business development experience, exceeding Shlok's ~1.3 years and violating his strict rule."
+   "reject_reason": null
   },
   {
    "id": "L1786",
@@ -249550,7 +249750,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Senior Category Manager at AppsForBharat asks 3-7 yrs and category P&L ownership, which you do not have.",
     "fit_notes": "The posting asks for 3-7 years of experience managing a category or business with clear ownership of P&L, revenue, commercial strategy, and merchandising ('Own the end-to-end P&L for the South business'). Shlok has 1.3 years of experience in supply chain & operations planning (S&OP) and lacks P&L ownership and D2C/e-commerce category management experience.",
     "pay_notes": "No compensation details were provided in the job description or available evidence.",
@@ -249586,7 +249786,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -249616,20 +249816,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 34: rejected (The role requires prior category management experience and end-to-end P&L ownership in e-commerce/D2C, which Shlok explicitly lacks.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T14:42:44+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-26T14:58:22+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role requires prior category management experience and end-to-end P&L ownership in e-commerce/D2C, which Shlok explicitly lacks."
+   "reject_reason": null
   },
   {
    "id": "L1831",
@@ -250840,7 +251041,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Valeo asks 3-7 yrs exp and 2+ yrs in B2C PM; blocked by your 1.3 yrs in S&Ops and lack of B2C PM exp.",
     "fit_notes": "Posting asks for '3-7 Years' overall and 'Have 2+ years of experience in building B2C products' to 'take complete ownership of a product line'. Shlok has ~1.3 years total experience, primarily in Strategy & Operations at Ola Electric [sop, ceo-coo], with product exposure limited to a technical product internship [idekho] and college fest tech lead [alcheringa]. He lacks the mandatory 2+ years of full-time B2C product management experience.",
     "pay_notes": "No pay stated in the job posting or evidence.",
@@ -250889,7 +251090,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -250919,20 +251120,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 47: rejected (Requires 2+ years of experience building B2C products and 3-7 years overall experience; Shlok has 1.3 years total experience, primarily in Strategy & Operations.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T12:45:27+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "research_attempt": {
-    "at": "2026-11-21T22:30:21+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "Requires 2+ years of experience building B2C products and 3-7 years overall experience; Shlok has 1.3 years total experience, primarily in Strategy & Operations."
+   "reject_reason": null
   },
   {
    "id": "L1841",
@@ -253167,7 +253369,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager at Shipway, asks 2-4 yrs; your APM experience is limited to an internship.",
     "fit_notes": "The posting asks for 'Experience: 2–4 Years' and an Associate Product Manager to work with engineering, design, business, and operations. Shlok's product experience is limited to a technical product internship [idekho], while his primary full-time experience is in S&OP and supply chain [sop, mrp]. Furthermore, he has only ~1.3 years of experience against the 2-year minimum.",
     "pay_notes": "Pay not stated in posting.",
@@ -253184,7 +253386,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -253214,15 +253416,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 49: rejected (The posting asks for 2-4 years of experience, and Shlok has ~1.3 years, falling short of the 2-year minimum requirement.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T22:46:07+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The posting asks for 2-4 years of experience, and Shlok has ~1.3 years, falling short of the 2-year minimum requirement."
+   "reject_reason": null
   },
   {
    "id": "L1858",
@@ -255911,7 +256119,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "D2C Growth Manager at SILT Nutrition, asks 3-5 yrs and paid acquisition experience; your background is S&OP and supply chain.",
     "fit_notes": "The posting asks for 'performance or growth marketing experience at any D2C or FMCG brand' and 'hands-on in Meta Ads Manager, Google Ads, GA4 and Shopify' with 3 to 5 years ideally. Shlok's facts cover S&OP, inventory, and supply chain ([sop], [ceo-coo], [msl]), and technical product execution ([idekho]), but he lacks D2C paid acquisition, ROAS/CAC management, and Shopify growth experience.",
     "pay_notes": "Pay not stated in the posting.",
@@ -255926,7 +256134,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -255956,15 +256164,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (Role requires direct D2C or FMCG performance/growth marketing experience (running Meta/Google ads, Shopify CAC/ROAS), which is explicitly outside Shlok's S&OP, inventory, and supply chain background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-21T13:21:12+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "Role requires direct D2C or FMCG performance/growth marketing experience (running Meta/Google ads, Shopify CAC/ROAS), which is explicitly outside Shlok's S&OP, inventory, and supply chain background."
+   "reject_reason": null
   },
   {
    "id": "L1879",
@@ -256442,7 +256656,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Operations Manager 5 at U.S. Bank in Chennai, asks 5+ yrs; your 1.3 years of experience falls short of this requirement.",
     "fit_notes": "The posting asks for a 'Bachelor’s degree, or equivalent work experience' and 'Typically five or more years of relevant experience'. While Shlok has strong operational background at Ola Electric ([sop], [ceo-coo]), he only has about 1.3 years of experience, failing the 5+ years requirement. The location is also in Chennai, whereas Shlok targets Bengaluru or remote first.",
     "pay_notes": "Pay not stated in the posting or evidence.",
@@ -256488,7 +256702,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -256518,20 +256732,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 43: rejected (The posting asks for five or more years of relevant experience, which exceeds Shlok's 1.3 years of experience and violates his 3-year maximum rule.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-29T13:33:43+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-28T22:48:17+05:30",
-    "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4492721724",
-    "by": "research-worker"
-   },
-   "reject_reason": "The posting asks for five or more years of relevant experience, which exceeds Shlok's 1.3 years of experience and violates his 3-year maximum rule."
+   "reject_reason": null
   },
   {
    "id": "L1883",
@@ -257707,7 +257922,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Business Analyst at CheQ asks 1-2 yrs in consumer product analytics and A/B testing; your background is in S&OP supply chain operations.",
     "fit_notes": "Posting asks for 1-2 years in business/data analytics at a startup/consumer tech company, focusing on user behavior, conversion funnels, retention segmentation, and A/B testing using SQL, Excel/Python, and visualization tools. While Shlok has a quantitative B.Tech from IIT Guwahati and SQL/Python skills, his 1.3 years of work experience ([sop], [msl], [mrp], [ceo-coo], [o2d]) is in supply chain S&OP and manufacturing operations, not consumer product analytics.",
     "pay_notes": "Pay is not stated in the posting and no reliable pay evidence was found for Cheq Digital. Standard Business Analyst roles at 1-2 YOE rarely reach Rs 24.5 LPA fixed.",
@@ -257722,7 +257937,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -257752,15 +257967,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 48: rejected (The role asks for 1-2 years of experience in product and consumer analytics (user funnels, retention, A/B testing), which does not align with Shlok's heavy supply chain and S&OP operations background at Ola Electric.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-21T22:09:01+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": "The role asks for 1-2 years of experience in product and consumer analytics (user funnels, retention, A/B testing), which does not align with Shlok's heavy supply chain and S&OP operations background at Ola Electric."
+   "reject_reason": null
   },
   {
    "id": "L1893",
@@ -262003,7 +262224,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Category Manager at The Wedding Company, asks 3-5 yrs and category experience; your S&OP work at Ola does not fit.",
     "fit_notes": "The posting asks for '3–5 years work experience' and 'Having spent 2-5 years in category management'. Shlok has about 1.3 years of total experience [ceo-coo] and no background in category management (he lacks quick-commerce, D2C, or used-car P&L ownership). While he owned S&OP production planning and finished goods inventory [sop, ceo-coo], this does not satisfy the direct category management and P&L requirement asked by the employer.",
     "pay_notes": "Pay is not stated in the posting, and no salary figures are present in the evidence for this company.",
@@ -262049,7 +262270,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -262079,10 +262300,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 53: rejected (The role asks for 3-5 years of work experience and 2-5 years specifically in category management, whereas Shlok has ~1.3 years total experience and no category management or P&L ownership background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-22T03:27:01+05:30",
-   "reject_reason": "The role asks for 3-5 years of work experience and 2-5 years specifically in category management, whereas Shlok has ~1.3 years total experience and no category management or P&L ownership background.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -264753,7 +264980,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Google Ads Customer Lifecycle PM asks 3+ yrs of product management you do not have; strong brand, weak fit.",
     "fit_notes": "Google PM, Ads: minimum 3 years of product management experience plus 0-to-1 launch; Shlok has none in PM roles. Read from stored JD.",
     "pay_notes": "No pay evidence read.",
@@ -264763,7 +264990,7 @@
     "researched_at": "2026-11-23T09:30:23+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -264793,15 +265020,16 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 45: rejected (Google PM, Ads: minimum 3 years of product management experience plus 0-to-1 launch; Shlok has none in PM roles. Read from stored JD.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-23T09:30:23+05:30",
-   "research_attempt": {
-    "at": "2026-11-22T22:08:44+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "Google PM, Ads: minimum 3 years of product management experience plus 0-to-1 launch; Shlok has none in PM roles. Read from stored JD.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -269042,7 +269270,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Product Manager at GRIPIT in Ahmedabad, asks 2-4 yrs; your experience is 1.3 yrs.",
     "fit_notes": "The posting asks for '2–4 years of experience in product management, NPD or consumer durables' and a 'B.E./B.Tech in Mechanical, Electrical, Electronics or Industrial Engineering. MBA in Operations or Product Management is an advantage.' Shlok has a B.Tech in Electrical and Electronics Engineering from IIT Guwahati and has done extensive production planning and supply chain work ([sop], [ceo-coo]), but his total experience is about 1.3 years, which does not meet the 2-year minimum.",
     "pay_notes": "Pay not stated in the posting.",
@@ -269066,7 +269294,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -269096,10 +269324,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (The posting asks for 2-4 years of experience, and Shlok has about 1.3 years, making him fall short of the 2-year minimum requirement.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-24T02:13:29+05:30",
-   "reject_reason": "The posting asks for 2-4 years of experience, and Shlok has about 1.3 years, making him fall short of the 2-year minimum requirement.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -270769,7 +271003,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Cisco Business Operations Manager (CX strategy/planning), but asks Bachelors + 5 yrs or Masters + 2 yrs; you have 1.3.",
     "fit_notes": "Read JD on LinkedIn 2026-11-24: minimum qualification Bachelors+5 yrs or Masters+2 yrs; PO/SOW management scope. Not met.",
     "pay_notes": "",
@@ -270779,7 +271013,7 @@
     "researched_at": "2026-11-24T12:32:10+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -270809,10 +271043,16 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 43: rejected (Posting asks Bachelors + 5 years (or Masters + 2); Shlok has 1.3 yrs and no Masters)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-24T12:32:10+05:30",
-   "reject_reason": "Posting asks Bachelors + 5 years (or Masters + 2); Shlok has 1.3 yrs and no Masters",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -272096,7 +272336,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Operations Manager I at Concentrix requires managing BPO Team Leaders and SLAs; you lack full-time team management experience.",
     "fit_notes": "The posting requires supervising and coaching a group of Team Leaders, hiring/managing direct reports, and driving client SLAs in FinCrime/KYB/Transaction Monitoring. Shlok has 1.3 years of experience in supply chain S&OP and tech product, lacks BPO/KYB background, and specifically does not have people management experience of a full-time team.",
     "pay_notes": "No pay stated in the posting, and no specific India compensation evidence provided for Concentrix Operations Manager I.",
@@ -272142,7 +272382,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -272172,15 +272412,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 33: rejected (The role requires supervising a group of Team Leaders and managing full-time operations teams in FinCrime/BPO, but Shlok has no people management experience of a full-time team and no relevant background in BPO/KYB operations.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-24T16:10:43+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": "The role requires supervising a group of Team Leaders and managing full-time operations teams in FinCrime/BPO, but Shlok has no people management experience of a full-time team and no relevant background in BPO/KYB operations."
+   "reject_reason": null
   },
   {
    "id": "L2012",
@@ -272486,7 +272732,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Business Development Manager at Team Pumpkin, asks 3-4 yrs; requires sales experience that does not match your S&OP background.",
     "fit_notes": "The posting asks for '3 -4 years of experience in business development, customer service, or sales roles' and a 'proven track record of generating leads'. Shlok has ~1.3 years of experience in Strategy & Operations at Ola Electric, with no primary background in direct sales or business development. No MBA or consulting is required.",
     "pay_notes": "Pay is not stated in the posting ('Competitive salary and performance-based incentives'). No pay evidence found in sources.",
@@ -272532,7 +272778,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -272562,20 +272808,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 45: rejected (The role requires 3-4 years of experience, exceeding Shlok's ~1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T03:32:58+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-26T03:40:05+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role requires 3-4 years of experience, exceeding Shlok's ~1.3 years."
+   "reject_reason": null
   },
   {
    "id": "L2015",
@@ -276314,7 +276561,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager at Scoutit, asks 3+ yrs PM and fintech experience; you have 1.3 yrs and lack fintech.",
     "fit_notes": "The posting asks for 'Platform Product Experience: 3+ years in product management, with a proven track record of shipping technical, platform-based products' and 'FinTech / Payments Foundation: Practical experience in payments, billing, invoicing, or related financial transaction processing environments.' It does not mention an MBA or consulting. Shlok has about 1.3 years of experience, failing the 3+ years minimum requirement, and has no fintech or payments background.",
     "pay_notes": "Pay not stated in the posting.",
@@ -276329,7 +276576,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -276395,15 +276642,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (The posting asks for '3+ years in product management', and Shlok has about 1.3 years of experience. Furthermore, he lacks the required 'FinTech / Payments Foundation' experience.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T03:05:14+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "bin": {
     "at": "2026-11-27T03:31:23+05:30",
     "reason": "the posting says \"No longer accepting applications\"",
     "by": "research-worker"
    },
-   "reject_reason": "The posting asks for '3+ years in product management', and Shlok has about 1.3 years of experience. Furthermore, he lacks the required 'FinTech / Payments Foundation' experience.",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -278821,7 +279074,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Technical Program Manager at Google, asks 2+ yrs; your experience is 1.3 years and lacks central security infrastructure work.",
     "fit_notes": "The posting asks for \"2 years of experience in technical program management\" and \"Experience with central security infrastructure\". Shlok has about 1.3 years of experience and his background is in S&OP, inventory, and operations ([sop], [ceo-coo]) rather than technical program management or central security infrastructure.",
     "pay_notes": "Pay not stated in the job posting.",
@@ -278867,7 +279120,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -278897,10 +279150,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 52: rejected (Experience gap: requires 2 years of technical program management experience, and he has only about 1.3 years in total.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-25T04:27:53+05:30",
-   "reject_reason": "Experience gap: requires 2 years of technical program management experience, and he has only about 1.3 years in total.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -279334,7 +279593,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Program Manager at HuntingCube, asks 3-6 yrs, but your experience is ~1.3 yrs.",
     "fit_notes": "The posting asks for \"3–6 years of experience in a Program Manager, Product Manager, or Business Analyst role\" and the ability to \"independently write clear and structured Product Requirement Documents (PRDs)\". No MBA or consulting is required. Shlok has ~1.3 years of experience, violating the strict max 3-year rule. While his execution and stakeholder management skills map to the requirements, the experience gatekeeper fails.",
     "pay_notes": "Pay is not stated in the posting, and no credible pay evidence is available in the provided sources.",
@@ -279357,7 +279616,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -279387,20 +279646,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The posting asks for 3-6 years of experience, which exceeds Shlok's limit of up to 3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T03:41:10+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-25T14:36:31+05:30",
-    "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "by": "research-worker"
-   },
-   "reject_reason": "The posting asks for 3-6 years of experience, which exceeds Shlok's limit of up to 3 years."
+   "reject_reason": null
   },
   {
    "id": "L2073",
@@ -283673,7 +283933,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Associate Growth Manager at Pocket FM, asks 2+ yrs; your supply chain facts do not map to AI growth.",
     "fit_notes": "The posting asks for '2+ years in a startup or similarly fast-paced, ambiguous environment' and experience with AI/content creation tools. Shlok has about 1.3 years of experience and lacks an AI-product or growth background, making this a stretch/gap despite his IIT/Ola background.",
     "pay_notes": "Pay not stated in the posting.",
@@ -283719,7 +283979,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -283749,20 +284009,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role requires 2+ years of experience, but Shlok has only about 1.3 years. Additionally, it asks for an AI-product/growth background with a work sample, which does not map well to his core S&OP/supply chain profile.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T03:06:07+05:30",
+   "updated_at": "2026-11-29T18:56:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "research_attempt": {
-    "at": "2026-11-27T03:33:49+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "The role requires 2+ years of experience, but Shlok has only about 1.3 years. Additionally, it asks for an AI-product/growth background with a work sample, which does not map well to his core S&OP/supply chain profile."
+   "reject_reason": null
   },
   {
    "id": "L2111",
@@ -285920,7 +286181,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "AI Product Manager at Synechron, but asks 10+ yrs experience and you have 1.3 yrs.",
     "fit_notes": "The posting states 'Synechron is seeking an AI Product / Program Management Manager with 10+ years of experience'. Shlok has about 1.3 years of experience. His SAP and AI product exposure ([cell]) do not bridge a nearly 8-year experience gap.",
     "pay_notes": "Pay not stated.",
@@ -285966,7 +286227,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -285996,10 +286257,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 34: rejected (The posting asks for 10+ years of experience and he only has about 1.3 years.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T03:37:50+05:30",
-   "reject_reason": "The posting asks for 10+ years of experience and he only has about 1.3 years.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -289868,7 +290135,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "PM for PhonePe treasury and settlement platforms, asks 2-4 yrs PM; you have no PM or payments experience, only the working-capital angle.",
     "fit_notes": "Posting opened on LinkedIn 2026-11-26, live. Weak overlaps: S&OP working-capital cut of 40%, Flask REST API at InsuranceDekho. Missing: full-time PM experience, fintech, bank/network integrations.",
     "pay_notes": "Ranges are wide and self-reported; Levels.fyi median total comp about 42 LPA India (includes stock). Not confirmed as fixed pay for this level.",
@@ -289878,7 +290145,7 @@
     "researched_at": "2026-11-26T16:25:06+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -289908,10 +290175,16 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 57: rejected (Asks 2-4 yrs as a Product Manager on treasury, settlement and bank-API integrations; Shlok has no PM role and no payments/treasury background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T16:25:06+05:30",
-   "reject_reason": "Asks 2-4 yrs as a Product Manager on treasury, settlement and bank-API integrations; Shlok has no PM role and no payments/treasury background.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -290932,7 +291205,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "APM at ShareChat on AI content and creator marketplace, asks 1-2 yrs; needs prototyping with AI tools and product ownership you lack.",
     "fit_notes": "Codeforces and the Flask API internship partly map; no consumer product ownership. Posting page opened on LinkedIn 2026-11-26 with no closed notice.",
     "pay_notes": "No external pay evidence gathered this run.",
@@ -290942,7 +291215,7 @@
     "researched_at": "2026-11-26T16:26:36+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -290972,10 +291245,16 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 54: rejected (Needs hands-on AI-native product building and PM experience; no PM background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-26T16:26:36+05:30",
-   "reject_reason": "Needs hands-on AI-native product building and PM experience; no PM background.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -292817,7 +293096,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Community Program Manager at Meesho, asks 2-4 yrs; your Ola Ops work does not fit this community role.",
     "fit_notes": "The posting asks for '2–4 years at a high-growth B2C startup' and experience in community health, engagement, and retention. Shlok has about 1.3 years of experience and his background is in S&OP planning, inventory, and supply chain operations ([sop], [ceo-coo]), which does not map to managing a retailer community.",
     "pay_notes": "Pay is not stated in the posting, and no specific salary figures were found in the evidence sources.",
@@ -292863,7 +293142,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -292893,10 +293172,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 54: rejected (The role asks for 2-4 years of experience, but Shlok has about 1.3 years of experience. Furthermore, it focuses on community building and content operations for Kirana Club rather than his core Strategy & Operations or Product priorities.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T03:32:09+05:30",
-   "reject_reason": "The role asks for 2-4 years of experience, but Shlok has about 1.3 years of experience. Furthermore, it focuses on community building and content operations for Kirana Club rather than his core Strategy & Operations or Product priorities.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -292959,7 +293244,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Assistant Program Manager (Growth) at Meesho, asks 2-4 yrs; your 1.3 yrs of experience falls short.",
     "fit_notes": "The posting asks for '2–4 years in growth at a B2C high-growth startup'. Shlok has about 1.3 years of experience. While he has strong data and execution experience from Ola Electric, he does not meet the minimum experience threshold.",
     "pay_notes": "Pay not stated in posting; evidence from Kotak Neo notes Meesho Q1 FY27 NMV grows 34% to ₹11,614 Crore [S6], but exact fixed pay for this role is unknown.",
@@ -293005,7 +293290,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -293035,10 +293320,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 60: rejected (The posting requires 2-4 years in growth at a B2C high-growth startup, and Shlok has about 1.3 years of total experience, falling short of the minimum 2 years asked.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T03:32:24+05:30",
-   "reject_reason": "The posting requires 2-4 years in growth at a B2C high-growth startup, and Shlok has about 1.3 years of total experience, falling short of the minimum 2 years asked.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -293968,7 +294259,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Category Manager at Opptra (Bengaluru, global brand franchising), but it asks 5+ yrs incl. 2+ in eCommerce and electronics category experience.",
     "fit_notes": "Hard experience gap; no matching facts.",
     "pay_notes": "Not stated.",
@@ -293978,7 +294269,7 @@
     "researched_at": "2026-11-27T09:28:52+05:30",
     "by": "lead-scout"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -294008,15 +294299,16 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 39: rejected (Posting (read on LinkedIn today) asks 5+ years with 2+ in eCommerce and electronics category expertise; Shlok has 1.3 years and no category P&L ownership.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-27T09:28:52+05:30",
-   "research_attempt": {
-    "at": "2026-11-27T03:28:54+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
-    "by": "research-worker"
-   },
-   "reject_reason": "Posting (read on LinkedIn today) asks 5+ years with 2+ in eCommerce and electronics category expertise; Shlok has 1.3 years and no category P&L ownership.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -300595,7 +300887,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Product Manager II at Spotnana, asks 2+ years of product management experience; your background is in operations and strategy.",
     "fit_notes": "The posting asks for '2+ years of experience in product management, preferably in a SaaS or technology product environment within the travel industry' and a 'Bachelor's degree in Computer Science, Engineering or a related field'. Shlok has about 1.3 years of experience and his background is in S&OP, inventory, and supply chain operations at Ola Electric rather than traditional product management (though he has a technical product intern background at InsuranceDekho [idekho]). Furthermore, the pay is not stated and the 2+ years requirement slightly exceeds his current tenure.",
     "pay_notes": "Pay is not stated in the posting, and no pay evidence was found in the search results.",
@@ -300643,7 +300935,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -300673,10 +300965,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role requires '2+ years of experience in product management', and Shlok has 1.3 years of total experience with a background in operations/strategy rather than direct product management.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T03:12:55+05:30",
-   "reject_reason": "The role requires '2+ years of experience in product management', and Shlok has 1.3 years of total experience with a background in operations/strategy rather than direct product management.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -301997,7 +302295,7 @@
     ]
    },
    "research": {
-    "done": true,
+    "done": false,
     "headline": "Growth Manager at Bambinos.live asks 2-5 yrs in growth marketing; your background is S&OP and supply chain.",
     "fit_notes": "The posting asks for '2–5 years of experience in growth marketing or performance marketing, preferably in B2C, EdTech, or subscription-based businesses' and hands-on experience with WhatsApp, email lifecycle, and Google Ads. Shlok has 1.3 years of experience primarily in S&OP planning, inventory management, and fulfillment operations (e.g., [sop], [ceo-coo]), lacking performance marketing and growth campaign experience.",
     "pay_notes": "Pay not stated in the posting.",
@@ -302012,7 +302310,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "rejected",
+   "stage": "new",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -302042,10 +302340,16 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 51: rejected (The role requires 2-5 years of experience in growth and performance marketing (WhatsApp journeys, Google Ads, DSPs), which does not match Shlok's S&OP and supply chain background.)"
+    },
+    {
+     "at": "2026-11-29T18:56:58+05:30",
+     "actor": "supervisor",
+     "event": "requeued",
+     "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
     }
    ],
-   "updated_at": "2026-11-28T03:14:07+05:30",
-   "reject_reason": "The role requires 2-5 years of experience in growth and performance marketing (WhatsApp journeys, Google Ads, DSPs), which does not match Shlok's S&OP and supply chain background.",
+   "updated_at": "2026-11-29T18:56:58+05:30",
+   "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

@@ -294004,9 +294004,15 @@
      "actor": "send-track",
      "event": "apply_kit",
      "detail": "application answers prepared"
+    },
+    {
+     "at": "2026-11-29T20:59:38+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 65 -> 76"
     }
    ],
-   "updated_at": "2026-11-27T16:04:38+05:30",
+   "updated_at": "2026-11-29T20:59:38+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -294020,6 +294026,30 @@
     "job_url": "https://jobs.lever.co/meesho/47e8e25f-1cef-44cd-b2fa-ad84ed5685f8",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:59:38+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 76,
+    "base_score": 65,
+    "missing": [
+     "communication",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "recurring problems",
+     "root cause",
+     "issue resolution",
+     "retailers",
+     "systems",
+     "kirana"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L2191.pdf",
+    "notes": [],
+    "headline": "Program Management | Strategy and Operations | Process Improvement"
    }
   },
   {

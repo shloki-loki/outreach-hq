@@ -16238,9 +16238,9 @@
    },
    "stage": "qualified",
    "outcome": null,
-   "applied_at": null,
+   "applied_at": "2026-11-29T19:29:05+05:30",
    "apply": {
-    "status": "kit_ready",
+    "status": "applied",
     "notes": "",
     "answers": {
      "Why this role (cover note)": "Zamp's mission to build digital employees for finance and operations teams requires translating manual execution into clean workflow logic. At InsuranceDekho, I built a Flask API and Chrome extension to automate manual forms, cutting response times by 40%. At Ola Electric, I've mapped operational bottlenecks across inventory and set up production planning that cut working capital by 40% in 2.5 months. I'm drawn to Zamp's work with global organisations like Uber and Stripe, and I can take on process mapping and workflow building straight away."
@@ -16596,9 +16596,15 @@
      "actor": "writer",
      "event": "apply_kit",
      "detail": "application note written (free model)"
+    },
+    {
+     "at": "2026-11-29T19:29:05+05:30",
+     "actor": "shlok",
+     "event": "applied",
+     "detail": "application submitted"
     }
    ],
-   "updated_at": "2026-11-29T14:08:30+05:30",
+   "updated_at": "2026-11-29T19:29:05+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",

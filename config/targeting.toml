@@ -64,6 +64,8 @@ patterns = [
   "growth manager", "category manager", "operations manager", "supply chain manager",
   "partnerships manager", "expansion manager", "city (head|manager|lead)", "launch manager",
   "product operations", "revenue operations", "strategy & planning", "planning manager",
+  # 2026-11-29, Shlok's role list: AI product and AI strategy roles
+  "\\bai (product|strategist|strategy)", "product strategist", "\\bgen ?ai (product|strategy)",
 ]
 
 [[tiers]]
@@ -110,6 +112,10 @@ keywords = [
   # 2026-11-23, Shlok: keywords from his resume
   "\"business development\"", "\"business strategy\"", "\"strategy manager\"", "\"strategy associate\"",
   "\"corporate strategy\"", "\"founders office\"", "\"strategy & operations\"",
+  # 2026-11-29, Shlok's role list (Product, Analyst, AI). Analyst and APM roles usually ask 0-3 years, which
+  # is where his 1.3 years fits; the 24.5 LPA floor still applies (his answer: 24-28 LPA).
+  "\"product analyst\"", "\"data analyst\"", "\"business analyst\"", "\"associate program manager\"",
+  "\"AI product manager\"", "\"product manager\" AI", "\"AI strategist\"", "\"AI strategy\"",
 ]
 locations = ["Bengaluru, Karnataka, India", "India"]
 posted_within = "r604800"   # seconds: r86400 = 24h, r604800 = 7 days
@@ -118,7 +124,8 @@ detail_fetches_per_run = 25 # job descriptions read per run (LinkedIn rate-limit
 
 [instahyre]
 queries = ["founder's office", "chief of staff", "strategy", "business operations", "program manager", "product manager",
-  "category manager", "operations manager", "business analyst", "growth manager", "supply chain planning", "revenue operations"]
+  "category manager", "operations manager", "business analyst", "growth manager", "supply chain planning", "revenue operations",
+  "product analyst", "data analyst", "associate product manager", "ai product manager"]
 locations = ["Bangalore", "Work From Home"]
 
 [yc]

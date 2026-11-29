@@ -9,6 +9,8 @@ quality contract). This file is the short list you must not break.
 - **Emails are sent only after Shlok approves them on the site.** Never send, approve, switch `mode`,
   post, message or log in anywhere for him. Nothing is ever automated on LinkedIn.
 - **Beltech never appears in emails or notes.** No pay, CTC or notice period in a message.
+- **The tailored resume never says what `config/resume/base.tex` does not.** Never loosen `outreach/resume.py:check_bullet`
+  or add a skill to `config/resume/skills.toml` `confirmed` without Shlok's yes. (Beltech stays on the resume.)
 - **Never ask for, print or commit a secret** (passwords, App Passwords, tokens, API keys).
 - All data reads and writes go through `python3 -m outreach ...`. Never edit `data/` by hand or with git.
   Run pipeline commands one at a time in the foreground; they queue behind a lock.

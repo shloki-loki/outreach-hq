@@ -1,0 +1,54 @@
+# The only skills the resume tailor may put on the Technical Skills lines (Shlok, 2026-11-29: "reword + confirmed
+# skills, but you can go a bit aggressive on some particular things such as skills (not too aggressive)").
+#
+#   have      = on the resume today
+#   stretch   = honest re-wordings of work the resume already shows (the bullet that backs each is noted)
+#   confirmed = Shlok said yes in chat; add a skill here only after he confirms it
+#
+# Each line keeps its label and stays one printed line. The tailor picks and orders items for the job.
+
+[[line]]
+label = "Strategy and Operations"
+have = ["Production and Inventory planning", "Working capital", "GTM", "Supply Chain Management"]
+stretch = [
+  "S&OP",                         # Ola: owned S&OP production planning
+  "Demand Planning",              # Ola: 3-month rolling plans, DRR-based rebalancing
+  "Business Case Development",    # Beltech: owned business case and GTM
+  "Program Management",           # Ola: designed and deployed the MSL program
+  "Cross-functional Collaboration", # Ola: partnered with cross-functional teams
+  "Stakeholder Management",       # Ola: worked with COO and CEO
+  "Process Improvement",          # Ola: O2D 32 to 14 days, stock-outs -20%
+  "Logistics Optimisation",       # Ola: milk runs, trucking efficiency +33%
+  "Procurement",                  # Ola: Raw Material Manager, SAP Ariba
+  "Bid Strategy",                 # Beltech: bid/no-bid framework
+  "Market Research",              # Beltech: new revenue streams; CBS case competition
+  "KPI Design",                   # Outreach HQ: KPI dashboard
+]
+confirmed = []
+
+[[line]]
+label = "Business Tools"
+have = ["SAP ERP (MM, PP)", "SAP Ariba", "Advanced Excel", "SQL", "Tableau", "PowerPoint", "Google Sheets", "Notion"]
+stretch = [
+  "Dashboards",                   # Outreach HQ KPI dashboard; SupeRR dashboard
+  "Data Visualisation",           # same
+  "Financial Modelling",          # working-capital and business-case work (Excel)
+]
+confirmed = []
+
+[[line]]
+label = "Tech and AI"
+have = ["Python", "TypeScript", "React", "Next.js", "LLM APIs", "multi-agent workflows", "A/B testing", "GitHub Actions", "Vercel"]
+stretch = [
+  "AI Agents",                    # Outreach HQ multi-agent system
+  "Prompt Engineering",           # Outreach HQ, CATE
+  "Workflow Automation",          # Outreach HQ: man-hours -87-90%
+  "Generative AI",                # Outreach HQ, CATE
+  "Data Analysis",                # SupeRR: 200K+ deliveries
+  "Experimentation",              # Outreach HQ continuous A/B tests
+  "REST APIs",                    # InsuranceDekho: Flask REST API (profile.toml)
+  "Flask",                        # InsuranceDekho (profile.toml)
+  "C++",                          # profile.toml programming skills; Codeforces Expert
+  "Java",                         # profile.toml programming skills
+]
+confirmed = []

@@ -56,7 +56,8 @@ def new_message_id(box: Mailbox) -> str:
 
 
 def build(box: Mailbox, to: str, subject: str, body: str, *, message_id: str, to_name: str = "",
-          in_reply_to: str | None = None, attachment: Path | None = None) -> EmailMessage:
+          in_reply_to: str | None = None, attachment: Path | None = None,
+          attachment_name: str = "") -> EmailMessage:
     message = EmailMessage()
     message["From"] = formataddr((box.name, box.address))
     message["To"] = formataddr((to_name, to)) if to_name else to
@@ -68,7 +69,8 @@ def build(box: Mailbox, to: str, subject: str, body: str, *, message_id: str, to
         message["References"] = in_reply_to
     message.set_content(body)
     if attachment:
-        message.add_attachment(attachment.read_bytes(), maintype="application", subtype="pdf", filename=attachment.name)
+        message.add_attachment(attachment.read_bytes(), maintype="application", subtype="pdf",
+                               filename=attachment_name or attachment.name)
     return message
 
 

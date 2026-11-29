@@ -79,6 +79,7 @@ export default async function LeadsPage({ searchParams }) {
         experience: experience(lead) || (lead.source === 'manual' ? '' : 'Experience not stated'), experienceKnown: lead.exp_min != null,
         posted: lead.posted_at && daysAgo(lead.posted_at) !== null ? `Posted ${daysAgo(lead.posted_at)}d ago` : '',
         people: (lead.contacts || []).filter((c) => c.linkedin_url).length,
+        ats: lead.resume?.score ?? null,
         listed: lead.stage === 'qualified' && lead.open !== false,
         appliedAt: applied, appliedDays: daysAgo(applied), followUp: followUp(lead), outcome: lead.outcome || null,
         closed, checkIn: Boolean(applied) && !closed && !['interview', 'offer'].includes(lead.outcome)

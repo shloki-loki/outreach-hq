@@ -24,8 +24,8 @@ export default function JobActions({ lead }) {
           </>
         ) : lead.apply_url ? (
           <a className="button primary" href={lead.apply_url} target="_blank" rel="noreferrer"
-            onClick={() => { setApplied(true); run(() => markApplied(lead.id), 'Marked applied.', () => setApplied(false)); }}>Apply</a>
-        ) : <span className="muted">No apply link</span>}
+            onClick={() => { setApplied(true); run(() => markApplied(lead.id), 'Marked applied.', () => setApplied(false)); }}>Open application</a>
+        ) : <button type="button" className="button primary" onClick={() => { setApplied(true); run(() => markApplied(lead.id), 'Marked applied.', () => setApplied(false)); }}>Mark applied</button>}
         {lead.outcome !== 'interview'
           ? <button type="button" className="button quiet" onClick={() => run(() => setOutcome(lead.id, 'interview'), 'Marked as an interview.')}>Got an interview</button>
           : <span className="pill tone-win">Interview</span>}

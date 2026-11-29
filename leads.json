@@ -301500,7 +301500,21 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Balaji Koustubha",
+     "title": "Co-founder, CredResolve",
+     "role_type": "founder",
+     "linkedin_url": "",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Co-founder per funding coverage (startuptalky, entrackr); EIR works directly with founders per JD",
+     "found_at": "2026-11-29T09:28:35+05:30"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -301520,9 +301534,15 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 63: qualified"
+    },
+    {
+     "at": "2026-11-29T09:28:35+05:30",
+     "actor": "email-finder",
+     "event": "contact_added",
+     "detail": "Balaji Koustubha (founder)"
     }
    ],
-   "updated_at": "2026-11-29T09:28:29+05:30",
+   "updated_at": "2026-11-29T09:28:35+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:36:30+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",

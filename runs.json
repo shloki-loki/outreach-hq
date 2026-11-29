@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T18:02:41+05:30",
-   "agent": "supervisor/check",
-   "ok": true,
-   "summary": "Deterministic checks passed",
-   "stats": {
-    "alerts": 0,
-    "open_work": 169
-   }
-  },
-  {
    "at": "2026-11-27T18:05:14+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3453,6 +3443,17 @@
     "no_posting": 1,
     "failed": 0,
     "out_of_quota": 0
+   }
+  },
+  {
+   "at": "2026-11-29T21:00:10+05:30",
+   "agent": "people-finder",
+   "ok": true,
+   "summary": "0 companies searched on LinkedIn, 0 people added; stopped: Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap",
+   "stats": {
+    "leads": 0,
+    "people_added": 0,
+    "skipped": "Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap"
    }
   }
  ]

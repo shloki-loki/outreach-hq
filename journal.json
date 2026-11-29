@@ -16874,6 +16874,15 @@
    "title": "Lead agent: why 90% were rejected, and fixes",
    "detail": "Audit of 818 rejected out of 967 researched job leads: about 6 in 10 cite experience, mostly Manager titles asking 3-8 years (so yes, most postings in these searches ask 3+ years). But 69 were rejected for asking only 1-3 years 'because he has 1.3', against his rule; the research prompt now says a minimum of 3 years or less is a fit and treats him as a generalist, and the checker refuses an experience-only reject within the limit. Those 69 are back in the research queue. Pay below the floor caused 27 rejections; model judgment on function/location/fit about 220. Added Groq as a second free model after Gemini (needs the GROQ_API_KEY secret). The live check now looks for postings it cannot open on the company's own job board or careers page (found = live; not found never bins). LinkedIn's public search ignores its experience filter, tested. PR 24.",
    "ref": "e2b833da"
+  },
+  {
+   "id": "J1876",
+   "at": "2026-11-29T19:05:16+05:30",
+   "by": "follow-up/track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "0 replies, 0 bounces, 1 follow-ups due",
+   "ref": ""
   }
  ]
 }

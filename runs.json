@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T17:13:29+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
-   "stats": {
-    "sent": 10,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-27T17:21:12+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3425,6 +3415,19 @@
    "ok": true,
    "summary": "38 open issues (1 new, 2 diagnosed today), 0 fixed, reply rate 3.0%, bounce rate 5.2%",
    "stats": {}
+  },
+  {
+   "at": "2026-11-29T20:25:17+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 1 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 1
+   }
   }
  ]
 }

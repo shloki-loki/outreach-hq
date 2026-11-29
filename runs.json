@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T03:05:23+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T03:25:11+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3408,6 +3401,18 @@
    "stats": {
     "sent": 0,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-29T12:47:59+05:30",
+   "agent": "live-check",
+   "ok": true,
+   "summary": "1326 postings checked: 281 live, 9 moved to the Bin, 1791 could not be checked",
+   "stats": {
+    "checked": 1326,
+    "live": 281,
+    "binned": 9,
+    "unknown": 1791
    }
   }
  ]

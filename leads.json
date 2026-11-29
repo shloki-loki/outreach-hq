@@ -205465,8 +205465,8 @@
     "why": "LinkedIn rate limit; skipped this run"
    },
    "research_attempt": {
-    "at": "2026-11-28T14:06:52+05:30",
-    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
+    "at": "2026-11-29T13:29:36+05:30",
+    "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4489895812",
     "by": "research-worker"
    }
   },

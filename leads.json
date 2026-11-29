@@ -301460,17 +301460,17 @@
    "exp_text": "Seniority level Executive Employment type Full-time Industries Financial Services",
    "stretch": false,
    "pay": {
-    "stated": null,
+    "stated": "Competitive fixed compensation plus founding-team ESOPs (no figure)",
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "LinkedIn JD",
     "fit": "Unknown"
    },
    "score": {
     "rules": 74,
-    "research": null,
-    "total": 74,
+    "research": 56,
+    "total": 63,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -301480,15 +301480,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "EIR at seed/pre-Series A collections-AI startup (Gurugram, on-site), asks 2-8 yrs and 0-to-1 ownership; your MSL program and Alcheringa builds map, pay unknown.",
+    "fit_notes": "JD (LinkedIn page opened 2026-11-29, live) asks 2-8 yrs, Tier-1 B.Tech, owning a 0-to-1 initiative, GTM, P&L. Matches: MSL program designed from scratch (msl), Alcheringa ticketing portal and 300% sales growth (alcheringa), direct CEO/COO partnership (ceo-coo). Gaps: asks 2+ yrs (he has 1.3), no founder/startup-operator or P&L ownership, on-site Gurugram not Bengaluru.",
+    "pay_notes": "No figure in JD. No AmbitionBox page found for CredResolve; Glassdoor shows 4.0 from 6 reviews, no salary data read. Unknown.",
+    "culture_notes": "Founded 2023 by IIT Roorkee alumni Balaji Koustubha and Vijay Kumar; seed $1.1M Mar 2025 (Unleash Capital), pre-Series A Apr 2026 led by Merak Ventures, amount undisclosed. Glassdoor 4.0 from 6 reviews (small sample).",
+    "hook": "Pre-Series A led by Merak Ventures in April 2026, expanding collections platform from 10 to 15 states.",
+    "hook_source": "https://startuptalky.com/news/credresolve-raises-pre-series-a-funding",
+    "researched_at": "2026-11-29T09:28:29+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -301512,14 +301514,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 74"
+    },
+    {
+     "at": "2026-11-29T09:28:29+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 63: qualified"
     }
    ],
-   "updated_at": "2026-11-28T15:03:56+05:30",
+   "updated_at": "2026-11-29T09:28:29+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:36:30+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": null
   },
   {
    "id": "L2277",

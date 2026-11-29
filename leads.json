@@ -253650,9 +253650,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Shrinidhi Bharathur (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-29T22:52:29+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 64"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-11-29T22:52:29+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -253672,6 +253678,30 @@
     "job_url": "https://www.linkedin.com/jobs/view/4492905053/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:52:28+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 64,
+    "base_score": 59,
+    "missing": [
+     "product management",
+     "product strategy",
+     "requirements gathering",
+     "machine learning",
+     "communication",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "attention to detail",
+     "chain planning"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L1854.pdf",
+    "notes": [],
+    "headline": "Supply Chain | Demand Planning | Program Management | Data Analysis"
    }
   },
   {

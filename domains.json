@@ -567,6 +567,12 @@
    ],
    "catch_all": true,
    "checked_at": "2026-11-29T09:28:58+05:30"
+  },
+  "almabetter.com": {
+   "bounced_patterns": [
+    "first"
+   ],
+   "confirmed": []
   }
  }
 }

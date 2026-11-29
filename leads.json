@@ -264714,15 +264714,15 @@
    "key": "oracle|program manager 4|india",
    "type": "job",
    "company": "Oracle",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "oracle.com",
+   "company_url": "https://www.oracle.com",
    "company_linkedin": "https://www.linkedin.com/company/oracle",
    "company_note": "",
    "title": "Program Manager 4",
    "tier": "2 - Product / Program / BD",
    "location": "Ahmedabad, Gujarat, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4472989186",
    "source_url": "https://in.linkedin.com/jobs/view/program-manager-4-at-oracle-4472989186",
@@ -264748,7 +264748,7 @@
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-25",
    "open": true,
-   "jd": "Job Description\n This role will lead complex technical programs, establishes scope and milestones, improves cross-team processes, automates reporting, and acts as a technical liaison across stakeholder teams.\n Responsibilities\n Primary Responsibilities\n Program Ownership\n Lead one or more major GPU Cluster Health domains such as strategic customer availability, partner repair execution, RMA/spares governance, data/reporting framework, repair workflow improvement, or engineering platform tooling. \n Translate availability gaps into structured programs with scope, owners, milestones, KPIs, risks, dependencies, and executive-ready status. \n Drive weekly operating rhythm for assigned domains, including KPI review, blockers, escalations, decisions, and follow-through. \n Customer and Horizontal Leadership\n Support the vertical/horizontal TPM model by owning either a customer vertical or a horizontal functional area. \n For vertical ownership, lead availability and repair strategy for assigned strategic customers and customer clusters. \n For horizontal ownership, lead cross-cutting programs such as NVIDIA/AMD partner tracking, SDE/SRE tooling, RMA/spares feedback loop, SOP tracking, or metrics/reporting framework. \n KPI Definition and Governance\n Define KPI measurement methods for repair health, including cluster availability, unavailable-host backlog, repair cycle time, repair success rate, reopen rate, spare availability, RMA loop performance, partner responsiveness, and SLA/SLO adherence. \n Drive consistent reporting standards across TPMs and support teams. \n Identify trends across multiple workstreams and convert them into prioritized corrective actions. \n Cross-Functional Execution\n Partner with India, Morocco, and Mexico SDE/SRE teams to identify tooling and first-level support needs. \n Prioritize tooling requirements that reduce manual repair coordination, improve triage, automate reporting, or accelerate repair handoffs. \n Work with GSL, CHS, CPV, TRS, Warminator , and data center operations to remove repair blockers. \n Support incident-style escalation for clusters at availability risk. \n Continuous Improvement\n Lead post-program retrospectives and drive process updates. \n Standardize repeatable playbooks, intake processes, escalation paths, and repair governance artifacts. \n Identify automation opportunities and advocate for prioritization. \n Expected Outcomes\n Major repair programs have clear objectives, metrics, owners, and measurable improvement . \n Leadership has reliable visibility into customer cluster health and repair risk. \n Repair blockers are resolved through structured governance instead of ad hoc escalation. \n Tooling and reporting requirements are translated into actionable SDE/SRE work. \n About Us\n Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that pro…",
+   "jd": "Job Description\n This role will lead complex technical programs, establishes scope and milestones, improves cross-team processes, automates reporting, and acts as a technical liaison across stakeholder teams.\n Responsibilities\n Primary Responsibilities\n Program Ownership\n Lead one or more major GPU Cluster Health domains such as strategic customer availability, partner repair execution, RMA/spares governance, data/reporting framework, repair workflow improvement, or engineering platform tooling. \n Translate availability gaps into structured programs with scope, owners, milestones, KPIs, risks, dependencies, and executive-ready status. \n Drive weekly operating rhythm for assigned domains, including KPI review, blockers, escalations, decisions, and follow-through. \n Customer and Horizontal Leadership\n Support the vertical/horizontal TPM model by owning either a customer vertical or a horizontal functional area. \n For vertical ownership, lead availability and repair strategy for assigned strategic customers and customer clusters. \n For horizontal ownership, lead cross-cutting programs such as NVIDIA/AMD partner tracking, SDE/SRE tooling, RMA/spares feedback loop, SOP tracking, or metrics/reporting framework. \n KPI Definition and Governance\n Define KPI measurement methods for repair health, including cluster availability, unavailable-host backlog, repair cycle time, repair success rate, reopen rate, spare availability, RMA loop performance, partner responsiveness, and SLA/SLO adherence. \n Drive consistent reporting standards across TPMs and support teams. \n Identify trends across multiple workstreams and convert them into prioritized corrective actions. \n Cross-Functional Execution\n Partner with India, Morocco, and Mexico SDE/SRE teams to identify tooling and first-level support needs. \n Prioritize tooling requirements that reduce manual repair coordination, improve triage, automate reporting, or accelerate repair handoffs. \n Work with GSL, CHS, CPV, TRS, Warminator , and data center operations to remove repair blockers. \n Support incident-style escalation for clusters at availability risk. \n Continuous Improvement\n Lead post-program retrospectives and drive process updates. \n Standardize repeatable playbooks, intake processes, escalation paths, and repair governance artifacts. \n Identify automation opportunities and advocate for prioritization. \n Expected Outcomes\n Major repair programs have clear objectives, metrics, owners, and measurable improvement . \n Leadership has reliable visibility into customer cluster health and repair risk. \n Repair blockers are resolved through structured governance instead of ad hoc escalation. \n Tooling and reporting requirements are translated into actionable SDE/SRE work. \n About Us\n Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that promise into a better future for all. Discover your potential at a company leading the way in AI and cloud solutions that impact billions of lives.\nTrue innovation starts when everyone is empowered to contribute. That’s why we’re committed to growing a workforce that promotes opportunities for all with competitive benefits that support our people with flexible medical, life insurance, and retirement options. We also encourage employees to give back to their communities through our volunteer programs.\nWe’re committed to including people with disabilities at all stages of the employment process. If you require accessibility assistance or accommodation for a disability at any point, let us know by emailing accommodation-request_mb@oracle.com or by calling 1-888-404-2494 in the United States.\nOracle is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Oracle will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.\nSeniority level Mid-Senior level | Employment type Full-time | Industries IT Services and IT Consulting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "Seniority level Mid-Senior level Employment type Full-time Industries IT Services and IT Consulting",
@@ -264763,8 +264763,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -264774,15 +264774,53 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Oracle Program Manager 4 in Ahmedabad, but is a senior role exceeding your 1.3 years and is not in Bengaluru or remote.",
+    "fit_notes": "The posting asks for a Mid-Senior level Program Manager to lead complex technical programs, GPU cluster health domains, and cross-functional execution. Shlok has 1.3 years of experience at Ola Electric ([sop], [ceo-coo]), but a Level 4 Program Manager at Oracle implies significant seniority well beyond his 1.3 years. Additionally, the location is Ahmedabad, which violates his rule for Bengaluru or remote-first.",
+    "pay_notes": "Pay is not stated in the job posting.",
+    "culture_notes": "Oracle is a large global tech enterprise; no specific employee ratings or culture flags were found in the provided evidence.",
+    "hook": "Oracle released the October 2026 Critical Patch Update.",
+    "hook_source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVVUWThZcDRIbzJvcHJsU19vRnlLMGE2dmxqZ2lJMXZ2eTBfdWYtVjROSmZkOHROWVR1RFZwQ09OQ0tEdHRUVGtMS1EzMDR1RTNUWlNHQ21kbWZhbGVmVHVtdEQzSDcyakhKQlpDV0NONDAwb21JV1dmemE1UHVNb2tRQQ?oc=5",
+    "researched_at": "2026-11-29T13:35:15+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "October 2026 Critical Patch Update Released | security - Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOVVUWThZcDRIbzJvcHJsU19vRnlLMGE2dmxqZ2lJMXZ2eTBfdWYtVjROSmZkOHROWVR1RFZwQ09OQ0tEdHRUVGtMS1EzMDR1RTNUWlNHQ21kbWZhbGVmVHVtdEQzSDcyakhKQlpDV0NONDAwb21JV1dmemE1UHVNb2tRQQ?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ca1otcHJaQVN6SUk5ck9iOTRENVdhWW82Q3o4aW9DTjZIaXhhUngxSDFQNXAtbVRkSGh0a1M5OFp4LVM4Qm5HaXJCbHYxMjU2WEVPZG1KZVlLWjhY?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Google and Oracle are partnering to bring Google TPUs to Oracle Cloud Infrastructure - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWRibmpLV1RyczRyQ2RRMGZaeDVFbEZwNWhvMjZJY0Iwa1JnVHp4UWJHbi1CWTAxU0ZDaW9qMm5SeEd5LXczXzJvRXpGbmhWV2FMcDBISHpRSkRLQk94X3hPOWRjanJIb1J2ZzNpMm5TWTUtLVJSaVhmV242VFNrcE1IYmpTaWxLeFBiNUdnOVc4RE1FN3FQeGxDQ0p3YktNOS0xN1ExbHo?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Snowflake and Oracle: Bringing the AI Data Cloud to OCI - Snowflake",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ0hka2xDYmJGNWVmcDQ0RjVXNHd1ZGpXLU92aU9WTlhPY0RYZGpkYzBHM2haN3ZJbk9TZDh3a0tlMjdOd0VXdGNfWUJyLWdWalRJQ3k4d1ZmRmltMVJYdV9zQ2dab2VHNER5WXBVSUU1UkFvb2I2NmZhSnZvUFN6cks5VXVOeE9F?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Days after donating $10 million to Nashville Symphony, Larry Ellison’s Oracle breaks ground on new 78-acr - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQeW5JX1E2SGZ0a0FOY3VObDlOQjY1bkFLVGxNMjZvRmluRjQ2R0t4aUF0OWJwOXA0TG9LX2ZiMXN3MTFiN1FUTHdSNWJ3a01GTkVTbWJFb1NtY0hKeDQ5cW8wNW9YdjdGOFlXVVdrNzQ0MThlNmFYZ3VMUzlsbnE3dXRHTXRMUzA2cE9nMEI5M0pLN055LTNNWFlBbkNJcUxrMU1QUUlETFFMQXRvWG5BWjlQN19PU3RqdjVtLWFPZTBvZEJNYnUxRmFEdnNla2xWZGNnQTg3WTI4a0VtMG9Od0hDNy1SYmpvUmllbXhieUdRREpsZm9MVUI1dmZVT3pDaUdMeXd2Vk52Zkp5WUNaQzJYZWd5YmtucWhiLWVpRFBnYkdOTU80eDQxa2cyVkR2VUNDdl9KcnZUUFg3XzlCSmtxckpkLVpCVXVYa1lVRmFnTWpLYl9mbFJUREJtWmNVa2s5bkItcDZmclhCMzE2ZGV6N1PSAfoCQVVfeXFMTmRnV1ZZcVRmakFXNzRDVlpleXFfZFV4dWpYWHlxSll5MGUzWXJucEdvVjBkVkFCclNqWXh3MWhiYThKTXR2V25GeE14V2RleFpzbDNycHRHR0hiSmN1eTZMNG5Va2V3ZEtqWkpvYmxZay1yQk0wY2wwTm9WT3BuaGk3QmVISXg3eE9xTTRod3ZpNzBEMDVhcVVVT0JNclNJODNUenJlNWdYSVRsZG95bzRMUWI2VWp5UGNSS0NIdGl2LVVkcFpyWFAtbkltcHlSQ3VzVzdrSmo0bkg2czZGeHBpMGpObTJ0MlVvTjFucFQ3QzN2NGxveFNxb2FlSXhlR1F2NE1HVWpvRXkzNEQtOTllQ2NSV1U3OUhiOUlxMUpqMWpPNzQwaGZXN1ZkZXJ1QkpIRHRyc2RjNUJzSTBsUEhVSGpNZ21nUlZ6QmUtUzBTX2pyVnlEdmJ2T2R0dUdQVzhjYnFpcUhkaGpoS1Buc081M3FjT2ctYmdB?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Oracle Investor Day 2026: Accelerating Value Creation - Oracle - Investor Relations",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObE5oQ1NLTjB3NU5FT0Fvd3RwOExqel9HTjdBU18zODdwSnoyTUJyUEFyV2h6M29QWGNpeUJJUnliZjVEbmJTV0dDNGd3X0NZX2J2dEo3WnBRY2c4Y2xZemZ4UWZMNmJnNHViamlGN1FvMnVrRTJQczN3NnJtTFhRRUxkc1RvSElwM0pON0NpT1RtM0tYNGxiT0RNM2h2bzNVbk91Nk02RThyaFlSQTJ4TUNFTjNROE9oSlhSVllKX2U5dGs?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -264806,14 +264844,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T13:35:15+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (Program Manager 4 at Oracle is a senior role requiring extensive experience well beyond his 1.3 years, and the location is Ahmedabad, violating his location rule.)"
     }
    ],
-   "updated_at": "2026-11-22T14:29:38+05:30",
+   "updated_at": "2026-11-29T13:35:15+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Program Manager 4 at Oracle is a senior role requiring extensive experience well beyond his 1.3 years, and the location is Ahmedabad, violating his location rule."
   },
   {
    "id": "L1950",

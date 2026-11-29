@@ -109911,7 +109911,7 @@
     "notes": "",
     "answers": {}
    },
-   "first_contacted_at": null,
+   "first_contacted_at": "2026-11-29T10:07:44+05:30",
    "replied_at": null,
    "contacts": [
     {
@@ -109966,9 +109966,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template founder-v2 email to Jasbir S Juneja queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-29T10:07:44+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Anil Kumar"
     }
    ],
-   "updated_at": "2026-11-29T00:05:26+05:30",
+   "updated_at": "2026-11-29T10:07:44+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

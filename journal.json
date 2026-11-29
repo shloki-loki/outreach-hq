@@ -16991,6 +16991,15 @@
    "title": "Checks 29 Nov evening",
    "detail": "All GitHub workflows from the last 24h succeeded (gh run list, 15 runs; Lead scout 09:25 UTC 9m, Research and write 07:47 UTC 1h, Live check 07:14 UTC, Morning digest 11:19 UTC, Supervisor checks 12:01 UTC). follow-up/track runs every 20 min through 20:05 IST; send-track/send runs alongside and reports the daily cap of 60 reached since about 12:45, so nothing is stuck. No message is in sending or failed state. 52 approved cold messages are waiting only because of the daily cap, they go next window. 24 drafts to approve, dated today. Data branch git log shows no interleaved commits, no mass deletions, no repair commits. Open: I0106 inbox scan timeout repeated 29 Nov 08:08, so not resolved yet. Writer and research worker stopped early on free Gemini quota exhausted; people-finder stopped at Apify $5.00 spend vs $3.50 cap. LinkedIn connections not imported (doctor TODO).",
    "ref": ""
+  },
+  {
+   "id": "J1889",
+   "at": "2026-11-29T20:12:20+05:30",
+   "by": "supervisor",
+   "kind": "review",
+   "title": "Daily review 2026-11-29",
+   "detail": "Ran: lead-scout/scrape 15:04 (6301 jobs, 4 new), follow-up/track every 20 min (last 20:05), follow-up/digest 16:49, send-track/send (cap reached, 0 sent since noon), research-worker 13:37 (20 researched, 2 qualified), live-check 12:48, supervisor/check 17:32, writer 14:19 (0 drafted, Gemini free quota used up). Not run well: people-finder (Apify cap), wellfound/naukri sources. Problems: I0122 new, 9 bounces on 29 Nov, overall 5.2% (cause: unverified old founder sheet; mitigated by PR 22 blocking bounced companies; Shlok chose to keep sending). I0120 and I0121 diagnosed (Apify cap). I0106 inbox scan timeout recurred 08:08, stays open. 37 older issues remain open with remedies, none fixed today by me. Changes by others today: PR 22 bounce-stop, PR 23 follow-up guard, PR 24 lead quality. No code or config changed by this run. Funnel: 2283 leads, 910 researched, 102 qualified, 290 contacted plus 29 applied (31 applied total), 18 people replied (16 leads replied), 1 interview, 0 offers; 1026 emails sent, 130 today. Reply rate 3.0%, bounce rate 5.2%. Verifier credits: reoon key present, no usage figure available from CLI; recheck was hanging 28 Nov. Needs Shlok: approve the 24 drafts; decide on Apify cap (raise or wait for 1 Dec); watch bounce rate; import LinkedIn connections.",
+   "ref": ""
   }
  ]
 }

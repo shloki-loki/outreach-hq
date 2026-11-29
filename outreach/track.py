@@ -8,6 +8,7 @@ from datetime import timedelta
 from typing import Any
 
 from . import emailfinder, mailbox, store
+from . import messages as messages_mod
 from .util import business_days_between, load_config, now, now_iso, parse_iso
 
 OPEN_STATES = ("sent",)
@@ -135,6 +136,9 @@ def _mark_followups(messages: list[dict], leads: list[dict], settings: dict) -> 
                 thread = [m for m in mine if m["contact_id"] == contact_id]
                 if any(m.get("status") in ("replied", "bounced") for m in thread):
                     continue
+                first = next((m for m in thread if m.get("kind") == "cold"), None)
+                if first and messages_mod.delivery_problem(messages, first.get("to")):
+                    continue  # a bounce, delay, error or automatic reply: never follow up
                 if any(m.get("status") in ("draft", "approved", "sending") for m in thread):
                     continue  # something is already queued for this person
                 sent = sorted((m for m in thread if m.get("status") == "sent"), key=lambda m: m.get("sent_at") or "")

@@ -248,6 +248,36 @@ class FollowupAndJobTemplateTests(unittest.TestCase):
         bodies = sorted(m["body"].splitlines()[0] for m in store.load("messages")["messages"] if m.get("template"))
         self.assertEqual(bodies, ["Hi Co1 team,", "Hi there,"])
 
+    def test_no_followup_when_the_first_email_had_a_problem(self):
+        # Shlok, 2026-11-29: "the follow-ups shall not be sent if the mail has some problems".
+        from outreach.messages import delivery_problem
+        a = "a@co1.com"
+        ok = [dict(id="M1", to=a, kind="cold", status="sent")]
+        self.assertEqual(delivery_problem(ok, a), "")
+        ooo = {"subject": "Out of Office Re: role", "snippet": "I am on leave until Monday"}
+        self.assertEqual(delivery_problem([dict(ok[0], auto_reply=ooo)], a), "")  # plain out-of-office: waits
+        for bad in (dict(ok[0], status="bounced"), dict(ok[0], error="550 5.1.1"),
+                    dict(ok[0], auto_reply={"subject": "Automatic reply: role", "snippet": "Thank you for your interest"}),
+                    dict(ok[0], auto_reply={"subject": "Re: role", "snippet": "WorkApps is VideoCX.io now. Please email"}),
+                    dict(ok[0], auto_reply={"subject": "Out of office", "snippet": "I am no longer with the company"})):
+            self.assertTrue(delivery_problem([bad], a), bad)
+        # The queue skips it, and an already-approved follow-up is dropped at send time.
+        self.activate("followup-v1")
+        store.save("leads", {"leads": [lead(1, [person("C1", "Asha Rao", a)])]})
+        store.save("suppression", {"emails": {}})
+        cold = self.sent("M0001", "L0001", 30)
+        cold["auto_reply"] = {"subject": "Automatic reply", "snippet": "Thank you for applying"}
+        store.save("messages", {"messages": [cold]})
+        self.assertEqual(campaign.queue_followups("followup-v1")["queued"], 0)
+        data = store.load("messages")
+        data["messages"].append(dict(self.sent("M0002", "L0001", 0, kind="followup1"), status="approved",
+                                     sent_at=None, approved_at="2026-11-29T09:00:00+05:30", email_status="verified"))
+        store.save("messages", data)
+        from outreach import send
+        from outreach.util import load_config
+        self.assertIsNone(send.pick_next(load_config("settings"), 0)[0])
+        self.assertEqual(store.find(store.load("messages")["messages"], "M0002")["status"], "skipped")
+
     def test_only_one_followup(self):
         # Shlok, 2026-11-27: one follow-up per person, never a second.
         self.activate("followup-v1")

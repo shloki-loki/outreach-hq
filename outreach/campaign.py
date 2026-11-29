@@ -17,7 +17,7 @@ import tomllib
 from typing import Any
 
 from . import store
-from .messages import TRUSTED, bounced_domains, recently_contacted
+from .messages import TRUSTED, bounced_domains, delivery_problem, recently_contacted
 from .util import CONFIG_DIR, load_config, now_iso, today
 
 LEGAL = re.compile(r"\s*\((?:[^)]*)\)|,?\s+(?:pvt\.?|private|ltd\.?|limited|inc\.?|llp|llc)\b\.?", re.I)
@@ -332,6 +332,8 @@ def queue_followups(template_id: str = "followup-v1") -> dict[str, Any]:
             sent = sorted((m for m in thread if m.get("status") == "sent"), key=lambda m: m.get("sent_at") or "")
             cold = next((m for m in sent if m.get("kind") == "cold"), None)
             if not cold or not cold.get("message_id") or (cold.get("to") or "").lower() in blocked:
+                continue
+            if delivery_problem(data["messages"], cold.get("to")):
                 continue
             kinds = {m["kind"] for m in sent}
             quiet = business_days_between(parse_iso(sent[-1]["sent_at"]), now())

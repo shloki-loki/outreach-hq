@@ -257,6 +257,35 @@ def bounced_domains(messages: list[dict]) -> set[str]:
             if m.get("status") == "bounced" and "@" in (m.get("to") or "")} - FREEMAIL
 
 
+OUT_OF_OFFICE = re.compile(r"out of (the )?office|\booo\b|on (annual |sick |maternity |paternity )?leave|vacation|"
+                           r"away (from|until|till)|travell?ing|limited access", re.I)
+GONE = re.compile(r"no longer (with|at|work|part of|employed)|(has|have) left|left (the|our) (company|organi[sz]ation|team)|"
+                  r"not (being )?monitored|isn.t monitored|unmonitored|please (e-?mail|contact|write to|reach out to|reach)|"
+                  r"is now [\w-]+\.[a-z]{2,}|has moved|changed (my|our) (e-?mail|address)|undeliverable|"
+                  r"could not be delivered|delivery (has )?failed|mailbox (is )?(full|unavailable)|does not exist", re.I)
+
+
+def delivery_problem(messages: list[dict], address: str) -> str:
+    """Why no follow-up may go to this address, or "" if it may (Shlok, 2026-11-29: "the follow-ups shall not
+    be sent if the mail has some problems"). Any bounce or delay notice, a send that failed or never settled,
+    an error on the first email, or an automatic reply that is not a plain out-of-office (an ATS
+    acknowledgement, "no longer with the company", "please email X instead") stops the follow-up."""
+    address = (address or "").lower()
+    for m in messages:
+        if (m.get("to") or "").lower() != address:
+            continue
+        if m.get("status") in ("bounced", "failed", "sending"):
+            return f"{m.get('id')} to {address} is {m['status']}"
+        if m.get("kind") == "cold" and m.get("status") == "sent" and m.get("error"):
+            return f"{m.get('id')} to {address} had an error: {str(m['error'])[:80]}"
+        auto = m.get("auto_reply")
+        if auto:
+            text = f"{auto.get('subject', '')} {auto.get('snippet', '')}"
+            if GONE.search(text) or not OUT_OF_OFFICE.search(text):
+                return f"automatic reply from {address}: {str(auto.get('subject', ''))[:80]}"
+    return ""
+
+
 def recently_contacted(email: str, messages: list[dict], days: int) -> bool:
     for message in messages:
         if message.get("to", "").lower() == email.lower() and message.get("kind") == "cold" \
@@ -314,6 +343,8 @@ def create_draft(lead_id: str, contact_id: str, kind: str, subject: str, body: s
             cold = next((m for m in previous if m.get("kind") == "cold"), None)
             if not cold:
                 problems.append("no sent cold email to follow up on")
+            elif delivery_problem(data["messages"], cold.get("to")):
+                problems.append(f"no follow-up: {delivery_problem(data['messages'], cold.get('to'))}")
             elif kind == "followup2" and settings["followups"]["max_followups"] < 2:
                 problems.append("only one follow-up per person (Shlok, 2026-11-27); no second follow-up")
             elif kind == "followup2" and not any(m.get("kind") == "followup1" for m in previous):

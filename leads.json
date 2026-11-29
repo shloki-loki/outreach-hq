@@ -302721,7 +302721,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Mumbai, Maharashtra, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4493887508",
    "source_url": "https://in.linkedin.com/jobs/view/technology-ai-strategy-lead-%E2%80%93-founder%E2%80%99s-office-at-uptye-4493887508",
@@ -302752,8 +302752,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -302763,15 +302763,24 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Technology & AI Strategy Lead at UpTye in Mumbai, but located outside Bengaluru and pay is unstated.",
+    "fit_notes": "The posting asks for an 'experienced technology and business professional' with 'proven experience building or scaling customer-centric products' and 'deep practical understanding of AI'. While Shlok has technical background and Python/Flask experience [idekho], the role is located in Mumbai, Maharashtra, India, which violates Shlok's rule of Bengaluru or remote-first.",
+    "pay_notes": "No pay stated in the job posting.",
+    "culture_notes": "No company website, news, or culture reviews found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T13:28:23+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "idekho"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -302795,9 +302804,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-11-29T13:28:23+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (Location is Mumbai and the role asks for an experienced professional with proven product scaling and AI implementation experience, while pay and years are unstated and location does not match Shlok's preference for Bengaluru or remote-first.)"
     }
    ],
-   "updated_at": "2026-11-28T15:03:56+05:30",
+   "updated_at": "2026-11-29T13:28:23+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:38:42+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -302807,7 +302822,8 @@
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Location is Mumbai and the role asks for an experienced professional with proven product scaling and AI implementation experience, while pay and years are unstated and location does not match Shlok's preference for Bengaluru or remote-first."
   },
   {
    "id": "L2278",

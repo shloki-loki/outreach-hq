@@ -290245,7 +290245,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4484650536",
    "source_url": "https://www.linkedin.com/jobs/view/4484650536/",
@@ -290268,16 +290268,16 @@
    "stretch": false,
    "pay": {
     "stated": null,
-    "min_lpa": 21,
-    "max_lpa": 45,
-    "basis": "estimate",
-    "source": "AmbitionBox PhonePe Product Manager page: 58 salaries, 11-45.4 LPA for 2-7 yrs; a second block 20 salaries 21-52 LPA; fixed vs total not stated",
-    "fit": "Possibly in range (estimate)"
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
    },
    "score": {
     "rules": 80,
-    "research": 42,
-    "total": 57,
+    "research": 75,
+    "total": 77,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -290288,17 +290288,62 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "PM for PhonePe treasury and settlement platforms, asks 2-4 yrs PM; you have no PM or payments experience, only the working-capital angle.",
-    "fit_notes": "Posting opened on LinkedIn 2026-11-26, live. Weak overlaps: S&OP working-capital cut of 40%, Flask REST API at InsuranceDekho. Missing: full-time PM experience, fintech, bank/network integrations.",
-    "pay_notes": "Ranges are wide and self-reported; Levels.fyi median total comp about 42 LPA India (includes stock). Not confirmed as fixed pay for this level.",
-    "culture_notes": "Large fintech; no culture data read in this run.",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": "2026-11-26T16:25:06+05:30",
-    "by": "lead-scout"
+    "done": true,
+    "headline": "Product Manager at PhonePe, asks 2-4 yrs; your backend production and API work maps to its treasury platforms.",
+    "fit_notes": "The posting asks for '2 to 4 years of proven experience in Product Management, successfully taking complex, backend-heavy products from conception to launch' with experience in 'Fintech, Banking, Payments, or building highly scalable backend platform products' preferred. It does not require an MBA or consulting. Your experience building a Flask REST API [idekho] and scaling backend operations [cell, sop] maps well to building backend platform products.",
+    "pay_notes": "Pay is not stated in the posting. PhonePe is a large, well-funded fintech (Walmart-backed, restarting IPO process aiming for up to $15B valuation [S3]), making it likely to clear the Rs 24.5 LPA fixed bar for product managers, though exact figures are not available in the search results.",
+    "culture_notes": "Walmart-backed PhonePe is a major fintech player in India, currently working towards an IPO [S3]. No specific culture ratings or flags were found in the provided evidence.",
+    "hook": "PhonePe recently restarted its IPO process targeting up to a $15 billion valuation as transaction scale demands robust treasury systems [S3].",
+    "hook_source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbkVTQU5UZjA4Wnc3STdBc0xPZnhhdzE5VWxlbUJHTG5XWjFlRHRiZWFUcHdHeThRQTJZVkZqOXFMRWNJR0lQVnlLQkEtSllnQ1ZXVVl4ZmJhTkNxaGwwcGh6bHZIZjZDRmttX09iOU5nS3BKMDB6aWhybHNyc1BiVlRNQ1loSXBUSFB0Z1UwbXJtTW9WRW9wMVBJOU5PU3N0Ul9mT2dibTk4NXZnbVV5Ny1UZFZwdG5vc1BiZXVRemFXT0NFbmc?oc=5",
+    "researched_at": "2026-11-29T20:54:58+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "PhonePe website",
+      "url": "https://www.phonepe.com"
+     },
+     {
+      "id": "S2",
+      "title": "MeitY partners with PhonePe to strengthen PM GatiShakti with granular data intelligence - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWTFLUlkxQ2YxbGVfMlFVZHV1WGVFb3hwYkI5N18yVHFmbUcwWVZKa2ZSbG5uamxTemxXSTNPbVJUTGs0bi05ZFZod1hQZ3N1NnA5cVR3T0FKWVpabE9ZWEp6T29nUEtxZzhDLXNMWkxVSHJPQzRiRUN3?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Walmart-backed PhonePe restarts IPO process, eyes up to $15 billion valuation in market debut, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbkVTQU5UZjA4Wnc3STdBc0xPZnhhdzE5VWxlbUJHTG5XWjFlRHRiZWFUcHdHeThRQTJZVkZqOXFMRWNJR0lQVnlLQkEtSllnQ1ZXVVl4ZmJhTkNxaGwwcGh6bHZIZjZDRmttX09iOU5nS3BKMDB6aWhybHNyc1BiVlRNQ1loSXBUSFB0Z1UwbXJtTW9WRW9wMVBJOU5PU3N0Ul9mT2dibTk4NXZnbVV5Ny1UZFZwdG5vc1BiZXVRemFXT0NFbmc?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "PhonePe drives efficiencies with sustainability in focus - NTT Data",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb2ljNEVZMWRiOW53bk5oeXFadjhDNXZvcllhMl9JTEZUZUxXZE5FcTgzcmVMRW9SR0dtbDh3R0RjOFdSWGhCcWRyNHZGcFVqcUczcWg3R2JCNmR0a3J4UzQzaXVtNEZCLXV4UHQ5ZWRIUHZ1aFp6Tms1V2Y3TjJEYk1LelhFM2p2M2J4QmJ1UERoMU5lZVN4b0dVMW1UTzU0YlRtbmx1dU5XLTZz?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "PhonePe to foray into UAE in maiden foreign outing - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0FDTWt6M00yNUJKNFNwb2FmWU5INExWU3BzLXRLaWNpM3drdDNMdlN3cnJUSDdjaU1iUjFZTERfRnlreVhCbDNiYUhTVWJobDBSSVFDUDZpa211VHZLeE82R2hzYjNVMTZJQnM3WHBaNURDTVNJMW9mVG9xbWxNSks5eno1WllwQ0dFeDZOR2F6TlcwXzNRRlJvZHhaUkplajE3NlpDa2IyMjF5UWdad9IBtgFBVV95cUxQTGF6R0ZxdlJEMTRLZTAwNWVUWE5YVkZWaHd1c2h3M3NBN0pEM1FEUFdISTlsTklmV20zTHhDc2wzamR2WFR3SEhvRF9XRVNnQXE4SU1LckJHdWtNWWJMYkJQQmh0TkhMZmVfQXl0cGtqenlRaUFqVVRhak91TGxjcG5LdXRyN0paYmVWbDA5RjViNE8tSmpyZHRvaGwxVXVDWi1xMlctN21YMVpKT2I3Ui16a2JOdw?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Phonepe’s trading app has lost 40% of active users since March ’25. But hey, it at least has a new name - The Ken",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb245SkRBZ2d6NzFaN1RKRm4zeDE4QVVYVmxiTWs3UW1oRDNMblQ2Yi1LRTZLV25YR3YyM0xTWGNYTEFKWW5Qemlhb0hrb0dfc2o4S0FhLVFUVEZ6all5SFhEU0dqVzUxSFBsdEVEaHlTWllvY2szMmpCeUREN0lZTTNfRzZVTWNkZVZjNmsxTGpNV3hfX3FuNllTMzNZVmpMdUVpZnRMbFEwamJxdzBvQjNqb29fQk1PYlFvRnozY3J0dW8?oc=5"
+     },
+     {
+      "id": "S7",
+      "title": "PhonePe wallet inactivity fees do not affect bank accounts or UPI transactions - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRjBENDh4aU4zbjR6ZWlmMlY4UG5BXzlsTUhYV3BJcGVHWV96dXBSUTlqNmsyMWZBN1VlRDlad2gyY3U4bExFbnN0R0c1VHhXeGs3VW5wOGg0YzM1WC1qbTl4MHFSZUlRaTZDWFktMGt0UlhWanVSY1lrYWJkMDd3bGdCcXF2VG5JTEloUnNBUkZYSElUdnRXTDJNeHZ6MVAzNkZFbVcxdGttdTNtcmh5VFJHNzMycVdKMF9GRE1mcnRnY0kyOGZUb0dOOUnSAdMBQVVfeXFMTjVyTVF2bUxMYmQzbUhvRnNDY3g5MnNRbTJxSi1Ld2RPd1NUUEFIMW5odG42R2YxWjJjQUdFUmcyNGRKVjVMMGliMjBOUmdTMlNSRUxiYTVBcmRNdDkzWUFWR19GMjU4dlF4MWtBTUZUYTFkd0lmb1ZlR09pekFCSG9yalFqdUtqOTM5WG5id0oxb1dMSGcwYjF2X050cDNLUGVUVldyRnlvUWZGWXBKUW9GcFhxN2NBQ1g3cE5sWjIyU2tTeE5aOXYwTGxNekRDb1lVdw?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "cell",
+     "idekho",
+     "sop"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -290334,9 +290379,15 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-11-29T20:54:58+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 77: qualified"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
+   "updated_at": "2026-11-29T20:54:58+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",

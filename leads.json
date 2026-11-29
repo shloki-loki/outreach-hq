@@ -108482,9 +108482,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Srivatsan Sridhar"
+    },
+    {
+     "at": "2026-11-29T09:37:45+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Movin Jain"
     }
    ],
-   "updated_at": "2026-11-29T09:25:48+05:30",
+   "updated_at": "2026-11-29T09:37:45+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

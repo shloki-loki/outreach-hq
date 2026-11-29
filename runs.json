@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T08:31:09+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 48 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 48
-   }
-  },
-  {
    "at": "2026-11-27T08:46:44+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3471,6 +3458,19 @@
    "ok": true,
    "summary": "Outreach HQ 29 Nov: 24 to approve, 1 follow-up due",
    "stats": {}
+  },
+  {
+   "at": "2026-11-29T17:05:12+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 1 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 1
+   }
   }
  ]
 }

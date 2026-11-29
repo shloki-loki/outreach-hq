@@ -266425,7 +266425,7 @@
    "key": "netambit|business development manager|india",
    "type": "job",
    "company": "NetAmbit",
-   "company_domain": "",
+   "company_domain": "netambit.com",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/netambitofficial",
    "company_note": "",
@@ -266433,7 +266433,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Chennai, Tamil Nadu, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492324152",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-netambit-4492324152",
@@ -266449,7 +266449,7 @@
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-22",
    "open": true,
-   "jd": "",
+   "jd": "Company Description NetAmbit is a leading professional services company that helps businesses accelerate growth in high-touch offline areas through innovative, customized solutions. With more than 20 years of experience managing multi-product, multi-channel sales, NetAmbit partners with prominent unicorns and major banks across India to support their scaling needs. The company manages key revenue functions such as sales management, digital leads fulfillment, field and retail audits, hiring and staffing, merchant acquisition and activation, and call center operations. With a workforce of over 10,000 people operating in more than 800 cities, NetAmbit focuses on people and processes to deliver fast, sustainable scale-ups and efficient market launches. Founded in 2000 with a vision to make financial services widely accessible, NetAmbit now works across sectors including real estate, financial services, sales processes, and staffing, fostering a culture of respect and accountability.\n Role Description This is a full-time, on-site Business Development Manager role based in Chennai. The Business Development Manager will be responsible for identifying new business opportunities, building and maintaining relationships with clients and partners, and driving revenue growth across assigned regions and verticals. The role involves developing and executing sales and expansion strategies, preparing proposals and presentations, and coordinating with internal teams to ensure effective delivery of NetAmbit’s services. The individual will monitor market trends, analyze performance metrics, and provide regular forecasts and reports to leadership. The Business Development Manager will also collaborate on contract negotiations, participate in client meetings and field visits, and support continuous improvement in sales processes and client satisfaction.\n Qualifications\n Strong business development and sales skills, including lead generation, pipeline management, and relationship building.\n Experience in client servicing and account management, with the ability to understand client needs and propose suitable solutions.\n Competence in market research, data analysis, and reporting to support strategic decision-making and performance tracking.\n Effective communication, negotiation, and presentation skills to engage stakeholders at multiple levels.\n Ability to collaborate with cross-functional teams and coordinate field operations to achieve business targets.\n Proven experience in BFSI, professional services, or multi-channel sales environments is an advantage.\n Bachelor’s degree in Business, Marketing, Management, or a related field; an MBA or equivalent postgraduate qualification is a plus.\n Comfort working in a fast-paced, target-driven environment, with strong problem-solving skills and a focus on ethical, inclusive practices.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Financial Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -266464,8 +266464,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -266475,15 +266475,28 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager in Chennai; core role is field sales and lead generation outside his Strategy & Ops focus.",
+    "fit_notes": "Posting asks for business development, lead generation, pipeline management, client servicing, and field visits in Chennai. Core of the job is direct sales/BD execution rather than strategy, operations, or product management.",
+    "pay_notes": "Pay is unstated and no salary evidence for NetAmbit was found.",
+    "culture_notes": "NCLT Bengaluru dismissed Netambit's insolvency plea against Flipkart in June 2026 finding a pre-existing dispute [S1].",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T22:38:00+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "NCLT Bengaluru Dismisses Netambit's Insolvency Plea Against Flipkart, Finds Pre-Existing Dispute - LiveLawBiz",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNblN5V2p2c3hoUUVXVmpzdjJlNjhHZWxNblhLTnE3N1NRQWhpb3FYZ2pkajlMV2lGUlZNb3kyNFItc0tZXy1oQ1h4b2ZILTYzRnhkc0syd05GM1B2TVV6eU1PREJKR0h3TVVmZHF2Ymx6bkV6T1N4bG9EX3lJd0dHUS1HbVpBMnd0TmFZMUR2Z2V3UURSRXlkOVp1dXRHTEQyVkd5UUNsZ0J6Mmtkc1pJV1VQRDdfaWpxdUtpcXR1dkNRQk4xelRzeV9MY1NZY1VhTlhDVENEVXlKN1REUXJtOTFuME56UdIB6wFBVV95cUxNR0h6NUl1QklJZHRYel90M0pwR3ZVai05RTd2dkVzaHJfZnh0VDRBLWFiV2g1RVY2N2dPUDdJdmhfLXFIWU95UVZBdGhuZElyYk5MT0VTV1pfM3BPeGREeVNnakRTZ2lSdEFTNHVFdTNIU0pRUW5PNTIxVXFiMDhSS2twZzNhc3l5b0FPY2xlUmU4SThvM1dtbGc0bG1pT29fd0J0ZGxNU1U5OUd6UnJKUTdQcU5xQ0x4QjBoZ3RPMG1QcWVQakd2WnVxRFZLS3cwUW9Hc0VqTE5DT0lNcDJ0Q21yZHRHaGpmYXhv?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -266507,14 +266520,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T22:38:00+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (Core role is sales quotas, lead generation, and field account management in Chennai, which falls under sales work outside Shlok's target roles.)"
     }
    ],
-   "updated_at": "2026-11-22T14:29:38+05:30",
+   "updated_at": "2026-11-29T22:38:00+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Core role is sales quotas, lead generation, and field account management in Chennai, which falls under sales work outside Shlok's target roles."
   },
   {
    "id": "L1959",

@@ -294277,9 +294277,15 @@
      "actor": "send-track",
      "event": "apply_kit",
      "detail": "application answers prepared"
+    },
+    {
+     "at": "2026-11-29T22:51:31+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 68"
     }
    ],
-   "updated_at": "2026-11-27T16:04:44+05:30",
+   "updated_at": "2026-11-29T22:51:31+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -294293,6 +294299,28 @@
     "job_url": "https://jobs.lever.co/meesho/651ffa7c-cbef-4822-b4f8-68e403b5ac2a",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T22:51:31+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 68,
+    "base_score": 59,
+    "missing": [
+     "pricing",
+     "ownership",
+     "problem statements",
+     "sellers",
+     "categories",
+     "you'll",
+     "problems",
+     "catalogue"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L2188.pdf",
+    "notes": [],
+    "headline": "Program Management | Supply Chain | Inventory Planning | Operations"
    }
   },
   {

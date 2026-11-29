@@ -82392,7 +82392,7 @@
     "answers": {}
    },
    "first_contacted_at": "2026-11-25T13:49:42+05:30",
-   "replied_at": null,
+   "replied_at": "2026-11-30T03:45:16+05:30",
    "contacts": [
     {
      "id": "C1",
@@ -82476,9 +82476,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Akshay Deo"
+    },
+    {
+     "at": "2026-11-30T03:45:16+05:30",
+     "actor": "follow-up",
+     "event": "replied",
+     "detail": "akshay@getmaxim.ai: Hey team has already chatted with you in the past. At the moment we don’t see a fit. Thanks"
     }
    ],
-   "updated_at": "2026-11-29T11:41:16+05:30",
+   "updated_at": "2026-11-30T03:45:16+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

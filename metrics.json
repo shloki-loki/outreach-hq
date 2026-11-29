@@ -821,12 +821,12 @@
    "by_status": {
     "applied": 26,
     "contacted": 289,
-    "new": 1016,
-    "rejected": 815,
+    "new": 999,
+    "rejected": 830,
     "replied": 16,
     "skipped": 4,
     "interview": 1,
-    "qualified": 62,
+    "qualified": 64,
     "to_approve": 49,
     "followup_due": 1
    },
@@ -848,8 +848,8 @@
     "4 - Other": 4,
     "3 - APM / Analyst": 79
    },
-   "qualified_total": 100,
-   "researched_total": 962,
+   "qualified_total": 102,
+   "researched_total": 979,
    "with_email_total": 1026,
    "emails_sent_total": 1026,
    "emails_sent_today": 130,

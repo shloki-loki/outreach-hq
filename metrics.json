@@ -819,14 +819,14 @@
   "2026-11-29": {
    "leads_total": 2283,
    "by_status": {
-    "applied": 27,
+    "applied": 29,
     "contacted": 290,
     "new": 1072,
     "rejected": 761,
     "replied": 16,
     "skipped": 4,
     "interview": 1,
-    "qualified": 63,
+    "qualified": 61,
     "to_approve": 48,
     "followup_due": 1
    },
@@ -858,7 +858,7 @@
    "bounces_total": 53,
    "reply_rate": 0.03,
    "bounce_rate": 0.052,
-   "applied_total": 29,
+   "applied_total": 31,
    "referrals_sent": 0,
    "interviews": 1,
    "offers": 0,

@@ -266542,15 +266542,15 @@
    "key": "ltsargentlundy|planning manager l and t sargent and lundy|india",
    "type": "job",
    "company": "L&T-Sargent & Lundy Limited",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "ltsnl.com",
+   "company_url": "https://www.ltsnl.com",
    "company_linkedin": "https://in.linkedin.com/company/l&amp;t-sargent-&amp;-lundy",
    "company_note": "",
    "title": "Planning Manager L&T -Sargent & Lundy (CLS)",
    "tier": "2 - Product / Program / BD",
    "location": "Vadodara, Gujarat, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4492322028",
    "source_url": "https://in.linkedin.com/jobs/view/planning-manager-l-t-sargent-lundy-cls-at-l-t-sargent-lundy-limited-4492322028",
@@ -266566,7 +266566,7 @@
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-28",
    "open": true,
-   "jd": "",
+   "jd": "• Work in close coordination with PMC Project Manager to ensure project progress as planned. \n • Prepare Master Integrated Program plan. \n • Review L1/L2 and EPC/Contractors construction schedules against milestones. \n • Monitor progress, delays and critical path activities. \n • Prepare MIS, dashboards and management/lender reporting inputs.\n Qualifications \n Bachelor's degree \n 8 to 12 years of experience B.E./B.Tech; Primavera P6/MS Project proficiency preferred\nSeniority level Mid-Senior level | Employment type Full-time | Industries Engineering Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -266581,8 +266581,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 35,
+    "total": 43,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -266592,15 +266592,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Planning Manager at L&T-Sargent & Lundy in Vadodara, but asks 8 to 12 yrs and you have 1.3 yrs.",
+    "fit_notes": "The posting asks for a Bachelor's degree and \"8 to 12 years of experience B.E./B.Tech; Primavera P6/MS Project proficiency preferred\". Shlok has 1.3 years of experience and is based in Bengaluru. His S&OP and planning facts ([sop], [ceo-coo]) show high-level operations experience, but the 8-12 year experience requirement is an absolute block.",
+    "pay_notes": "Pay is not stated in the posting, and no external pay data is available.",
+    "culture_notes": "No company culture reviews or specific data found for this entity in the provided evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T22:38:25+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -266624,14 +266634,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T22:38:25+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 43: rejected (The posting asks for 8 to 12 years of experience, far exceeding Shlok's 1.3 years, and the role is based in Vadodara, Gujarat rather than Bengaluru or remote.)"
     }
    ],
-   "updated_at": "2026-11-22T14:29:38+05:30",
+   "updated_at": "2026-11-29T22:38:25+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting asks for 8 to 12 years of experience, far exceeding Shlok's 1.3 years, and the role is based in Vadodara, Gujarat rather than Bengaluru or remote."
   },
   {
    "id": "L1960",

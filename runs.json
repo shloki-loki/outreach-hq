@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T03:43:06+05:30",
-   "agent": "writer",
-   "ok": true,
-   "summary": "0 cold emails, 1 follow-ups and 0 LinkedIn note sets drafted for approval; 0 dropped for failing checks; stopped early: free quota used for today on gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash",
-   "stats": {
-    "cold": 0,
-    "followups": 1,
-    "linkedin": 0,
-    "apply_notes": 0,
-    "dropped": 0,
-    "models": {
-     "writer": [
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash"
-     ],
-     "judge": [
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "gemini-3.5-flash-lite"
-     ]
-    }
-   }
-  },
-  {
    "at": "2026-11-27T03:45:39+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3393,6 +3365,41 @@
    "stats": {
     "sent": 0,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-29T13:37:39+05:30",
+   "agent": "research-worker",
+   "ok": true,
+   "summary": "20 researched (2 qualified, 18 rejected), 6 closed postings binned, 13 left for a person, 1 errors (first: Gemini unreachable: The read operation timed out)",
+   "stats": {
+    "researched": 20,
+    "qualified": 2,
+    "rejected": 18,
+    "binned": 6,
+    "left_for_a_person": 13,
+    "errors": 1,
+    "models": {
+     "research": [
+      "gemini-2.5-flash",
+      "gemini-3.8-flash"
+     ],
+     "judge": [
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite"
+     ],
+     "reader": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash"
+     ]
+    }
    }
   }
  ]

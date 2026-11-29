@@ -16469,6 +16469,15 @@
    "title": "Ran",
    "detail": "sent 0, failed 0. daily cap of 60 speculative notes reached",
    "ref": ""
+  },
+  {
+   "id": "J1831",
+   "at": "2026-11-29T13:37:39+05:30",
+   "by": "research-worker",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "20 researched (2 qualified, 18 rejected), 6 closed postings binned, 13 left for a person, 1 errors (first: Gemini unreachable: The read operation timed out)",
+   "ref": ""
   }
  ]
 }

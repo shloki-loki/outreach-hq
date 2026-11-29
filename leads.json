@@ -246347,9 +246347,11 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "Why this role (cover note)": "Leading monthly S&OP reviews and managing supply-demand balances for solids products at ExxonMobil India Careers requires tight alignment between forecasts and execution. I'm Shlok, and I spent the last year in strategy and operations at Ola Electric. I owned S&OP production planning across Rs 200 Cr of inventory, cutting working capital by 40% in 2.5 months through rolling plans. I also implemented SAP MRP from scratch, reducing stock-outs by 20%. ExxonMobil India Careers' structure of embedding planning teams with global business units is where I can drive immediate impact on supply stability."
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -246403,9 +246405,15 @@
      "actor": "shlok",
      "event": "applied_undone",
      "detail": ""
+    },
+    {
+     "at": "2026-11-29T14:00:51+05:30",
+     "actor": "writer",
+     "event": "apply_kit",
+     "detail": "application note written (free model)"
     }
    ],
-   "updated_at": "2026-11-24T20:05:51+05:30",
+   "updated_at": "2026-11-29T14:00:51+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

@@ -15073,9 +15073,15 @@
      "actor": "lead-scout",
      "event": "reopened",
      "detail": "posting is live again"
+    },
+    {
+     "at": "2026-11-29T20:57:24+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 80 -> 80"
     }
    ],
-   "updated_at": "2026-11-28T15:03:56+05:30",
+   "updated_at": "2026-11-29T20:57:24+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -15100,6 +15106,29 @@
     "at": "2026-11-28T13:12:52+05:30",
     "reason": "the posting says \"No longer accepting applications\"",
     "by": "live-check"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:57:24+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 80,
+    "base_score": 80,
+    "missing": [
+     "project management",
+     "communication",
+     "ownership",
+     "analytical",
+     "ambiguity",
+     "attention to detail",
+     "communication skills",
+     "multiple",
+     "priorities"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L0095.pdf",
+    "notes": [],
+    "headline": "Program Management | Strategy and Operations | Cross-functional Collaboration"
    }
   },
   {

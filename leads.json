@@ -107931,7 +107931,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "mayank@podeum.live",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 97 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -108031,9 +108031,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Mayank Sharma"
+    },
+    {
+     "at": "2026-11-29T09:45:13+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "mayank@podeum.live does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-29T09:34:48+05:30",
+   "updated_at": "2026-11-29T09:45:13+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

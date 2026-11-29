@@ -9722,9 +9722,15 @@
      "actor": "shlok",
      "event": "outcome",
      "detail": "rejected"
+    },
+    {
+     "at": "2026-11-29T20:57:52+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 71 -> 71"
     }
    ],
-   "updated_at": "2026-11-20T16:34:30+05:30",
+   "updated_at": "2026-11-29T20:57:52+05:30",
    "live_check": {
     "at": "2026-11-20T12:37:41+05:30",
     "state": "live",
@@ -9743,6 +9749,32 @@
     "job_url": "https://job-boards.greenhouse.io/prodigal/jobs/5043755007",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:57:52+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 71,
+    "base_score": 71,
+    "missing": [
+     "product management",
+     "communication",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "ambiguity",
+     "financial institutions",
+     "analyzing results",
+     "you'll",
+     "should"
+    ],
+    "changes": 2,
+    "pages": 1,
+    "pdf": "resumes/L0061.pdf",
+    "notes": [
+     "superr-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "headline": "Strategy and Operations | Program Management | Data Analysis"
    }
   },
   {

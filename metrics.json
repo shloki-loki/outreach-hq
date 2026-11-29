@@ -817,11 +817,11 @@
    "new_leads_7d": 437
   },
   "2026-11-29": {
-   "leads_total": 2279,
+   "leads_total": 2283,
    "by_status": {
     "applied": 26,
     "contacted": 289,
-    "new": 999,
+    "new": 1003,
     "rejected": 830,
     "replied": 16,
     "skipped": 4,
@@ -835,16 +835,16 @@
     "greenhouse": 16,
     "lever": 12,
     "ashby": 19,
-    "linkedin": 862,
-    "instahyre": 224,
+    "linkedin": 865,
+    "instahyre": 225,
     "yc": 50,
     "founder_reoutreach": 983,
     "naukri": 21,
     "hiringcafe": 34
    },
    "by_tier": {
-    "1 - Strategy & Ops": 1433,
-    "2 - Product / Program / BD": 763,
+    "1 - Strategy & Ops": 1434,
+    "2 - Product / Program / BD": 766,
     "4 - Other": 4,
     "3 - APM / Analyst": 79
    },
@@ -855,16 +855,16 @@
    "emails_sent_today": 130,
    "cold_sent_total": 597,
    "people_replied": 18,
-   "bounces_total": 48,
+   "bounces_total": 49,
    "reply_rate": 0.03,
-   "bounce_rate": 0.047,
+   "bounce_rate": 0.048,
    "applied_total": 28,
    "referrals_sent": 0,
    "interviews": 1,
    "offers": 0,
    "to_approve": 24,
    "followups_due": 1,
-   "new_leads_7d": 333
+   "new_leads_7d": 337
   }
  }
 }

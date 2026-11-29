@@ -17,7 +17,7 @@ import tomllib
 from typing import Any
 
 from . import store
-from .messages import TRUSTED, recently_contacted
+from .messages import TRUSTED, bounced_domains, recently_contacted
 from .util import CONFIG_DIR, load_config, now_iso, today
 
 LEGAL = re.compile(r"\s*\((?:[^)]*)\)|,?\s+(?:pvt\.?|private|ltd\.?|limited|inc\.?|llp|llc)\b\.?", re.I)
@@ -136,6 +136,7 @@ def targets(template: dict, leads: list[dict], messages: list[dict], days: int) 
     taken = {m.get("to", "").lower() for m in messages if counts_as_contacted(m)}
     back = {m.get("to", "").lower() for m in messages if unsent(m)} - taken
     blocked = {e.lower() for e in store.load("suppression")["emails"]}
+    dead = bounced_domains(messages)
     jobs = template.get("audience") == "jobs"
     per_lead = int(template.get("per_lead", 99))
     pool = [l for l in leads if l.get("open", True) is not False and l.get("outcome") not in ("rejected", "closed")
@@ -156,7 +157,8 @@ def targets(template: dict, leads: list[dict], messages: list[dict], days: int) 
             email = (contact.get("email") or "").lower()
             if not email or email in seen or email in taken or contact.get("email_status") not in TRUSTED:
                 continue
-            if email in blocked or recently_contacted(email, messages, days) or len(seen) >= per_lead:
+            if email in blocked or email.rsplit("@", 1)[-1] in dead or recently_contacted(email, messages, days) \
+                    or len(seen) >= per_lead:
                 continue
             seen.add(email)
             out.append((email in back, len(seen) - 1, rank, lead, contact))

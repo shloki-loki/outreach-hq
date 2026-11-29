@@ -245,6 +245,18 @@ def suppressed(email: str) -> str | None:
     return entry.get("reason") if entry else None
 
 
+FREEMAIL = {"gmail.com", "googlemail.com", "yahoo.com", "yahoo.in", "yahoo.co.in", "outlook.com", "hotmail.com",
+            "live.com", "icloud.com", "me.com", "protonmail.com", "proton.me", "rediffmail.com", "zoho.com", "aol.com"}
+
+
+def bounced_domains(messages: list[dict]) -> set[str]:
+    """Company domains where an email of ours has bounced. After one bounce at a company, no new cold email
+    goes to anyone else there (Shlok, 2026-11-29): the guessed addresses at that domain are usually all wrong,
+    or the domain is dead. Free-mail domains never count."""
+    return {m["to"].lower().rsplit("@", 1)[-1] for m in messages
+            if m.get("status") == "bounced" and "@" in (m.get("to") or "")} - FREEMAIL
+
+
 def recently_contacted(email: str, messages: list[dict], days: int) -> bool:
     for message in messages:
         if message.get("to", "").lower() == email.lower() and message.get("kind") == "cold" \
@@ -289,6 +301,8 @@ def create_draft(lead_id: str, contact_id: str, kind: str, subject: str, body: s
         mine = [m for m in data["messages"] if m.get("lead_id") == lead_id]
         thread_parent = None
         if kind == "cold":
+            if email and email.lower().rsplit("@", 1)[-1] in bounced_domains(data["messages"]):
+                problems.append(f"an earlier email to {email.rsplit('@', 1)[-1]} bounced; no more cold email to that company")
             if email and recently_contacted(email, data["messages"], settings["sending"]["one_email_per_person_days"]):
                 problems.append(f"{email} already has a cold email in the last "
                                 f"{settings['sending']['one_email_per_person_days']} days")

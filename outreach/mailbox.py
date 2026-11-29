@@ -21,6 +21,7 @@ from pathlib import Path
 HEADERS = "(BODY.PEEK[HEADER.FIELDS (FROM SUBJECT DATE MESSAGE-ID IN-REPLY-TO REFERENCES X-FAILED-RECIPIENTS AUTO-SUBMITTED)])"
 DAEMONS = ("mailer-daemon", "postmaster")
 SENT_FOLDER = '"[Gmail]/Sent Mail"'
+SCAN_FOLDERS = ("INBOX", '"[Gmail]/Spam"')  # bounce notices and replies can land in either
 IMAP_TIMEOUT = 60  # seconds per read; without one, a connection that died while the Mac slept blocks for ever
 
 
@@ -122,52 +123,65 @@ def _plain_text(raw: bytes) -> str:
 
 
 def scan_inbox(box: Mailbox, since: date, message_ids: set[str], addresses: set[str], limit: int = 1500) -> InboxReport:
-    """Look through INBOX since `since` for replies to our emails and bounces of them."""
+    """Look through INBOX and Spam since `since` for replies to our emails and bounces of them.
+
+    Spam matters: Gmail files some bounce notices there (mishmashnaturals.com, 2026-11-23), and a bounce the
+    tracker never sees means the follow-ups keep going to a dead address."""
     report = InboxReport()
     addresses = {a.lower() for a in addresses}
     with _imap(box) as imap:
         imap.login(box.address, box.password)
-        imap.select("INBOX", readonly=True)
-        _, found = imap.search(None, "SINCE", since.strftime("%d-%b-%Y"))
-        numbers = (found[0] or b"").split()[-limit:]
-        if not numbers:
-            return report
-        _, fetched = imap.fetch(b",".join(numbers), HEADERS)
-        reply_numbers: dict[bytes, Reply] = {}
-        unclear_bounces: list[bytes] = []
-        for item in fetched:
-            if not isinstance(item, tuple):
+        for folder in SCAN_FOLDERS:
+            try:
+                status, _ = imap.select(folder, readonly=True)
+            except imaplib.IMAP4.error:
                 continue
-            number = item[0].split()[0]
-            headers = email.message_from_bytes(item[1])
-            sender = parseaddr(headers.get("From", ""))[1].lower()
-            if sender.startswith(DAEMONS):
-                failed = {addr.lower() for _, addr in getaddresses([headers.get("X-Failed-Recipients", "")]) if addr}
-                if failed:
-                    report.bounced |= failed & addresses
-                else:
-                    unclear_bounces.append(number)
-                continue
-            threaded = set(re.findall(r"<[^<>\s]+>", f"{headers.get('In-Reply-To', '')} {headers.get('References', '')}"))
-            answered = threaded & message_ids
-            if answered or sender in addresses:
-                auto = (headers.get("Auto-Submitted", "no").lower() != "no" or
-                        bool(re.match(r"(?i)\s*(automatic reply|auto[- ]?reply|out of (the )?office|autoreply)", headers.get("Subject", ""))))
-                reply_numbers[number] = Reply(message_id=sorted(answered)[0] if answered else "", sender=sender,
-                                              subject=str(headers.get("Subject", ""))[:200],
-                                              date=str(headers.get("Date", "")), snippet="", auto=auto)
-        if unclear_bounces:  # bounce notices without X-Failed-Recipients: look for the address in the body
-            _, bodies = imap.fetch(b",".join(unclear_bounces), "(BODY.PEEK[TEXT]<0.8000>)")
-            for item in bodies:
-                if isinstance(item, tuple):
-                    text = item[1].decode("utf-8", "replace").lower()
-                    report.bounced |= {a for a in addresses if a in text}
-        for number, reply in reply_numbers.items():
-            _, body = imap.fetch(number, "(BODY.PEEK[])")
-            raw = next((part[1] for part in body if isinstance(part, tuple)), b"")
-            reply.snippet = _plain_text(raw)
-            report.replies.append(reply)
+            if status == "OK":
+                _scan_folder(imap, since, message_ids, addresses, limit, report)
     return report
+
+
+def _scan_folder(imap: imaplib.IMAP4_SSL, since: date, message_ids: set[str], addresses: set[str], limit: int,
+                 report: InboxReport) -> None:
+    _, found = imap.search(None, "SINCE", since.strftime("%d-%b-%Y"))
+    numbers = (found[0] or b"").split()[-limit:]
+    if not numbers:
+        return
+    _, fetched = imap.fetch(b",".join(numbers), HEADERS)
+    reply_numbers: dict[bytes, Reply] = {}
+    unclear_bounces: list[bytes] = []
+    for item in fetched:
+        if not isinstance(item, tuple):
+            continue
+        number = item[0].split()[0]
+        headers = email.message_from_bytes(item[1])
+        sender = parseaddr(headers.get("From", ""))[1].lower()
+        if sender.startswith(DAEMONS):
+            failed = {addr.lower() for _, addr in getaddresses([headers.get("X-Failed-Recipients", "")]) if addr}
+            if failed:
+                report.bounced |= failed & addresses
+            else:
+                unclear_bounces.append(number)
+            continue
+        threaded = set(re.findall(r"<[^<>\s]+>", f"{headers.get('In-Reply-To', '')} {headers.get('References', '')}"))
+        answered = threaded & message_ids
+        if answered or sender in addresses:
+            auto = (headers.get("Auto-Submitted", "no").lower() != "no" or
+                    bool(re.match(r"(?i)\s*(automatic reply|auto[- ]?reply|out of (the )?office|autoreply)", headers.get("Subject", ""))))
+            reply_numbers[number] = Reply(message_id=sorted(answered)[0] if answered else "", sender=sender,
+                                          subject=str(headers.get("Subject", ""))[:200],
+                                          date=str(headers.get("Date", "")), snippet="", auto=auto)
+    if unclear_bounces:  # bounce notices without X-Failed-Recipients: look for the address in the body
+        _, bodies = imap.fetch(b",".join(unclear_bounces), "(BODY.PEEK[TEXT]<0.8000>)")
+        for item in bodies:
+            if isinstance(item, tuple):
+                text = item[1].decode("utf-8", "replace").lower()
+                report.bounced |= {a for a in addresses if a in text}
+    for number, reply in reply_numbers.items():
+        _, body = imap.fetch(number, "(BODY.PEEK[])")
+        raw = next((part[1] for part in body if isinstance(part, tuple)), b"")
+        reply.snippet = _plain_text(raw)
+        report.replies.append(reply)
 
 
 def in_sent_folder(box: Mailbox, message_id: str) -> bool:

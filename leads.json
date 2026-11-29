@@ -108037,9 +108037,15 @@
      "actor": "follow-up",
      "event": "bounced",
      "detail": "mayank@podeum.live does not exist; needs a new address"
+    },
+    {
+     "at": "2026-11-29T09:54:05+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Dhananjay Mishra"
     }
    ],
-   "updated_at": "2026-11-29T09:45:13+05:30",
+   "updated_at": "2026-11-29T09:54:05+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

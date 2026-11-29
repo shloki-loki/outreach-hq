@@ -25350,9 +25350,9 @@
    },
    "stage": "qualified",
    "outcome": null,
-   "applied_at": null,
+   "applied_at": "2026-11-29T19:29:34+05:30",
    "apply": {
-    "status": "not_started",
+    "status": "applied",
     "notes": "",
     "answers": {}
    },
@@ -25437,9 +25437,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Anisha Mitra (recruiter, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-29T19:29:34+05:30",
+     "actor": "shlok",
+     "event": "applied",
+     "detail": "application submitted"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-11-29T19:29:34+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

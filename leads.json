@@ -189978,7 +189978,8 @@
      "Current role (if asked)": "Founder's Office - Business Strategy, Beltech Artificial Intelligence Pvt Ltd, Bengaluru (Aug 2026 - present). Before that: Strategy and Operations Planning, Ola Electric Technologies (Jun 2025 - Jul 2026).",
      "Resume": "Attach the current resume PDF (Nov 2026) yourself; nothing attached by the agent.",
      "Share one example of a process, build or cost problem you fixed: what was broken, what you changed and the number that moved.": "At Ola Electric, a scooter took 32 days from order to delivery. I built a lotting algorithm that groups truck dispatches into lots. Order-to-delivery came down from 32 to 14 days, and trucking efficiency improved by 33%. A second one, closer to this role: as Raw Material Manager I implemented SAP MRP from scratch, which reduced stock-outs by 20% and raw material inventory by 25%.",
-     "Current CTC / expected CTC / notice period (only if the form asks)": "NEEDS SHLOK: fill from config/profile.local.toml at submit time; not stored here."
+     "Current CTC / expected CTC / notice period (only if the form asks)": "NEEDS SHLOK: fill from config/profile.local.toml at submit time; not stored here.",
+     "Why this role (cover note)": "Origin is moving from building construction robots one at a time to running batched assembly across sourcing, stores, and deployment. As an IIT Guwahati Electrical engineering grad with a year running production planning at Ola Electric, I've managed that exact transition. During the cell launch, I drove backend planning where first-pass yield rose from 42% to 67% in two months. I could own the rolling build plans, track scrap and rework, and keep cost per robot tight. Origin came out of stealth with $20M led by Accel and Zacua to put autonomous construction robots on US sites: the build plan and cost-per-robot this role owns are what that target rests on."
     }
    },
    "first_contacted_at": "2026-11-20T16:42:32+05:30",
@@ -190102,9 +190103,15 @@
      "actor": "follow-up",
      "event": "replied",
      "detail": "yogesh@origin.tech: Adding @Nishanth S <nishanth@origin.tech> and @Deeptha B S <deeptha@origin.tech> to have a chat. Please share your resume. Best Regards, Yogesh Ghaturle, Co-Fou"
+    },
+    {
+     "at": "2026-11-29T13:56:32+05:30",
+     "actor": "writer",
+     "event": "apply_kit",
+     "detail": "application note written (free model)"
     }
    ],
-   "updated_at": "2026-11-21T14:37:59+05:30",
+   "updated_at": "2026-11-29T13:56:32+05:30",
    "research_attempt": {
     "at": "2026-11-16T02:53:28+05:30",
     "why": "the posting page has no readable description",

@@ -1677,7 +1677,7 @@
    "opened_at": "2026-11-29T00:46:08+05:30",
    "last_seen": "2026-11-29T15:04:35+05:30",
    "count": 2,
-   "remedy": "",
+   "remedy": "Cause: Apify monthly spend is $5.00, over the $3.50 cap, so wellfound (an Apify-backed source) is skipped by design; naukri is affected the same way. Remedy for Shlok: raise the cap in settings.toml or wait for the month to roll over on 1 Dec.",
    "resolved_at": null
   },
   {

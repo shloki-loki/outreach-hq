@@ -1,0 +1,138 @@
+%-------------------------
+% Resume in LaTeX — v3 layout (clean, even spacing)
+% Based on the template by Tejas Khairnar
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tfrupee}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome}
+
+% Margins
+\geometry{left=0.85cm, right=0.85cm, top=0.65cm, bottom=0.4cm}
+
+% Section titles: small caps with a rule underneath, same spacing everywhere
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\vspace{-1pt}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+% One bullet style for the whole page
+\setlist[itemize]{leftmargin=1.3em, labelsep=0.45em, topsep=1pt, partopsep=0pt,
+                  parsep=0pt, itemsep=0.7pt, label=$\bullet$}
+\newenvironment{bullets}{\begin{itemize}\small}{\end{itemize}\vspace{2.6pt}}
+
+% Entry headings
+%   \entry{Bold title}{right side}                 — one line
+%   \entryrole{role / detail}{right side}          — the line under a company
+%   \project{Name}{what it is}{links}{dates}       — one line per project
+\newcommand{\entry}[2]{\noindent{\small\textbf{#1}}\hfill{\footnotesize #2}\par}
+\newcommand{\entryrole}[2]{\noindent{\footnotesize #1}\hfill{\footnotesize #2}\par\vspace{0.5pt}}
+\newcommand{\project}[4]{\noindent{\small\textbf{#1}}\hspace{1.2mm}{\footnotesize\textcolor{black!70}{#2}}%
+  \hspace{1.5mm}{\footnotesize #3}\hfill{\footnotesize #4}\par\vspace{0.5pt}}
+
+% Links
+\newcommand{\gh}[1]{\href{https://github.com/shloki-loki/#1}{\faGithub\,GitHub}}
+\newcommand{\web}[2]{\href{#1}{\faGlobe\,#2}}
+\newcommand{\sep}{\hspace{0.8mm}$|$\hspace{0.8mm}}
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+
+%---------- HEADING ----------
+\begin{center}
+  {\LARGE\textbf{Shlok Agrawal}}\\[1.5mm]
+  \small
+  \href{https://www.linkedin.com/in/shlok-agrawal-iitg/}{\faLinkedinSquare\,LinkedIn}\;|\;
+  \href{https://shlokagrawal-portfolio.vercel.app/}{\faGlobe\,Portfolio}\;|\;
+  \href{https://github.com/shloki-loki}{\faGithub\,GitHub}\;|\;
+  \href{mailto:111shlokagrawal@gmail.com}{\faSend\,111shlokagrawal@gmail.com}\;|\;
+  \faPhone\,+91-9343806463
+\end{center}
+\vspace{-4mm}
+
+%---------- EDUCATION ----------
+\section{Education}
+\entry{Indian Institute of Technology Guwahati, India \normalfont\footnotesize--- B.Tech in Electrical and Electronics Engineering}{Sept 2021 - May 2025}
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+\entry{Ola Electric Technologies}{June 2025 - July 2026}
+\entryrole{Founder's Office - Strategy and Operations}{Bengaluru}
+\begin{bullets}
+\item Designed and deployed the Minimum Stock Limit (MSL) program, shifting from a make-to-order to a stock-and-sell model by building an \textbf{\rupee200 Cr inventory} buffer across variants, establishing \textbf{serviceability to 70\%} across India.
+\item Developed a lotting algorithm utilising MSL inventory for truck dispatches, cutting wait times by \textbf{5 days}, improving trucking efficiency by \textbf{33\%}, driving \textbf{32\% revenue growth}, and slashing \textbf{Order-to-Delivery time from 32 to 14 days}.
+\item Owned S\&OP production planning, managing \textbf{\rupee200 Cr} inventory across India and partnering with cross-functional teams to build 3-month rolling production plans and reducing \textbf{working capital by 40\%} over a span of 2.5 months.
+\item Implemented SAP MRP (Material Requirements Planning) from scratch as Raw Material Manager, improving procurement visibility across the supply chain and reducing \textbf{stock-outs by 20\%} with a \textbf{25\%} reduction in raw material inventory.
+\item Worked with COO and CEO on Fulfilment Operations, owning finished goods inventory end-to-end and devising milk run routes for First Mile, increasing FM truck utilisation by \textbf{45\%} and reducing overall logistics expenditure by \textbf{34\%}.
+\item Led a pan-India inventory rebalancing, redistributing non-moving stock across stores based on sales Daily Run Rate (DRR) and unlocking \textbf{27\% working capital} and reducing outstanding logistics cost by \textbf{37\%} via milk run picking lists.
+\item Drove backend production planning for Bharat Cell (4680) and Shakti (BESS), factoring in supplier lead times, MOQs, and cell yield to build accurate production plans. Improved \textbf{cell yield from 42\% to 67\%} in 2 months.
+\end{bullets}
+
+\entry{Beltech Artificial Intelligence Pvt Ltd.}{August 2026 - October 2026}
+\entryrole{Founder's Office - Business Strategy}{Bengaluru}
+\begin{bullets}
+\item Tenders \& bid strategy --- Owned evaluation of central and state smart-traffic and surveillance tenders worth \textbf{\rupee80--800 Cr}, building the qualification framework and credentials repository behind every bid/no-bid and consortium call.
+\item Launched 2 new revenue streams beyond core government contracts: GPU colocation and an insurance intelligence product leveraging vehicle and violation data for automated lead generation; owned business case and GTM.
+\end{bullets}
+\vspace{-1mm}
+%---------- PROJECTS ----------
+\section{Freelance and Independent Projects}
+\vspace{1mm}
+\project{Outreach HQ}{Survive and Conquer Foundation (NGO, Atlanta)}{\gh{outreach-hq}}{Oct 2026 - Present}
+\begin{bullets}
+\item Automated the Foundation's fundraising outreach with a multi-agent system that researches donors, drafts personal emails and runs follow-ups, cutting man-hours by \textbf{87--90\%}, with a hosted KPI dashboard that flags where the team needs to act.
+\item Runs continuous A/B tests, giving each pitch a week of sends before shifting to the one with the most replies; reached \textbf{900+} donors and corporate sponsors in Atlanta and grew donations from \textbf{\$2k to \$20k (10$\times$)} in \textbf{8 weeks} to support \textbf{500} families.
+\item Running a second version for my own job search: \textbf{2,100+} roles sourced from \textbf{10+} job boards, \textbf{600+} personalised emails sent.
+\end{bullets}
+
+\project{CATE (Consume All Tokens Effectively)}{Multi-model AI task platform}{\web{https://cate-kappa.vercel.app}{Live}\sep\gh{CATE}}{Nov 2026 - Present}
+\begin{bullets}
+\item Routes tasks to the best of \textbf{15+} models across Claude, ChatGPT and Gemini, running paid plans and free APIs in parallel.
+\item Spreads large builds across accounts so no single plan hits its token limit; built-in loops re-run work until the output passes.
+\end{bullets}
+
+\project{MirrorBot}{Chess bot}{\gh{mirror-chess-bot}}{July 2026}
+\begin{bullets}
+\item Rates the opponent's accuracy each move with Stockfish, using the win-probability method of Lichess and Chess.com.
+\item Picks moves to match that accuracy within \textbf{2 points} while steering games to a draw; \textbf{300+} games played, \textbf{82\%} drawn.
+\end{bullets}
+
+\project{SupeRR Selector, Season 2}{Cricket analytics}{\web{https://superr-pressure-dashboard-wheat.vercel.app}{Dashboard}\sep\gh{superr-pressure-dashboard}}{Nov 2026}
+\begin{bullets}
+\item Ranked T20 players for IPL 2027 on performance under pressure, analysing \textbf{200K+} deliveries and \textbf{1,535} players.
+\item Rated players by the win probability they swing on high-pressure balls, using a model I designed that weights each match by its stakes: internationals above IPL league games, knockouts and finals the highest, and recent seasons above older ones.
+\end{bullets}
+\vspace{-2mm}
+\section{Technical Skills}
+{\small
+\noindent\textbf{Strategy and Operations:} Production and Inventory planning, Working capital, GTM, Supply Chain Management\\
+\textbf{Business Tools:} SAP ERP (MM, PP), SAP Ariba, Advanced Excel, SQL, Tableau, PowerPoint, Google Sheets, Notion \\
+\textbf{Tech and AI:} Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, A/B testing, GitHub Actions, Vercel\par}
+%---------- POSITIONS OF RESPONSIBILITY ----------
+\section{Positions of Responsibility}
+\entry{Sales and Curation Head \normalfont\footnotesize--- Alcheringa, IIT Guwahati}{Apr 2023 - Mar 2024}
+\begin{bullets}
+\item Mentored a team of \textbf{280+ executives} across two tiers, managing both online and offline aspects of sales.
+\item Devised and oversaw the \textbf{Alcheringa Card Portal} for streamlined online sales, and introduced an \textbf{Executive App} with a \textbf{one-to-one QR system} that cut forgery, tightened security and reduced each attendee's wait time at the entry gates.
+\item Accelerated festival \textbf{revenue by 30\%}, curating \textbf{80+ competitions} and attracting a footfall of \textbf{150,000+ audience}.
+\end{bullets}
+\vspace{-2mm}
+%---------- ACHIEVEMENTS ----------
+\section{Achievements and Extra Curriculars}
+\begin{bullets}
+\item \textbf{CBS Case Competition}, Placed in the \textbf{top 10\%} globally, out of \textbf{4,000+} participants from \textbf{100+} countries. \hfill {\footnotesize 2026}
+\item \textbf{Amex Strategy Track}, Reached Level 4 submission round $|$ Top \textbf{2\%} among \textbf{7,000+} registered candidates. \hfill {\footnotesize 2024}
+\item \textbf{JEE}, \textbf{AIR 2135} in JEE Advanced $|$ \textbf{AIR 2828} in JEE Mains among \textbf{1,000,000+} candidates. \hfill {\footnotesize 2021}
+\item \textbf{UGEE}, Attained \textbf{All India Rank 81} among \textbf{10,000+} candidates in the Undergraduate Entrance Examination. \hfill {\footnotesize 2021}
+\item \textbf{Competitive Programming} --- Leetcode \textbf{Knight} (Top \textbf{5\%}) $|$ Codeforces \textbf{Expert} (Global Rank \textbf{188} in CF Round 984)
+\end{bullets}
+\vspace{-2mm}
+%---------- SKILLS ----------
+
+\end{document}

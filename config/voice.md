@@ -77,7 +77,7 @@ grovelling, not clipped. Read it aloud: if it sounds like a template or a telegr
 |---|---|---|
 | **question** | Founder or hiring manager, real opening (the default) | Name the role in a clause, say what he'd own in it, then one neutral question about how they handle that thing today. |
 | **offer** | Top picks (score 80+) and companies with no opening (all founder emails) | Say what he could take on, then offer one small piece of work: a one-page note on a named problem of theirs. Close with "Would that be useful?" or similar. Shlok must deliver if they say yes, and the system drafts the page for him. |
-| **direct** | Recruiter, or an address the posting says to apply to | Say plainly which role, give the one result, attach the resume if the posting asks for it, and ask what else they need or who the hiring manager is. Clear beats clever here. |
+| **direct** | Recruiter, or an address the posting says to apply to | Say plainly which role, give the one result, the resume tailored to the job is attached automatically (2026-11-29), so do not say "attached" unless it is, and ask what else they need or who the hiring manager is. Clear beats clever here. |
 | **story** | When one result is itself the hook (a launch, a turnaround) | Tell the before and after, then say what he'd do with the same approach at their company. Close with "Worth a conversation?" |
 
 Every first email records its play (`--play`), and an offer records its `--promise`, so reply rates can be

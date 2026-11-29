@@ -79,6 +79,20 @@ export async function read(name) {
   return (await readRemote(name)).value;
 }
 
+// A binary file on the data branch (a tailored resume PDF, resumes/<lead>.pdf), or null if it is not there.
+export async function readFile(relative) {
+  if (!/^[\w-]+\/[\w.-]+$/.test(relative)) throw new Error('bad path');
+  const dir = localDir();
+  if (dir) {
+    try { return await fs.readFile(path.join(dir, relative)); } catch (error) { if (error.code === 'ENOENT') return null; throw error; }
+  }
+  const { name: repoName, branch } = repo();
+  const response = await gh(`/repos/${repoName}/contents/${relative}?ref=${branch}`, { headers: { Accept: 'application/vnd.github.raw' } });
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`GitHub read of ${relative} failed: ${response.status}`);
+  return Buffer.from(await response.arrayBuffer());
+}
+
 export class Abort extends Error {}
 
 function serialise(name, value) {

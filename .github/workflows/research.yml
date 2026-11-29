@@ -47,6 +47,7 @@ jobs:
       EMAILABLE_API_KEY: ${{ secrets.EMAILABLE_API_KEY }}
       DEBOUNCE_API_KEY: ${{ secrets.DEBOUNCE_API_KEY }}
       HUNTER_API_KEY: ${{ secrets.HUNTER_API_KEY }}
+      APOLLO_API_KEY: ${{ secrets.APOLLO_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -72,6 +73,24 @@ jobs:
       - name: Research leads
         if: ${{ !inputs.compare_ids && !inputs.llm_check }}
         run: python -m outreach research-run --limit "${{ inputs.research_limit || '40' }}"
+      # Resume tailored to each qualified job (outreach/resume.py): LaTeX built with tectonic, read back with
+      # pdftotext for the ATS score. Tectonic's package cache is kept between runs.
+      - name: Cache LaTeX packages
+        if: ${{ always() && !inputs.compare_ids && !inputs.llm_check }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/Tectonic
+          key: tectonic-${{ hashFiles('config/resume/base.tex') }}
+          restore-keys: tectonic-
+      - name: Install tectonic and poppler
+        if: ${{ always() && !inputs.compare_ids && !inputs.llm_check }}
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          curl -fsSL -o tectonic.tar.gz "https://github.com/tectonic-typesetting/tectonic/releases/download/tectonic%400.15.0/tectonic-0.15.0-x86_64-unknown-linux-musl.tar.gz"
+          tar -xzf tectonic.tar.gz && sudo mv tectonic /usr/local/bin/ && tectonic --version
+      - name: Tailor resumes to qualified jobs
+        if: ${{ always() && !inputs.compare_ids && !inputs.llm_check }}
+        run: python -m outreach resume-run --limit 15
       - name: Find people on LinkedIn
         if: ${{ always() && !inputs.compare_ids && !inputs.llm_check }}
         run: python -m outreach people-run --limit 6

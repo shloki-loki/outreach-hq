@@ -1,14 +1,15 @@
 'use client';
 
 // Agent Leads (Shlok's reviews of 2026-11-23 and 2026-11-24): three tabs.
-//   To apply: listed jobs not applied to by any route. Apply opens the posting and marks it applied (Undo is there).
+//   To apply: listed jobs not applied to by any route. Apply opens the job's apply screen (/lead/<id>, 2026-11-29),
+//            where Open application opens the posting and marks it applied.
 //   Applied: green rows with Interview / Rejected / No response. A job with nothing new for 4 days is pinned on top
 //            under "Check in" until he presses "I followed up" or records an outcome.
 //   Closed: rejected or no response.
 
 import Link from 'next/link';
 import { useMemo, useState, useTransition } from 'react';
-import { checkIn, markApplied, setOutcome, undoApplied } from '@/app/actions';
+import { checkIn, setOutcome, undoApplied } from '@/app/actions';
 
 function ago(days) {
   if (days == null) return '';
@@ -47,8 +48,6 @@ export default function JobList({ rows, initialTab = 'todo' }) {
     });
   }
 
-  const apply = (r) => save(r, { applied: true }, () => markApplied(r.id),
-    `${r.company} marked applied. It is under Applied; press Undo there if you did not finish.`);
   const undo = (r) => save(r, { applied: false }, () => undoApplied(r.id), `${r.company} is back under To apply.`);
   const outcome = (r, value) => save(r, { outcome: value }, () => setOutcome(r.id, value),
     `${r.company}: ${OUTCOME_LABEL[value]}.${['rejected', 'closed'].includes(value) ? ' Moved to Closed.' : ''}`);
@@ -111,6 +110,7 @@ export default function JobList({ rows, initialTab = 'todo' }) {
                     {r.location ? <span className="tag">{r.location}</span> : null}
                     {!v.applied && r.posted ? <span className="tag">{r.posted}</span> : null}
                     {r.people ? <span className="tag">{r.people} {r.people === 1 ? 'person' : 'people'} to message</span> : null}
+                    {r.ats != null ? <span className="tag">Resume ATS {r.ats}</span> : null}
                   </p>
                   {v.applied ? (
                     <p className="lead-meta">
@@ -121,8 +121,9 @@ export default function JobList({ rows, initialTab = 'todo' }) {
                 </div>
                 <div className="lead-side button-row">
                   {!v.applied ? (
-                    r.applyUrl ? <a className="button primary" href={r.applyUrl} target="_blank" rel="noreferrer" onClick={() => apply(r)}>Apply</a>
-                      : <button type="button" className="button primary" onClick={() => apply(r)}>Mark applied</button>
+                    // Shlok, 2026-11-29: Apply opens the job's apply screen (tailored resume, email, people);
+                    // "Open application" there opens the posting and marks it applied.
+                    <Link className="button primary" href={`/lead/${r.id}`}>Apply</Link>
                   ) : v.closed ? (
                     <button type="button" className="button small" onClick={() => reopen(r)}>Reopen</button>
                   ) : (

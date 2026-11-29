@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from . import digest, emailfinder, importers, inmail, leads as lead_model, live, llm, messages, metrics, people, research, scout, send, store, track, writer, campaign
+from . import digest, emailfinder, importers, inmail, leads as lead_model, live, llm, messages, metrics, people, research, resume, scout, send, store, track, writer, campaign
 from .rules import Pay, Verdict, judge, pay_fit
 from .util import load_config, load_env, now, now_iso, parse_iso
 
@@ -440,6 +440,30 @@ def cmd_discover(args: argparse.Namespace) -> None:
         print(f"{name}: " + ("; ".join(dict.fromkeys(hits)) or "not on Greenhouse, Lever or Ashby under that name"))
 
 
+def cmd_resume_build(args: argparse.Namespace) -> None:
+    jd = Path(args.jd).read_text(encoding="utf-8")
+    plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))
+    result = resume.build(plan, jd, args.title)
+    if args.out:
+        Path(args.out).write_bytes(result["pdf"])
+    if args.lead:
+        resume.save(args.lead, result, "claude (resume-tailor skill)")
+    out({k: result[k] for k in ("score", "base_score", "parts", "pages", "changes", "missing", "notes", "format")}
+        | {"pdf": args.out or (f"stored on {args.lead}" if args.lead else "not written (no --out)")})
+
+
+def cmd_resume_score(args: argparse.Namespace) -> None:
+    from . import ats
+    jd = Path(args.jd).read_text(encoding="utf-8")
+    if args.pdf:
+        import subprocess
+        text = subprocess.run(["pdftotext", "-layout", args.pdf, "-"], capture_output=True, text=True).stdout
+        pages = None
+    else:
+        _, pages, text = resume.fit({})
+    out(ats.score(text, jd, args.title, pages))
+
+
 def main(argv: list[str] | None = None) -> None:
     load_env()
     parser = argparse.ArgumentParser(prog="python -m outreach", description=__doc__)
@@ -455,6 +479,25 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--compare", help="comma-separated researched lead ids: shadow run, prints both verdicts, stores nothing")
     p.set_defaults(func=lambda a: out(research.compare(a.compare.split(",")) if a.compare
                                       else research.run(limit=a.limit, ids=a.lead.split(",") if a.lead else None)))
+
+    p = sub.add_parser("resume-run", help="tailor the resume to the best qualified jobs with the free model (GitHub worker)")
+    p.add_argument("--limit", type=int, default=15)
+    p.set_defaults(func=lambda a: out(resume.run(limit=a.limit)))
+
+    rs = sub.add_parser("resume", help="tailor the resume to one job description (used by the resume-tailor skill)"
+                        ).add_subparsers(dest="action", required=True)
+    p = rs.add_parser("prompt", help="print the tailoring instructions for a JD (Claude writes the plan from them)")
+    p.add_argument("--jd", required=True, help="file with the job description"); p.add_argument("--title", default="")
+    p.add_argument("--company", default="")
+    p.set_defaults(func=lambda a: print(resume.prompt(Path(a.jd).read_text(encoding="utf-8"), a.title, a.company)))
+    p = rs.add_parser("build", help="check a plan, build the one-page PDF, score it against the JD")
+    p.add_argument("--plan", required=True, help="JSON plan file (see config/prompts/resume.md)")
+    p.add_argument("--jd", required=True); p.add_argument("--title", default="")
+    p.add_argument("--out", help="where to write the PDF"); p.add_argument("--lead", help="also store it on this lead")
+    p.set_defaults(func=cmd_resume_build)
+    p = rs.add_parser("score", help="ATS score of the base resume (or a PDF) against a JD")
+    p.add_argument("--jd", required=True); p.add_argument("--title", default=""); p.add_argument("--pdf")
+    p.set_defaults(func=cmd_resume_score)
 
     p = sub.add_parser("llm-check", help="one tiny call per free model: which work today, and which limits were hit")
     p.set_defaults(func=lambda a: out(llm.check_models()))

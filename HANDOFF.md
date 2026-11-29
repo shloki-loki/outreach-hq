@@ -224,6 +224,22 @@ issues as supervisor and share improvements via PRs, the work queue and journal.
   experience-only reject within the limit; 69 such leads were sent back with `lead requeue`. Groq is a second free
   model provider (`groq:*` in the judge and reader chains, `GROQ_API_KEY` secret). The live check confirms postings
   it cannot open on the company's own job board or careers page (`outreach/careers.py`; found = live, never binned).
+- **6K (done 2026-11-29): resume tailored per job, and the apply screen.** His LaTeX resume is `config/resume/base.tex`;
+  `outreach/resume.py` takes a plan (reworded bullets, bullet and project order, a headline, skills from
+  `config/resume/skills.toml`), refuses any rewrite that adds a number, tool or claim (`check_bullet`), builds a
+  one-page PDF with tectonic and scores base vs tailored (`outreach/ats.py`, Jobscan-style weights). The research
+  worker runs `resume-run --limit 15` (free models); Claude runs the `resume-tailor` skill (`resume prompt/build/score`).
+  PDFs live on the data branch at `resumes/<lead>.pdf`; the site serves them at `/resume/<id>`; the first email about
+  a job attaches that job's PDF (`send.resume_for`). On the site, Apply now opens the job's page (resume, email,
+  people); "Open application" there opens the posting and marks it applied. Tectonic drops bold under the resume's
+  `\fontfamily{cmr}` line, and the PDF text layer read "|200 Cr" and "Oﬀice": the build removes that line and
+  writes INR and unligated "ff". His decisions: reword plus confirmed skills ("a bit aggressive on skills, not too
+  aggressive"); both site and skill; attach the tailored PDF; own scorer calibrated by his Jobscan spot checks;
+  10-20 applications a day; pay floor stays (his range 24-28 LPA); email preferred over LinkedIn; contacts found by
+  Claude searching his signed-in LinkedIn until Apify resets in December; emails guessed and verified first,
+  Hunter/Apollo only when that fails. Role list widened to product/data/business analyst, APM and AI product/strategy.
+  Open: `skills.toml` `confirmed` is empty until he confirms tools like Power BI/JIRA; `APOLLO_API_KEY` is not a
+  GitHub secret yet; score not yet calibrated against Jobscan.
   Not done: LinkedIn's public search ignores its experience filter (`f_E`), so entry-level keywords are the next lever.
 
 Each item says what done looks like. Where a design choice is already made, follow it.

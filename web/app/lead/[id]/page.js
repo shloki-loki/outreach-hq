@@ -12,7 +12,8 @@ import { TRACKS, trackOf } from '@/lib/tracks';
 
 export const dynamic = 'force-dynamic';
 
-// Simplified on Shlok's review (2026-11-23): apply, the people to InMail with one note, why it fits, the posting.
+// The apply screen (Shlok, 2026-11-23 and 2026-11-29): open the application, the resume tailored to this job,
+// the email (he prefers email), the people to InMail with one note, why it fits, the posting.
 // Cover notes, application answers, notes and the connections search were removed.
 const ROLE_ORDER = ['hiring_manager', 'team_lead', 'recruiter', 'founder', 'employee'];
 const isUrl = (value) => /^https?:\/\//.test(value || '');
@@ -68,10 +69,25 @@ export default async function LeadPage({ params }) {
           </section>
         ) : null}
 
-        <section className="section">
-          <h2 className="section-label">People to message on LinkedIn<span className="n">{people.length}</span></h2>
-          <InMailNote people={people} note={lead.inmail} />
-        </section>
+        {isJob ? (
+          <section className="section">
+            <h2 className="section-label">Your resume for this job</h2>
+            {lead.resume ? (
+              <>
+                <p className="prose">ATS match <strong>{lead.resume.score}</strong> (base resume {lead.resume.base_score}).
+                  {' '}{lead.resume.changes} bullet{lead.resume.changes === 1 ? '' : 's'} reworded in this job&apos;s words; nothing your resume does not already say.
+                  {' '}The first email about this job carries this PDF.</p>
+                <div className="button-row">
+                  <a className="button primary" href={`/resume/${lead.id}?download`}>Download PDF</a>
+                  <a className="button" href={`/resume/${lead.id}`} target="_blank" rel="noreferrer">View</a>
+                </div>
+                {lead.resume.missing?.length ? (
+                  <p className="muted">Asked for but not on your resume: {lead.resume.missing.join(', ')}.</p>
+                ) : null}
+              </>
+            ) : <p className="muted">Not tailored yet: the worker tailors the best-scored jobs five times a day.</p>}
+          </section>
+        ) : null}
 
         {messages.length > 0 ? (
           <section className="section">
@@ -82,6 +98,11 @@ export default async function LeadPage({ params }) {
             ))}
           </section>
         ) : null}
+
+        <section className="section">
+          <h2 className="section-label">People to message on LinkedIn<span className="n">{people.length}</span></h2>
+          <InMailNote people={people} note={lead.inmail} />
+        </section>
 
         {lead.research?.fit_notes ? (
           <section className="section">

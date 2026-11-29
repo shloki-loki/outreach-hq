@@ -110272,9 +110272,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Neeraj Kumar"
+    },
+    {
+     "at": "2026-11-29T12:35:06+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Sandeep Gautam"
     }
    ],
-   "updated_at": "2026-11-29T10:05:43+05:30",
+   "updated_at": "2026-11-29T12:35:06+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

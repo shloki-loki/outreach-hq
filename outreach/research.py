@@ -279,6 +279,14 @@ def _fetched_evidence(lead: dict, model: str) -> tuple[dict, list[dict]]:
 
 # ---- checks ------------------------------------------------------------------------------------
 
+# A reject whose only reason is "he has fewer years than the 1-3 asked" is wrong by his rule (2026-11-29).
+EXPERIENCE_ONLY = re.compile(r"\b(years?|yrs|experience|1\.3|junior|seniority|track record)\b")
+OTHER_BLOCKER = re.compile(r"\b(pay|lpa|salary|ctc|floor|locat\w*|gurgaon|gurugram|delhi|mumbai|hyderabad|pune|chennai|"
+                           r"noida|onsite|relocat\w*|closed|expired|campus|intern\w*|graduat\w*|fellow\w*|mba|consult\w*|"
+                           r"senior|director|head|engineer\w*|developer|sales|accounting|finance|design\w*|legal|"
+                           r"assistant|calendar|outside india|abroad|us shift|night shift)\b")
+
+
 def check(payload: dict, lead: dict, posting: str, posting_url: str, evidence: dict, sources: list[dict]) -> list[str]:
     """Rules a model answer must meet before it is stored. Returns problems (empty = fine)."""
     problems: list[str] = []
@@ -319,6 +327,13 @@ def check(payload: dict, lead: dict, posting: str, posting_url: str, evidence: d
             named = [site for site in PAY_SITES if site in (pay.get("source") or "").lower()]
             if not named or not any(site in text for site in named):
                 problems.append("an estimated pay must name a site that the evidence reported pay from")
+    if payload.get("decision") == "reject":
+        asked, reason = payload.get("years_asked"), (payload.get("reject_reason") or "").lower()
+        limit = targeting["experience"]["stretch_max_years"]
+        if isinstance(asked, (int, float)) and asked <= limit and EXPERIENCE_ONLY.search(reason) \
+                and not OTHER_BLOCKER.search(reason):
+            problems.append(f"years_asked is {asked:g}, within the {limit:g}-year limit: that is a fit, not a reason to "
+                            "reject (2026-11-29, Shlok). Reject only for another reason, or qualify")
     if payload.get("decision") == "qualify":
         blocker = ineligible(lead.get("title") or "", posting, targeting)
         if blocker:
@@ -428,6 +443,25 @@ def _bin(lead_id: str, why: str) -> None:
             store.add_timeline(lead, "research-worker", "posting_closed", f"moved to the Bin: {why}")
             store.save("leads", data)
     store.transact(change, f"research: {lead_id} closed")
+
+
+def requeue(ids: list[str], why: str) -> dict[str, Any]:
+    """Send rejected leads back to the research queue after a rule change. Closed postings stay where they are."""
+    done: list[str] = []
+
+    def change() -> None:
+        done.clear()
+        data = store.load("leads")
+        for lead in data["leads"]:
+            if lead["id"] in ids and lead.get("stage") == "rejected" and lead.get("open") is not False:
+                lead["stage"], lead["reject_reason"] = "new", None
+                lead["research"] = {**(lead.get("research") or {}), "done": False}
+                lead.pop("research_attempt", None)
+                store.add_timeline(lead, "supervisor", "requeued", why)
+                done.append(lead["id"])
+        store.save("leads", data)
+    store.transact(change, f"research: requeue {len(ids)}")
+    return {"requeued": len(done), "ids": done, "skipped": [i for i in ids if i not in done]}
 
 
 def recheck(ids: list[str] | None = None, dry: bool = False) -> dict[str, Any]:

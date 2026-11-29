@@ -8,6 +8,12 @@ Key: GEMINI_API_KEY (Shlok creates it at aistudio.google.com and adds it as a Gi
 free tier: Google may use free-tier prompts to improve its products. Prompts carry public job postings and
 the facts in config/profile.toml, nothing else (no emails, no inbox, no keys).
 
+Groq (2026-11-29, Shlok): a second free provider for when Gemini's ~20 calls a day per model run out. Key:
+GROQ_API_KEY (Shlok creates it at console.groq.com and adds it as a GitHub secret). Model names in the
+settings chains are written "groq:<model id>". Groq has no web search, so grounded research stays on Gemini;
+Groq reads fetched pages and judges. Its free tier has per-day request and token limits per model; a daily
+429 moves on to the next model in the chain, exactly like Gemini.
+
 The free tier costs nothing, so the limit is Google's own: a 429 that says the daily quota is used stops
 the run cleanly instead of retrying, and the next scheduled run picks up where it stopped. (The
 [providers.gemini*] numbers in settings.toml are not enforced here.)
@@ -27,6 +33,8 @@ from typing import Any
 from .util import load_config
 
 API = "https://generativelanguage.googleapis.com/v1beta"
+GROQ_API = "https://api.groq.com/openai/v1"
+GROQ = "groq:"
 
 
 class LlmUnavailable(Exception):
@@ -78,14 +86,28 @@ def parse_json(text: str) -> Any:
     raise LlmError(f"unterminated JSON in reply: {text[:200]}")
 
 
-def key() -> str | None:
+def gemini_key() -> str | None:
     return os.environ.get("GEMINI_API_KEY") or None
+
+
+def groq_key() -> str | None:
+    return os.environ.get("GROQ_API_KEY") or None
+
+
+def key() -> str | None:
+    """Any model key at all (callers use this to decide whether a model run can happen)."""
+    return gemini_key() or groq_key()
 
 
 def _request(url: str, body: dict | None, timeout: int = 120) -> dict:
     data = json.dumps(body).encode() if body is not None else None
-    request = urllib.request.Request(url, data=data, method="POST" if data else "GET",
-                                     headers={"Content-Type": "application/json", "x-goog-api-key": key() or ""})
+    headers = {"Content-Type": "application/json"}
+    if url.startswith(GROQ_API):
+        headers["Authorization"] = f"Bearer {groq_key() or ''}"
+        headers["User-Agent"] = "outreach-hq"
+    else:
+        headers["x-goog-api-key"] = gemini_key() or ""
+    request = urllib.request.Request(url, data=data, method="POST" if data else "GET", headers=headers)
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.loads(response.read())
 
@@ -98,13 +120,19 @@ def available_models() -> list[str]:
     if _MODELS is None:
         names: list[str] = []
         token = ""
-        for _ in range(5):
+        for _ in range(5 if gemini_key() else 0):
             page = _request(f"{API}/models?pageSize=200" + (f"&pageToken={token}" if token else ""), None, 30)
             names += [m["name"].split("/", 1)[1] for m in page.get("models", [])
                       if "generateContent" in m.get("supportedGenerationMethods", [])]
             token = page.get("nextPageToken", "")
             if not token:
                 break
+        if groq_key():
+            try:
+                names += [GROQ + m["id"] for m in _request(f"{GROQ_API}/models", None, 30).get("data", [])
+                          if m.get("active", True)]
+            except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
+                pass  # Groq down: the Gemini models still work
         _MODELS = names
     return _MODELS
 
@@ -159,7 +187,8 @@ def generate(prompt: str, *, system: str = "", model: str | list[str], search: b
         except LlmUnavailable as exc:
             if not key():
                 raise
-            _SPENT[name] = str(exc)
+            if not (search and name.startswith(GROQ)):  # no web search is not "out of quota" for other calls
+                _SPENT[name] = str(exc)
             last = exc
         except LlmError as exc:
             if re.search(r"HTTP 404|no longer available", str(exc)) and len(names) > 1:
@@ -171,6 +200,55 @@ def generate(prompt: str, *, system: str = "", model: str | list[str], search: b
         raise last
     raise LlmUnavailable("free quota used for today on " + ", ".join(names)
                          + (f" (last: {str(last)[:200]})" if last else ""))
+
+
+def _generate_groq(prompt: str, *, system: str = "", model: str, search: bool = False, json_mode: bool = False,
+                   temperature: float = 0.3, max_tokens: int = 4096) -> Reply:
+    """One call to Groq's free tier (OpenAI-style chat API). No web search there."""
+    global _last_call
+    if not groq_key():
+        raise LlmUnavailable("GROQ_API_KEY is not set")
+    if search:
+        raise LlmUnavailable(f"{model} cannot search the web")
+    pace = float(load_config("settings").get("llm", {}).get("seconds_between_calls", 7))
+    wait = _last_call + pace - time.time()
+    if wait > 0:
+        time.sleep(wait)
+    body: dict[str, Any] = {"model": model[len(GROQ):], "temperature": temperature, "max_tokens": max_tokens,
+                            "messages": ([{"role": "system", "content": system}] if system else [])
+                            + [{"role": "user", "content": prompt}]}
+    if json_mode:
+        body["response_format"] = {"type": "json_object"}
+    for attempt in range(3):
+        _last_call = time.time()
+        try:
+            data = _request(f"{GROQ_API}/chat/completions", body)
+            break
+        except urllib.error.HTTPError as exc:
+            detail = exc.read()[:1500].decode("utf-8", "replace")
+            if exc.code == 429:
+                if re.search(r"per day|\bRPD\b|\bTPD\b", detail, re.I) or attempt == 2:
+                    raise LlmUnavailable(f"Groq free quota used for today ({model})") from None
+                after = re.search(r"try again in ([\d.]+)s", detail)
+                time.sleep(min(float(after.group(1)) + 2 if after else 30, 90))
+                continue
+            if exc.code == 400 and json_mode and "json" in detail.lower() and attempt < 2:
+                body.pop("response_format", None)  # the model could not keep to JSON mode: ask again without it
+                continue
+            if exc.code in (500, 502, 503, 504) and attempt < 2:
+                time.sleep(15 * (attempt + 1))
+                continue
+            raise LlmError(f"Groq HTTP {exc.code}: {detail[:400]}") from None
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            if attempt == 2:
+                raise LlmError(f"Groq unreachable: {exc}") from None
+            time.sleep(15)
+    choices = data.get("choices") or []
+    text = ((choices[0].get("message") or {}).get("content") or "") if choices else ""
+    text = re.sub(r"(?s)<think>.*?</think>", "", text).strip()  # reasoning models show their working first
+    if not text:
+        raise LlmError(f"Groq returned an empty answer ({model})")
+    return Reply(text=text, model=model)
 
 
 def _meter(model: str, usage: dict, search: bool) -> None:
@@ -218,7 +296,10 @@ def _generate_one(prompt: str, *, system: str = "", model: str, search: bool = F
                   temperature: float = 0.3, max_tokens: int = 4096) -> Reply:
     """One call. Paced to stay under the free per-minute limit; retries a per-minute 429 once."""
     global _last_call
-    if not key():
+    if model.startswith(GROQ):
+        return _generate_groq(prompt, system=system, model=model, search=search, json_mode=json_mode,
+                              temperature=temperature, max_tokens=max_tokens)
+    if not gemini_key():
         raise LlmUnavailable("GEMINI_API_KEY is not set")
     _check_cap()
     pace = float(load_config("settings").get("llm", {}).get("seconds_between_calls", 7))
@@ -292,7 +373,7 @@ def resolve(url: str) -> str:
     return url
 
 
-def check_models(prefixes: tuple[str, ...] = ("gemini-3", "gemini-2.5", "gemma-3")) -> list[dict]:
+def check_models(prefixes: tuple[str, ...] = ("gemini-3", "gemini-2.5", "gemma-3", GROQ)) -> list[dict]:
     """One tiny call per usable model: says which work today and, for a 429, which free limit was hit."""
     rows = []
     for name in [n for n in available_models() if n.startswith(prefixes) and "preview" not in n and "exp" not in n

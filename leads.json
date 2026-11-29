@@ -19424,9 +19424,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Naman Pushp"
+    },
+    {
+     "at": "2026-11-29T20:44:08+05:30",
+     "actor": "claude (resume-tailor skill)",
+     "event": "resume tailored",
+     "detail": "ATS 76 -> 81"
     }
    ],
-   "updated_at": "2026-11-26T19:07:11+05:30",
+   "updated_at": "2026-11-29T20:44:08+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -19446,6 +19452,30 @@
     "job_url": "https://www.linkedin.com/jobs/view/4482093165/",
     "template": "inmail-v1",
     "at": "2026-11-23T20:23:11+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:44:07+05:30",
+    "by": "claude (resume-tailor skill)",
+    "base": "d18698a822",
+    "score": 81,
+    "base_score": 76,
+    "missing": [
+     "product strategy",
+     "forecasting",
+     "pricing",
+     "ownership",
+     "ambiguity",
+     "attention to detail",
+     "flight",
+     "we're",
+     "operational",
+     "grow"
+    ],
+    "changes": 4,
+    "pages": 1,
+    "pdf": "resumes/L0125.pdf",
+    "notes": [],
+    "headline": "Strategy & Operations | Operations Planning | Cost Optimisation | Supply Chain"
    }
   },
   {

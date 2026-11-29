@@ -51767,9 +51767,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 69: qualified"
+    },
+    {
+     "at": "2026-11-29T20:59:52+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 63 -> 66"
     }
    ],
-   "updated_at": "2026-11-19T23:40:31+05:30",
+   "updated_at": "2026-11-29T20:59:52+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -51788,6 +51794,30 @@
     "job_url": "https://www.instahyre.com/job-449322-product-manager-at-kaleidofin-bangalore-chennai/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-11-29T20:59:52+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 66,
+    "base_score": 63,
+    "missing": [
+     "project management",
+     "product strategy",
+     "machine learning",
+     "pricing",
+     "communication",
+     "employer.company name",
+     "employer.company founded",
+     "size employer.employee",
+     "employer.employee count",
+     "count expandcount"
+    ],
+    "changes": 2,
+    "pages": 1,
+    "pdf": "resumes/L0352.pdf",
+    "notes": [],
+    "headline": "Program Management | Data Analysis | Product Management | Cross-functional Collaboration"
    }
   },
   {

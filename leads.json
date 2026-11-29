@@ -108194,9 +108194,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Alie Tan"
+    },
+    {
+     "at": "2026-11-29T09:36:28+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Umang Rustagi"
     }
    ],
-   "updated_at": "2026-11-29T09:18:57+05:30",
+   "updated_at": "2026-11-29T09:36:28+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

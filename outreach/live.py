@@ -16,7 +16,7 @@ import re
 import time
 from typing import Any
 
-from . import store
+from . import careers, store
 from .util import HttpError, http_get, http_json, now_iso, today
 
 # Only phrases that announce a closure. "Applications accepted until the position is filled" is an open job.
@@ -26,6 +26,9 @@ CLOSED_TEXT = re.compile(
     r"is no longer (available|active|open|accepting))|job (posting )?has expired|job not found|"
     r"we are no longer hiring for this",
     re.I)
+
+
+CAREERS_PER_RUN = 80  # careers-page lookups per run, qualified leads first (each is a few quick requests)
 
 
 class Unknown(Exception):
@@ -107,8 +110,9 @@ def run(limit: int | None = None, dry: bool = False, only: str | None = None) ->
     if limit:
         leads = leads[:limit]
     results: dict[str, dict] = {}
-    stats = {"checked": 0, "live": 0, "binned": 0, "unknown": 0}
+    stats = {"checked": 0, "live": 0, "binned": 0, "unknown": 0, "confirmed_on_careers_page": 0}
     linkedin_blocked = 0
+    careers_left = CAREERS_PER_RUN
     for lead in leads:
         if lead.get("source") == "linkedin" and linkedin_blocked >= 3:
             results[lead["id"]] = {"state": "unknown", "why": "LinkedIn rate limit; skipped this run"}
@@ -119,10 +123,23 @@ def run(limit: int | None = None, dry: bool = False, only: str | None = None) ->
             results[lead["id"]] = {"state": "closed" if closed else "live", "why": why}
             stats["binned" if closed else "live"] += 1
         except Exception as exc:  # anything unexpected is "could not check", never "closed"
-            results[lead["id"]] = {"state": "unknown", "why": str(exc)[:200]}
-            stats["unknown"] += 1
             if lead.get("source") == "linkedin" and ("429" in str(exc) or "999" in str(exc)):
                 linkedin_blocked += 1
+            found = ""
+            if careers_left > 0 and lead.get("stage") in ("qualified", "new") and lead.get("type") != "company" \
+                    and "speculative" not in (lead.get("title") or "").lower():
+                careers_left -= 1
+                try:
+                    found = careers.confirm(lead)
+                except Exception:  # noqa: BLE001 - a careers page that fails is just "not confirmed"
+                    found = ""
+            if found:
+                results[lead["id"]] = {"state": "live", "why": found}
+                stats["live"] += 1
+                stats["confirmed_on_careers_page"] += 1
+            else:
+                results[lead["id"]] = {"state": "unknown", "why": str(exc)[:200]}
+                stats["unknown"] += 1
         stats["checked"] += 1
         if lead.get("source") == "linkedin":
             time.sleep(random.uniform(1.5, 3.0))
@@ -145,5 +162,6 @@ def run(limit: int | None = None, dry: bool = False, only: str | None = None) ->
         store.save("leads", data)
     store.transact(change, f"live check: {today()}")
     store.log_run("live-check", True, f"{stats['checked']} postings checked: {stats['live']} live, "
-                  f"{stats['binned']} moved to the Bin, {stats['unknown']} could not be checked", stats)
+                  f"{stats['binned']} moved to the Bin, {stats['unknown']} could not be checked, "
+                  f"{stats['confirmed_on_careers_page']} confirmed on the company's careers page", stats)
     return {**stats, "binned_ids": [k for k, v in results.items() if v["state"] == "closed"]}

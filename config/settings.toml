@@ -109,10 +109,12 @@ daily_cap_usd = 3.0
 prices_usd_per_million = { default = [0.75, 3.75], "gemini-3.8-flash" = [0.75, 3.75], "gemini-3.7-flash" = [0.75, 3.75], "gemini-3.6-flash" = [0.75, 3.75], "gemini-3.5-flash-lite" = [0.30, 2.50], "gemini-3.1-flash-lite" = [0.25, 1.50] }
 research_models = ["gemini-2.5-flash", "gemini-3.8-flash"]  # grounded search: 2.5 is free but gone for new keys; 3.x grounds on the paid tier only  # only 2.5 has free Google Search grounding; if the key
                                                                # cannot use either, evidence is fetched (website + Google News)
-reader_models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]  # reads fetched pages into evidence (own quota)
+reader_models = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "groq:meta-llama/llama-4-scout-17b-16e-instruct", "groq:llama-3.1-8b-instant"]  # reads fetched pages into evidence (own quota)
 writer_models = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash"]   # each list is a fallback chain:
-judge_models = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]  # a model out of
+judge_models = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "groq:openai/gpt-oss-120b", "groq:llama-3.3-70b-versatile", "groq:qwen/qwen3-32b", "groq:moonshotai/kimi-k2-instruct", "groq:meta-llama/llama-4-scout-17b-16e-instruct"]  # a model out of
 # free quota for the day is skipped and the next one is used (outreach/llm.py generate)
+# groq:* models (2026-11-29) run only when GROQ_API_KEY is set; they come after Gemini, and a model
+# Groq does not offer is dropped from the chain automatically.
 
 [providers.gemini]
 env = "GEMINI_API_KEY"

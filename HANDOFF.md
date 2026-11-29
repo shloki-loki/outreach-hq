@@ -218,6 +218,13 @@ issues as supervisor and share improvements via PRs, the work queue and journal.
   "+ Add a job you applied to" saves a `source: manual` lead as applied (company + note required). Cold emails lost
   to a connection error are retried by the next cycle (`campaign.retry_failed`, up to 3 tries) and no longer listed
   on Approvals. Follow-ups: one only, 2 working days after the email (changed from two on 2026-11-27).
+- **6J (done 2026-11-29): lead quality.** Audit: 818 of 967 researched jobs rejected; ~6 in 10 for asking 3-8 years
+  (mostly "Manager" titles), and the model also rejected roles asking 1-3 years "because he has 1.3". The research
+  prompt now says a minimum of 3 years or less is a fit and treats him as a generalist; `research.check` refuses an
+  experience-only reject within the limit; 69 such leads were sent back with `lead requeue`. Groq is a second free
+  model provider (`groq:*` in the judge and reader chains, `GROQ_API_KEY` secret). The live check confirms postings
+  it cannot open on the company's own job board or careers page (`outreach/careers.py`; found = live, never binned).
+  Not done: LinkedIn's public search ignores its experience filter (`f_E`), so entry-level keywords are the next lever.
 
 Each item says what done looks like. Where a design choice is already made, follow it.
 

@@ -38,6 +38,7 @@ jobs:
     timeout-minutes: 90
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
       REOON_API_KEY: ${{ secrets.REOON_API_KEY }}
       MAILBOXVALIDATOR_API_KEY: ${{ secrets.MAILBOXVALIDATOR_API_KEY }}

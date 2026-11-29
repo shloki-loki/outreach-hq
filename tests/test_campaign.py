@@ -338,3 +338,18 @@ class VerifierRotationTest(unittest.TestCase):
             with patch.object(emailfinder, "VERIFIERS", fake):
                 self.assertEqual(emailfinder.verify("a@b.com", quota), ("valid", "zerobounce"))
             self.assertEqual(calls, ["zerobounce"])
+
+
+class ResearchRuleTests(unittest.TestCase):
+    def test_reject_only_for_one_to_three_years_is_refused(self):
+        from outreach import research
+        lead = {"id": "L0001", "title": "Product Manager", "type": "job", "score": {"rules": 60}}
+        posting = "Product Manager. Requirements: 2-4 years of experience. Bengaluru."
+        base = {"decision": "reject", "years_asked": 2, "research_score": 40, "pay": {"basis": "unknown"},
+                "fit_notes": "x", "headline": "x" * 40}
+        wrong = dict(base, reject_reason="Asks 2-4 years; Shlok has 1.3 years.")
+        self.assertTrue(any("within the 3-year limit" in p for p in research.check(wrong, lead, posting, "", {}, [])))
+        fine = dict(base, reject_reason="Based in Gurugram, onsite only.")
+        self.assertFalse(any("within the 3-year limit" in p for p in research.check(fine, lead, posting, "", {}, [])))
+        over = dict(base, years_asked=5, reject_reason="Asks 5+ years of experience.")
+        self.assertFalse(any("within the 3-year limit" in p for p in research.check(over, lead, posting, "", {}, [])))

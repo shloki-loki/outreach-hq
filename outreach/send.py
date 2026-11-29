@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from . import mailbox, store
-from .messages import bounced_domains, suppressed
+from .messages import bounced_domains, delivery_problem, suppressed
 from .util import ROOT, load_config, now, now_iso, parse_iso, today
 
 RESUME = ROOT / "assets" / "Shlok_Agrawal_Resume.pdf"
@@ -75,6 +75,10 @@ def pick_next(settings: dict, sent_this_run: int) -> tuple[dict | None, str]:
             continue
         if message["email_status"] in ("bounced", "invalid"):
             held = f"{message['id']}: {message['to']} is now marked {message['email_status']}"
+            _hold(message["id"], "skipped", held)
+            continue
+        if message.get("kind", "").startswith("followup") and delivery_problem(messages, message["to"]):
+            held = f"{message['id']}: no follow-up, {delivery_problem(messages, message['to'])}"
             _hold(message["id"], "skipped", held)
             continue
         if message.get("kind") == "cold" and message["to"].lower().rsplit("@", 1)[-1] in dead:

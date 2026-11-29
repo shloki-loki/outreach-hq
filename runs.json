@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T06:51:55+05:30",
-   "agent": "follow-up/track",
-   "ok": false,
-   "summary": "inbox scan failed: TimeoutError: The read operation timed out",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T07:05:11+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3461,6 +3454,19 @@
    "stats": {
     "sent": 0,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-29T16:05:11+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 1 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 1
    }
   }
  ]

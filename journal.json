@@ -16982,6 +16982,15 @@
    "title": "Diagnosis: Bounces 29 Nov: 9 in one day (overall 5.2%)",
    "detail": "Cause: unverified addresses on the old founder sheet (12% bounce there vs about 4% on pipeline-verified addresses). Already mitigated by the 29 Nov bounce-block (PR 22). Remedy for Shlok: if the rate stays above 5% for another day, pause founder-v2 until its remaining ~1,272 addresses are rechecked with the verifier (credits permitting); his 29 Nov call was to keep sending.",
    "ref": "I0122"
+  },
+  {
+   "id": "J1888",
+   "at": "2026-11-29T20:12:16+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Checks 29 Nov evening",
+   "detail": "All GitHub workflows from the last 24h succeeded (gh run list, 15 runs; Lead scout 09:25 UTC 9m, Research and write 07:47 UTC 1h, Live check 07:14 UTC, Morning digest 11:19 UTC, Supervisor checks 12:01 UTC). follow-up/track runs every 20 min through 20:05 IST; send-track/send runs alongside and reports the daily cap of 60 reached since about 12:45, so nothing is stuck. No message is in sending or failed state. 52 approved cold messages are waiting only because of the daily cap, they go next window. 24 drafts to approve, dated today. Data branch git log shows no interleaved commits, no mass deletions, no repair commits. Open: I0106 inbox scan timeout repeated 29 Nov 08:08, so not resolved yet. Writer and research worker stopped early on free Gemini quota exhausted; people-finder stopped at Apify $5.00 spend vs $3.50 cap. LinkedIn connections not imported (doctor TODO).",
+   "ref": ""
   }
  ]
 }

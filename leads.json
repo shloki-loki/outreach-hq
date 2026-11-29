@@ -190127,7 +190127,7 @@
    "key": "assistnow|fractional chief of staff|india",
    "type": "job",
    "company": "AssistNow",
-   "company_domain": "",
+   "company_domain": "assistnow.com",
    "company_url": "https://assistnow.com",
    "company_linkedin": "",
    "company_note": "A consulting and product company that delivers Workday implementations and AI-driven automation for enterprise clients.",
@@ -190135,7 +190135,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Chennai or Bentonville or Arkansas or India or Singapore or Switzerland or United States",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "remote",
    "source": "hiringcafe",
    "source_id": "workday___assistnow-wd108-assistnowcareers___fractional-chief-of-staff_jreq-000076",
    "source_url": "https://assistnow.wd108.myworkdayjobs.com/assistnowcareers/job/Chennai---DLF/Fractional-Chief-of-Staff_JREQ-000076",
@@ -190166,8 +190166,8 @@
    },
    "score": {
     "rules": 53,
-    "research": null,
-    "total": 53,
+    "research": 45,
+    "total": 48,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -190177,15 +190177,31 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Fractional Chief of Staff at AssistNow, but part-time retainer model and asks for prior Chief of Staff or COO-lite experience.",
+    "fit_notes": "The posting asks for someone who has 'been a Chief of Staff, COO-lite, or head of operations at a 30–150 person company' and wants a 'Fractional (fractional), monthly retainer' commitment of '~2-3 hours/day'. Shlok has strong operational background [sop, ceo-coo], but does not have prior Chief of Staff experience and the role is not a full-time fixed-pay position meeting his Rs 24.5 LPA target.",
+    "pay_notes": "Pay not stated in the posting; described as a monthly retainer for ~2-3 hours/day.",
+    "culture_notes": "Company is AssistNow (~40 people, US HQ) delivering Workday implementations and AI-driven automation; no ratings or culture flags found in research.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T22:46:25+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "AssistNow website",
+      "url": "https://assistnow.com"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -190209,14 +190225,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "hiringcafe: rule score 53"
+    },
+    {
+     "at": "2026-11-29T22:46:25+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 48: rejected (The role is fractional (2-3 hours/day) and part-time/retainer, which does not meet Shlok's requirement for a fixed full-time role at or above Rs 24.5 LPA, and it requires being a Chief of Staff or COO-lite at a 30-150 person company, which exceeds his 1.3 years of experience scope.)"
     }
    ],
-   "updated_at": "2026-11-15T01:20:54+05:30",
+   "updated_at": "2026-11-29T22:46:25+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
-   }
+   },
+   "reject_reason": "The role is fractional (2-3 hours/day) and part-time/retainer, which does not meet Shlok's requirement for a fixed full-time role at or above Rs 24.5 LPA, and it requires being a Chief of Staff or COO-lite at a 30-150 person company, which exceeds his 1.3 years of experience scope."
   },
   {
    "id": "L1359",

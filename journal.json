@@ -16955,6 +16955,15 @@
    "title": "Diagnosis: Source 'wellfound' returned no jobs",
    "detail": "Cause: Apify monthly spend is $5.00, over the $3.50 cap, so wellfound (an Apify-backed source) is skipped by design; naukri is affected the same way. Remedy for Shlok: raise the cap in settings.toml or wait for the month to roll over on 1 Dec.",
    "ref": "I0120"
+  },
+  {
+   "id": "J1885",
+   "at": "2026-11-29T20:11:54+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Scout 29 Nov: Naukri/Instahyre postings unreadable, 1 of 12 researched",
+   "detail": "Cause: Naukri pages return JS shells with no job description and Instahyre returns 403 to plain fetches; the Apify fallback is capped (see I0120). Leads are left unresearched rather than qualified on title alone, which is correct. Remedy: after the 1 Dec Apify reset, let the research worker use Apify for these two sources, or raise the cap.",
+   "ref": "I0121"
   }
  ]
 }

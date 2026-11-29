@@ -282015,8 +282015,8 @@
    ],
    "updated_at": "2026-11-25T16:12:37+05:30",
    "research_attempt": {
-    "at": "2026-11-28T03:05:45+05:30",
-    "why": "model answer failed the checks: pay basis is 'stated' but the posting states no figure; use estimate or unknown",
+    "at": "2026-11-29T13:22:55+05:30",
+    "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494907041",
     "by": "research-worker"
    },
    "live_check": {

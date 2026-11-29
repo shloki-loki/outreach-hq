@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-27T16:15:38+05:30",
-   "agent": "follow-up",
-   "ok": true,
-   "summary": "48 follow-ups drafted (followup1, all founder_reoutreach, awaiting approval), 13 replies flagged (2 new notes: Emversity terms, Smylo CV+CTC), 0 bounces handled; no per-lead news search run, each used a different profile fact",
-   "stats": {}
-  },
-  {
    "at": "2026-11-27T16:25:17+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3424,6 +3417,16 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 1
+   }
+  },
+  {
+   "at": "2026-11-29T19:05:24+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
+   "stats": {
+    "sent": 0,
+    "failed": 0
    }
   }
  ]

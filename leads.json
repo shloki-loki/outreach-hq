@@ -239021,7 +239021,12 @@
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "research_attempt": {
+    "at": "2026-11-29T20:54:40+05:30",
+    "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
+    "by": "research-worker"
+   }
   },
   {
    "id": "L1746",

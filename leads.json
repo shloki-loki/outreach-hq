@@ -82819,9 +82819,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-11-29T12:05:13+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82902,9 +82903,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Kshitij Chaudhary"
+    },
+    {
+     "at": "2026-11-29T12:05:13+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-11-29T11:54:22+05:30",
+   "updated_at": "2026-11-29T12:05:13+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

@@ -283024,15 +283024,45 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 67: qualified"
+    },
+    {
+     "at": "2026-11-29T22:53:10+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 63"
     }
    ],
-   "updated_at": "2026-11-29T22:41:36+05:30",
+   "updated_at": "2026-11-29T22:53:10+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "resume": {
+    "made_at": "2026-11-29T22:53:10+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "d18698a822",
+    "score": 63,
+    "base_score": 59,
+    "missing": [
+     "project management",
+     "market research",
+     "process improvement",
+     "ambiguity",
+     "employer.company name",
+     "similar jobs",
+     "title jobs",
+     "oppvalue.job workex",
+     "employer.company founded",
+     "size employer.employee"
+    ],
+    "changes": 0,
+    "pages": 1,
+    "pdf": "resumes/L2093.pdf",
+    "notes": [],
+    "headline": "Program Management | Strategy | Supply Chain | Analytics"
+   }
   },
   {
    "id": "L2094",

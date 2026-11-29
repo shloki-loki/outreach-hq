@@ -17045,6 +17045,15 @@
    "title": "Ran",
    "detail": "sent 0, failed 0. daily cap of 60 speculative notes reached",
    "ref": ""
+  },
+  {
+   "id": "J1895",
+   "at": "2026-11-29T20:55:08+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "Resume tailored to each job, ATS score, apply screen",
+   "detail": "Your LaTeX resume is the base. For each qualified job a model rewords bullets in the job's words, reorders bullets and projects, adds a one-line headline and picks skills from config/resume/skills.toml; a check refuses any rewrite that adds a number, tool or claim. The PDF is built on one page and scored base vs tailored (Jobscan-style). The research worker tailors up to 15 jobs a run; the resume-tailor skill does it in a Claude session. Apply on the site now opens the job's page with the resume (download), the email and the LinkedIn people; Open application there opens the posting and marks it applied. The first email about a job attaches its tailored PDF. Fixed on the way: the PDF lost all bold under tectonic, and its text layer read '|200 Cr' and 'Oﬀice'. First real one: Airbound S&O Associate, ATS 76 -> 81. Search widened to product/data/business analyst, APM and AI product/strategy roles. InMail notes written onto 77 listed jobs.",
+   "ref": "dc6f64d6"
   }
  ]
 }

@@ -264978,7 +264978,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Mumbai, Maharashtra, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4493256898",
    "source_url": "https://in.linkedin.com/jobs/view/operations-manager-at-anubhav-vacations-4493256898",
@@ -264994,7 +264994,7 @@
    "first_seen": "2026-11-22",
    "last_seen": "2026-11-28",
    "open": true,
-   "jd": "",
+   "jd": "The ideal candidate will have an ability to create and maintain an efficient system of operation to support the business needs. The individual should be comfortable multitasking and working cross-functionally with different business units including both Anubhav Vacations and raahghar. The ideal candidate will have previous experience in related fields.\n Responsibilities \n Establish and maintain business standards for accuracy, productivity in the various tours we work on.\n Manage the daily functions of the business at the back end.\n Speak with Homestays and hotels and maintain their annual pricing calender.\n Work with the internal team that handles Airlines.\n Ensure on tour escalations are taken care of.\n Manage budget to align with goals of business\n Qualifications \n 5+ years of experience in a similar role in the Hospitlaity Industry.\n Proficiency with Microsoft Office\n Strong organizational and communication skills\n Strong ability to multitask\n Comfort working with multiple groups within business\nSeniority level Mid-Senior level | Employment type Full-time | Industries Leisure, Travel & Tourism",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -265009,8 +265009,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -265020,15 +265020,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Operations Manager at Anubhav Vacations, asks 5+ years in hospitality; your experience is 1.3 years.",
+    "fit_notes": "The posting asks for '5+ years of experience in a similar role in the Hospitlaity Industry' and proficiency with Microsoft Office. Shlok has ~1.3 years of experience in Strategy & Operations at Ola Electric, not hospitality, and does not meet the 5-year minimum requirement. Furthermore, the location is Mumbai and pay is not stated.",
+    "pay_notes": "Pay not stated in the posting.",
+    "culture_notes": "No company website or news found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T13:36:47+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -265052,14 +265059,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T13:36:47+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (The posting requires 5+ years of experience in the hospitality industry, which exceeds his ~1.3 years, and location is Mumbai.)"
     }
    ],
-   "updated_at": "2026-11-22T14:29:38+05:30",
+   "updated_at": "2026-11-29T13:36:47+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting requires 5+ years of experience in the hospitality industry, which exceeds his ~1.3 years, and location is Mumbai."
   },
   {
    "id": "L1952",

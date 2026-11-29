@@ -16199,6 +16199,15 @@
    "title": "Scout 29 Nov: Naukri/Instahyre postings unreadable, 1 of 12 researched",
    "detail": "Naukri pages return 200 but are JS shells with no JD (L2222 Suguna, L1895 OYO); Instahyre 403 (L2278 Naraci). Other top unresearched leads are open=false (closed). Left unresearched rather than qualified on title alone. Apify not used (tools not loaded; Apify spend already at monthly cap per people-finder).",
    "ref": "I0121"
+  },
+  {
+   "id": "J1801",
+   "at": "2026-11-29T09:29:14+05:30",
+   "by": "lead-scout",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "1 researched, 1 qualified (L2276 CredResolve EIR, unknown pay), 0 rejected, 2 emails found (both catch-all); Naukri/Instahyre JDs unreadable; Apify not used",
+   "ref": ""
   }
  ]
 }

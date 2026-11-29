@@ -204820,7 +204820,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Surat, Gujarat, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4487104046",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-3d-personal-care-llp-4487104046",
@@ -204836,7 +204836,7 @@
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-15",
    "open": true,
-   "jd": "",
+   "jd": "Company Description \n 3D PERSONAL CARE LLP is a personal care products company based in Gujarat, India, with operations centered around the Surat area. The organization focuses on delivering reliable, quality-driven personal care solutions tailored to diverse customer needs. As a growing business, it offers opportunities to contribute to market expansion, channel development, and brand presence. Team members work in a dynamic environment where initiative, collaboration, and customer focus are valued. The company encourages professional growth and practical, hands-on involvement in driving business outcomes.\n Role Description \n This is a full-time, on-site Business Development Manager role based in Surat. The Business Development Manager will identify and pursue new business opportunities, build and maintain relationships with distributors, retailers, and key accounts, and support the expansion of sales channels in the personal care sector. Daily responsibilities include market research, competitor analysis, preparing proposals, negotiating commercial terms, and coordinating with internal teams such as sales, marketing, and operations to ensure smooth execution. The role also involves setting and tracking sales targets, reporting on performance, gathering customer feedback, and recommending improvements to products and go-to-market strategies. The Business Development Manager will represent the company at meetings, events, and client visits, ensuring a professional and customer-centric approach.\n Qualifications \n Strong business development, sales, and account management skills, with the ability to generate leads and close opportunities.\n Experience in market research, competitor analysis, and strategic planning to support growth initiatives.\n Effective communication, negotiation, and relationship-building skills for working with clients and partners.\n Solid organizational, analytical, and reporting skills to manage pipelines, targets, and performance metrics.\n Prior experience in FMCG, personal care, or related consumer products sectors is highly beneficial.\n Bachelor’s degree in Business, Marketing, or a related field, or equivalent practical experience.\n Ability to work on-site in Surat, travel locally as needed, and collaborate with cross-functional teams.\n Self-motivated, goal-oriented mindset with a focus on ethical, inclusive, and customer-centered practices.\nSeniority level Mid-Senior level | Employment type Full-time",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -204851,8 +204851,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -204862,15 +204862,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at 3D Personal Care in Surat, but on-site outside Bengaluru and pay is unstated.",
+    "fit_notes": "The posting asks for '[s]trong business development, sales, and account management skills' and '[p]rior experience in FMCG, personal care, or related consumer products sectors'. Shlok has strong operational background at Ola Electric ([sop], [ceo-coo]) but lacks consumer personal care sales experience. Furthermore, the role is on-site in Surat, Gujarat, violating his location preference of Bengaluru or remote-first.",
+    "pay_notes": "Pay not stated in posting; no evidence found.",
+    "culture_notes": "No company website or reviews found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T13:29:03+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -204894,9 +204901,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-29T13:29:03+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (Role is on-site in Surat, pay is unstated and likely below Rs 24.5 LPA, and seniority (Mid-Senior level) does not align with his background.)"
     }
    ],
-   "updated_at": "2026-11-15T13:09:51+05:30",
+   "updated_at": "2026-11-29T13:29:03+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -204906,7 +204919,8 @@
     "at": "2026-11-28T14:03:17+05:30",
     "why": "error: Gemini unreachable: The read operation timed out",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "Role is on-site in Surat, pay is unstated and likely below Rs 24.5 LPA, and seniority (Mid-Senior level) does not align with his background."
   },
   {
    "id": "L1473",

@@ -107536,7 +107536,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "vineet@indusdiva.com",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 92 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -107568,9 +107568,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Vineet Saxena"
+    },
+    {
+     "at": "2026-11-29T09:25:12+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "vineet@indusdiva.com does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-29T09:05:40+05:30",
+   "updated_at": "2026-11-29T09:25:12+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
@@ -107775,7 +107781,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "saikiran@xto10x.com",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 167 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -107819,9 +107825,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Neeraj Aggarwal"
+    },
+    {
+     "at": "2026-11-29T09:25:12+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "saikiran@xto10x.com does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-29T09:15:48+05:30",
+   "updated_at": "2026-11-29T09:25:12+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
@@ -107906,7 +107918,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "parthsarthi@podeum.live",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 96 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -107945,7 +107957,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "ayush@podeum.live",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 106 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -108001,9 +108013,21 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Parthsarthi"
+    },
+    {
+     "at": "2026-11-29T09:25:12+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "ayush@podeum.live does not exist; needs a new address"
+    },
+    {
+     "at": "2026-11-29T09:25:12+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "parthsarthi@podeum.live does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-29T09:17:13+05:30",
+   "updated_at": "2026-11-29T09:25:12+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",

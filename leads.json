@@ -291664,7 +291664,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "remote",
    "source": "linkedin",
    "source_id": "4494998058",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-uplift-innovations-4494998058",
@@ -291680,7 +291680,7 @@
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-27",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Uplift Innovations is a new-age marketing and advertising company specializing in comprehensive offline branding solutions. The team designs 360-degree offline marketing and advertising services with custom-built brand strategies aimed at stronger lead conversion and measurable ROI. Uplift Innovations works across the offline marketing landscape, including brand activation, sales promotion branding, OOH campaigns, community engagement, public relations, and brand marketing strategy. By focusing on personalized marketing experiences, customer-centric content, targeted nurturing, and insights-driven implementation, the company helps brands stand out in competitive marketplaces. Applicants can expect to join a team that uses innovative campaigns to unlock brand potential and attract organic traffic through impactful offline marketing techniques.\n Job Location: Remote\n Role Description\n This is a full-time Remote role for a Business Development Manager. In this\n role, you will identify and pursue new business opportunities, generate and nurture leads.\n Lead generation & prospecting\n Identify and qualify potential clients through cold outreach, networking, referrals, and digital\n research. Build a strong and consistent pipeline.\n Pitch & proposal creation\n Prepare customized agency proposals and pitch decks tailored to each prospect's marketing\n goals and budget.\n Client acquisition & onboarding\n Own the end-to-end sales cycle — from first conversation to signed contract — and ensure\n smooth handoff to the delivery team.\n Revenue target ownership\n Meet and exceed monthly and quarterly revenue targets. Track performance against KPIs and\n report progress to leadership.\n Market & industry mapping\n Stay on top of competitor agencies, emerging brand needs, and industry trends to identify new\n service opportunities and untapped verticals.\n Relationship management\n Maintain strong, ongoing relationships with existing and prospective clients to drive repeat\n business, upsells, and referrals.\n Qualifications\n Proven expertise in New Business Development and Lead Generation\n Proven Expertise in B2B Client acquisition\n Strong skills in Business operations, strategy, and growth planning\n Exceptional Communication skills, including negotiation and presentation\n Experience in Account Management and maintaining client relationships\n Ability to analyze market trends and devise strategic business approaches\n Proactive, goal-oriented mindset with the ability to thrive in a fast-paced environment\nSeniority level Mid-Senior level | Employment type Full-time | Industries Marketing Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -291695,8 +291695,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -291706,15 +291706,24 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Uplift Innovations, asks Mid-Senior level; your supply-chain operations work does not map to offline agency sales.",
+    "fit_notes": "The posting asks for 'Proven expertise in New Business Development and Lead Generation' and 'B2B Client acquisition' at a 'Mid-Senior level' in marketing services. While he has leadership experience from Alcheringa [alcheringa], this role focuses entirely on offline marketing and advertising agency sales rather than core strategy, S&OP, or product, and no pay is stated.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "No company website, reviews, or culture data found in web search.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-29T13:24:47+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "alcheringa"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -291738,9 +291747,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-11-29T13:24:47+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The role asks for 'Mid-Senior level' experience in agency business development and offline marketing, which does not align with his core operations and strategy background, and pay is completely unknown.)"
     }
    ],
-   "updated_at": "2026-11-26T15:46:46+05:30",
+   "updated_at": "2026-11-29T13:24:47+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -291750,7 +291765,8 @@
     "at": "2026-11-28T03:07:35+05:30",
     "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494998058",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "The role asks for 'Mid-Senior level' experience in agency business development and offline marketing, which does not align with his core operations and strategy background, and pay is completely unknown."
   },
   {
    "id": "L2185",

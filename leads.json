@@ -10521,7 +10521,7 @@
    "posted_at": "2026-10-16T12:44:06.067000+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-29",
-   "open": false,
+   "open": true,
    "jd": "What you will do\nAnalysis, customer interviews, user research, competition analysis and other qualitative/quantitative techniques.\n Problem Identification & Prioritization: Adopt a structured approach to identify what problems need to be solved and break them down into smaller chunks. Prioritize what problems need to be solved now vs. later.\n Solution Discovery: Facilitate a process to come up with the best technology-led ideas to solve the prioritised problems. Harness the creativity of not just yourself but of other teams such as design, engineering., business, etc Be willing to experiment with multiple solution ideas and test them using MVPs, prototypes, etc.\n Product Delivery: Define detailed product requirements and work collaboratively with a cross-functional team (design, engg. business, analytics, etc.) to bring a product to life. Ensure high product quality through processes such as user acceptance testing, dogfooding, etc.\n Go-to-Market Planning: Create a go-to-market plan working with business/marketing stakeholders to maximize product adoption and success.\n Adoption & Metrics: Define product metrics for your area, and track them continuously. Identify usage patterns and come up with action plans to move metrics in the right direction.\n Roadmap Creation: Create a product roadmap for your area that has at least a 3-month forward-looking view of key customer/business problems to be solved.\nWhat you will need \nOverall experience of 3+ yrs with at least 1+ yrs in product management in a tech-led company (consumer internet space is preferred).\n Exceptional problem-solving skills based on first principles of thinking.\n Good understanding of technology, and comfort with product management processes such as A/B experimentation, writing product requirement documents, managing product backlogs, and creating roadmaps.\n Good communication and stakeholder management skills to get work done across different functions and drive product development.",
    "exp_min": 1,
    "exp_max": null,
@@ -10744,9 +10744,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: the job board says the posting no longer exists (HTTP 404)"
+    },
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-29T12:47:57+05:30",
+   "updated_at": "2026-11-29T15:04:29+05:30",
    "reject_reason": "Asks 3+ years overall incl. 1+ year as a PM; Shlok has 1.3 years and no full-time PM role.",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -12489,7 +12495,7 @@
    "posted_at": "2026-04-17T19:17:20.479+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-29",
-   "open": false,
+   "open": true,
    "jd": "About Sarvam\n\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.\n\n \n\nAbout the Role\n\nWe are hiring a Model Product Manager to own charters for Automatic Speech Recognition (ASR), Text-to-Speech (TTS), and model evaluation pipelines. You will work closely with research and engineering teams to define roadmaps, run training and evaluation cycles, and ship models that directly improve product experience and reliability.\n\n \n\nWhat You'll Do\n\n• Define and drive roadmaps for ASR, TTS, and evaluation systems.\n\n• Partner with engineering and research teams on data collection, training cycles, and model release planning.\n\n• Set up and own evaluation frameworks and quality metrics covering accuracy, latency, MOS, and robustness.\n\n• Run structured experiments — offline tests, A/Bs, and human evaluations — to quantify model improvements.\n\n• Ensure scalable deployment and monitoring of models in collaboration with infra and data teams.\n\n• Translate user and business needs into measurable model goals.\n\n• Communicate priorities, timelines, and trade-offs clearly across stakeholders.\n\n \n\nWhat We're Looking For\n\n• 3+ years of experience building AI, applied AI, ML products, or model training pipelines.\n\n• Familiarity with the model lifecycle: training, fine-tuning, deployment, and monitoring.\n\n• Strong analytical skills and comfort with data-driven decision making.\n\n• Ability to collaborate effectively across research, engineering, and product teams.\n\n \n\nBonus Points\n\n• Exposure to speech technologies (ASR, TTS) or evaluation pipelines.\n\n• Experience with quality metrics such as WER, CER, MOS, or latency tracking.\n\n• Hands-on familiarity with SQL, Python, or ML toolkits.\n\n \n\nWhy Sarvam?\n\nSarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact.\n\n• Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar\n\n• High ownership and high impact, from day one\n\n• Everything we do is AI-first, from the way we build and ship to the way we think about problems\n\n• You can work on problems that could change how an entire country learns, works, and communicates\n\nIf you want to work on problems at the frontier of AI in India, Sarvam is the place to be.",
    "exp_min": 3,
    "exp_max": null,
@@ -12711,9 +12717,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: no longer on the company's Ashby job board"
+    },
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-29T12:47:57+05:30",
+   "updated_at": "2026-11-29T15:04:29+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "closed",
@@ -13564,7 +13576,7 @@
    "posted_at": "2026-10-27T10:27:25.628+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-29",
-   "open": false,
+   "open": true,
    "jd": "About SpotDraft\nSpotDraft is on a mission to help legal and business teams move faster, together. Our AI-powered contracting platform is redefining how companies manage contracts, and our story deserves to be told in creative, human, and memorable ways.\n\n\n\nTop Outcomes:\n\nThis role sits in the core workflow legal and business teams use every day to get a contract from draft to signature: collaborative editing and redlining, negotiating with counterparties, routing for approval, and signing. It’s one of the highest-usage parts of the product, used by nearly every customer on nearly every contract, and it doesn’t have a single owner today.\n\nScope is flexible and will be shaped around the person we hire, calibrated to their experience during the process rather than fixed in this posting. Part of the job either way is imposing a single prioritised roadmap on an area that today gets pulled in different directions by different stakeholders, rather than treating each piece in isolation.\n\n\n\nDay to Day:\n\n - Own discovery for your area. Run customer and prospect conversations every week, and turn what you learn into a clear view of who you're building for and why it matters to them.\n\n - Make evidence-based calls. Instrument what you ship, state your confidence level upfront, and track whether you were right so your judgment keeps improving.\n\n - Partner through the build, not just at kickoff. Work with engineering and design end to end, and give everyone a release affects, support, sales, whoever’s downstream, a real briefing instead of a surprise.\n\n - De-risk before you build. Test your riskiest assumptions before you commit engineering time to them.\n\n - Prioritise ruthlessly. Keep one ranked backlog sized against real customer demand, and be ready to defend the business case and trade-off behind every roadmap call.\n\n - Ship iteratively. Deliver a working increment every sprint, each one tied to a real outcome or a learning.\n\nWhat success looks like\n\n - A clear, prioritised roadmap for the area you own, with an explicit plan for how scope grows from there.\n\n - Measurable reduction in time and friction from “ready to negotiate” to “signed” within your area.\n\n - Issues resolved through the product, not through a standing support escalation queue.\n\n\n\nRequirements:\n\n - Product management experience owning a feature or workflow end to end to a measurable outcome. Years of experience matter less than the scope you’ve handled: tell us what you’ve owned and we’ll calibrate the role to it.\n\n - Comfortable working in a high-usage, multi-stakeholder area where prioritisation itself is a core skill, not just execution.\n\n - Background in document collaboration, e-signature, contract/legal tech, or workflow automation products is a strong plus.\n\n - Comfortable ramping quickly in a legal or contract-heavy domain if you don’t already have that background.\n\n\n\nNice to have\n\n - Prior experience in a regulated domain where explainability/audit was a hard requirement rather th…",
    "exp_min": null,
    "exp_max": null,
@@ -13710,9 +13722,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: no longer on the company's Ashby job board"
+    },
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-29T12:47:57+05:30",
+   "updated_at": "2026-11-29T15:04:29+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "closed",
@@ -16169,7 +16187,7 @@
    ],
    "posted_at": "2026-11-12",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "open": true,
    "jd": "About Zamp: \n Mission - \n Zamp is not a company, we’re a humanity catalyst . We’re on a mission to enable people to move at the speed of thought.\n This decade, we’re focused on building digital employees for the future of work, unlocking human creativity at a scale the world has never seen. We work with 50+ top global organizations and banks (including DoorDash, Uber, and Stripe) with billions in revenue. We raised a $22M seed round in 2022 from Sequoia Capital, Dara Khosrowshahi (CEO, Uber), Tony Xu (CEO, DoorDash), and other global leaders.\n One aspect of our purpose is to build what we believe to be the world’s best team, passionate, authentic, and relentlessly curious people who want to do their life’s best work, learn as much as possible, and create outsized impact.\n Hear more from our founders on our company here .\n Role Overview : \n As an Founder's Office Associate – AI Workflows at Zamp.ai, you will operate as a key business partner on the front line. Your primary focus is to deeply understand customer processes, capture workflow requirements, and translate them into precise, high-quality AI workflows on our platform using our code generation platform.\n You will collaborate with internal teams and customers to unpack real operational challenges, formalise problem statements, and ensure the workflows created truly reflect business needs. The role is rooted in business analysis, process understanding, and structured problem-solving, with a strong emphasis on clarity, accuracy, and customer impact.\n At its core, this is a business-driven role that leverages AI to transform customer operations into reliable, measurable, and scalable workflows.\n Responsibilities : \n Workflow Definition & Implementation: Translate customer and internal business process requirements into workflow specifications, then use our internal AI tooling to generate code and assemble workflow logic and automation.\n End-to-End Ownership: Validate workflows end-to-end — from design through testing, to production rollout and performance monitoring.\n Cross-Functional Collaboration: Serve as the critical link between business teams, product & engineering. Provide feedback on workflow patterns, tool improvement and platform capabilities.\n Customer & Stakeholder Enablement: Work with customer-facing teams to onboard workflow solutions, ensure they run smoothly, and support adoption and feedback-loops.\n Business Impact Tracking: Monitor workflow performance, measure KPIs/ROI, communicate value and insights to both technical and non-technical stakeholders.\n Qualifications : \n 2-4 years of professional experience (including internships) in business/analyst roles or equivalent.\n Strong academic foundation; candidates from top-tier institutes (IITs and other premier colleges) preferred.\n Undergraduate degree in Computer Science (or equivalent) strongly preferred, with proficiency in basic programming (e.g., Python, JavaScript) and a passion for building solutions.\n Excellent problem-solving skills, clarity of thought, and structured approach to workflow or process modelling.\n Initiative and ownership mindset: you thrive in fast-moving, ambiguous environments and proactively drive results.\n Strong communication skills and customer orientation: you can translate business needs into technical/solution language and interact effectively across teams.\n Our Culture & Benefits : \n At Zamp.ai, we foster a culture of transparency, meritocracy, and empowerment. Join a lean, high-velocity team where your impact is visible, your work matters, and you’ll grow quickly.\n Perks include: \n Competitive salary + stock options with upside.\n Collaborative environment working with top-tier talent.\n Inclusive and diverse workspace.\n Comprehensive medical insurance for employees, spouse and dependents.\n Continuous learning and development opportunities.\n Office with comfortable work setting and excellent amenities.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Technology, Information and Internet",
    "exp_min": 2,
@@ -21632,7 +21650,7 @@
    ],
    "posted_at": "2026-11-10",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "open": true,
    "jd": "About The Role\n At Cisco, we connect and secure the world's leading organizations while powering the global infrastructure for the AI era. As a Strategy & Planning Manager, you will serve as a strategic co-pilot and internal advisor—translating multi-year executive visions into concrete business priorities, competitive market positioning, and enterprise transformation roadmaps.\nIn this high-visibility position, you will sit at the intersection of business strategy, commercial transformation, and advanced analytics. You will harness internal and external data signals, prompt engineering, and predictive scenario modeling to guide strategic investment decisions, apply rigorous prioritization to optimize resource allocation, and accelerate a holistic 'OneCisco' AI and recurring software revenue growth strategy.\n What You'll Do (Key Responsibilities)\n Strategic Vision & Transformation: Translate overarching executive vision into structured multi-year business roadmaps, measurable milestones, and recurring revenue models, defining clear success criteria for all initiatives.\n AI-Augmented Scenario Modeling: Set targets, build multi-variable forecasts, and conduct scenario modeling by integrating advanced analytics and AI-driven signals into daily workflows to evaluate trade-offs and long-term feasibility.\n Executive Advisory & Prioritization: Advise senior leaders on business unit strategies, investment priorities, and capability alignment, applying disciplined prioritization to identify low-value initiatives for sunsetting or outsourcing.\n Market & Competitive Analysis: Lead competitive intelligence and market dynamics research using AI-enabled synthesis tools to uncover emerging growth vectors, disruptive trends, and shifts in customer buying priorities.\n Annual & Multi-Year Planning (S&P): Facilitate global and regional Strategy & Planning cycles, embedding feedback loops and AI-driven anomaly detection to measure execution impact and implement timely course corrections.\n Cross-Functional Dependency Mapping: Coordinate cross-functional agendas across Sales, Product Engineering, Finance/FP&A, and Customer Experience, ensuring deliverables reflect end-to-end organizational interdependencies.\n Executive Storylining: Synthesize complex multifaceted quantitative and qualitative analyses into compelling, C-suite-ready presentations and narratives that drive executive consensus.\n Who You'll Work With\n You will partner directly with Cisco’s executive leadership, Regional Sales Directors, General Managers, and global Strategy & Planning peers. Operating as a strategic advisor, you will collaborate closely with Finance, Operations, Corporate Development, and Marketing teams to resolve operational friction, sequence strategic investments, and drive unified Go-To-Market execution across diverse global markets.\n Minimum Qualifications\n Education: Master’s in Business Administration (MBA) or equivalent advanced degree from a premier business school.\n Experience: 7",
    "exp_min": null,
@@ -219930,7 +219948,7 @@
    "posted_at": null,
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-29",
-   "open": false,
+   "open": true,
    "jd": "Flexible Financing For Your Education Business Development, Colleges, Education, FinTech, Institutes, Insurance, Lending, Loans, NBFC, Sales, Universities",
    "exp_min": null,
    "exp_max": null,
@@ -220018,9 +220036,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: the posting says \"This job is no longer accepting\""
+    },
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-29T12:47:57+05:30",
+   "updated_at": "2026-11-29T15:04:29+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "closed",
@@ -266499,7 +266523,7 @@
    ],
    "posted_at": "2026-11-22",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "open": true,
    "jd": "Founder's Office Associate – Communezen Ventures Private limited \n How to apply \n Apply only through the application form. Please do not email your CV.\n • Application form: https://forms.gle/7aAZjsRbNtR3WiiMA\n • Takes: about 15–20 minutes. Keep your CV (PDF or Word) ready to upload, along with your current and expected CTC.\n Read this first \n This role has no fixed KRAs, no single department, no fixed timings, no promise of work-life balance, and regular night work. Strong AI skills are absolutely mandatory. If that sounds exciting rather than alarming, keep reading. If it doesn't, this isn't the role for you, and that's completely okay.\n About the role \n This is not a job with a job description. It is a seat next to leadership, where the work is whatever the business needs most this week.\n You will not own one function. You will work across every department: operations, sales, customer experience, finance, marketing, expansion, supply, tech and fundraising. You will lead projects end to end, often several at once, and you may be pulled off one project and dropped into another overnight when priorities shift.\n There is no fixed KRA sheet. Your scope is defined by one question: what moved the business forward because you were here?\n What you will actually do \n • Lead projects across all departments. Take a problem from any team, own it from idea to execution, and close it out. No handoffs, no \"waiting for someone else.\"\n • Juggle multiple projects at once. Run one initiative today, switch to another tomorrow, and keep both moving without dropping either.\n • Go where the fire is. When something breaks, whether in operations, a property, a customer escalation or a deadline, you are the one who steps in and fixes it.\n • Work directly with the founders and leadership on expansion, new properties, partnerships, growth bets and fundraising.\n • Find and fix inefficiencies. Spot broken processes, design better ones, and make them stick across teams.\n • Research and analyse. Market research, competitor analysis, financial models, feasibility studies and business cases, done fast and done right.\n • Build the tools leadership runs on. Board and management decks, dashboards, MIS reports, business plans and execution trackers.\n • Make things happen across people. Coordinate internal teams and external partners, vendors and stakeholders until the work is done.\n • Automate with AI. Use AI tools to cut manual work, speed up decisions and build smarter workflows across the company.\n How this role works\n • No KRAs. You will not be measured on a fixed checklist. You will be measured on impact: problems solved, projects delivered, results moved.\n • No department. You belong to the founder's office, which means you belong to every team.\n • No fixed project. You may lead one project this month and three the next. Priorities change, and you change with them.\n • No fixed timings. There is no fixed start or end time. The work runs on business needs, not a clock. Night wo…",
    "exp_min": null,
@@ -297909,6 +297933,11 @@
      "source": "linkedin",
      "url": "https://in.linkedin.com/jobs/view/manager-founder-s-office-at-morphogenesis-4495584571",
      "seen": "2026-11-27"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495584571/",
+     "seen": "2026-11-29"
     }
    ],
    "posted_at": "2026-11-27",
@@ -298673,11 +298702,16 @@
      "source": "linkedin",
      "url": "https://in.linkedin.com/jobs/view/product-analyst-at-slice-4495573793",
      "seen": "2026-11-27"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495573793/",
+     "seen": "2026-11-29"
     }
    ],
    "posted_at": "2026-11-27",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "open": true,
    "jd": "",
    "exp_min": null,
@@ -303471,6 +303505,373 @@
     "state": "live",
     "why": ""
    }
+  },
+  {
+   "id": "L2280",
+   "legacy_id": null,
+   "key": "mcaffeine|product manager|india",
+   "type": "job",
+   "company": "mCaffeine",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Product Manager",
+   "tier": "2 - Product / Program / BD",
+   "location": "Mumbai Metropolitan Region",
+   "location_bucket": "india",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4493897761",
+   "source_url": "https://www.linkedin.com/jobs/view/4493897761/",
+   "apply_url": "https://www.linkedin.com/jobs/view/4493897761/",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4493897761/",
+     "seen": "2026-11-29"
+    }
+   ],
+   "posted_at": "2026-11-29T06:05:21+00:00",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "open": true,
+   "jd": "About us/Company overview: \n PEP is a dynamic personal care company that proudly houses two innovative brands – mCaffeine & Hyphen . With a passion for creating high-performance, conscious, and consumer-loved products, we are redefining the way personal care is experienced. While mCaffeine is India’s first caffeinated personal care brand, loved for its energizing and playful approach, Hyphen is built on the philosophy of simplifying skincare through science-backed formulations. Together, our brands reflect PEP’s mission to deliver quality, creativity, and care to millions of consumers. We believe in Confidence over all skin & body biases.\n Come, join the pack! \n Job Overview: \n We are seeking a highly skilled Product Manager. You will join the Enterprise Engineering team that is building PEP Brands' in-house ERP. This role sits on the back end of the business — supply, warehouse, logistics and the operations that enable the business to sell. The overlap with consumer-facing products, websites or apps happens basis requirement. This is a combined business PM and tech PM role. You will sit with business teams to understand how work actually gets done, convert it into a tech requirement, build a working front-end prototype, and align business, tech and leadership on it. Only then do you write the detailed PRD and handover to engineers for the full-scale build — and you stay accountable through UAT, rollout and adoption.\n Responsibilities: \n ● Business Discovery & Stakeholder Management — Work with department heads and ground teams across supply, warehouse, logistics, hr and finance; map current processes, identify gaps and align on the problem before proposing a solution.\n ● Business-to-Tech Translation — Convert business requirements into tech requirements: workflows, data entities, events, approvals, exceptions and edge cases.\n ● Prototyping (Version 0) — Build a clickable demo front end with the core screens, elements and components (HTML or equivalent) — enough to validate the solution with stakeholders before engineering begins.\n ● Alignment & Sign-off — Drive agreement across business, tech and leadership on scope, user roles, role definitions, access control and approval hierarchies before handover.\n ● Data & Control Layer — Define the data model, in-workflow metrics and control-centre views (monitoring, audit trails, exceptions) for each product, ensuring every module connects through to Finance.\n ● PRD & Engineering Handover — Write detailed PRDs anchored on the approved prototype — user stories, acceptance criteria, data requirements — and hand over to FDEs and engineers for the full-scale build.\n ● Build Support, UAT & Rollout — Remain the single point of contact for engineers on requirement clarifications during the build, own UAT and business sign-off, and drive rollout and adoption with user teams.\n ● Roadmap Ownership — Own the module roadmap, prioritise against business impact and keep stakeholders updated on progress.\n Qualifications & Skills: \n ● 2+ years of product management experience, with at least one enterprise solution or feature you led that has scaled and been well adopted by clients or internal users.\n ● Background in D2C, e-commerce or sales-led companies — or at an agency or SaaS firm building enterprise solutions for them — strongly preferred. Ownership of key features or components counts, even if not end to end.\n ● Working understanding of supply chain, warehouse, inventory, logistics or order-to-cash workflows preferred.\n ● Ability to build prototypes yourself using AI-assisted tools (Claude Code, Cursor or similar), HTML/JS or low-code tools.\n ● Comfort with data — SQL, schema basics, and how data flows between systems and APIs.\n ● Strong written communication and structured PRD writing (lean and understandable).\n ● Stakeholder management across business teams, engineers and leadership.",
+   "exp_min": 2.0,
+   "exp_max": null,
+   "exp_text": "Seniority level Mid-Senior level Employment type Full-time Industries Personal Care Product Manufacturing",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 62,
+    "research": null,
+    "total": 62,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "India, outside Bengaluru (+8)",
+     "Experience fits: asks 2+ years (+15)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 62"
+    }
+   ],
+   "updated_at": "2026-11-29T15:04:29+05:30"
+  },
+  {
+   "id": "L2281",
+   "legacy_id": null,
+   "key": "licious|assistant operations manager program manager last mile hub operations|bengaluru",
+   "type": "job",
+   "company": "Licious",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Assistant Operations Manager | Program Manager : Last Mile | Hub Operations",
+   "tier": "2 - Product / Program / BD",
+   "location": "Bengaluru",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495310117",
+   "source_url": "https://www.linkedin.com/jobs/view/4495310117/",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495310117/",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495310117/",
+     "seen": "2026-11-29"
+    }
+   ],
+   "posted_at": "2026-11-29T06:05:21+00:00",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "open": true,
+   "jd": "We are Licious and we are a Bengaluru based meat and seafood company founded in 2015by Abhay Hanjura and Vivek Gupta, our founders, foodies and friends. We pride ourselves on being India’s most successful D2Cfood-tech brand operating in 20 cities across the country delighting over 32 lac customers with our de- licious fresh meat and seafood!\n Think you have what it takes to be the magic ingredient in the recipe that is Licious? Read on…\n What makes the role meaty? \n Own central operations strategy and end-to-end P&L across the dark store network, driving revenue growth, cost optimisation and\n profitability.\n Lead inside-store operations including inventory management, inwarding, put-away, storage, picking, packing, dispatch and order\n fulfilment.\n Drive store-level capacity planning, space utilisation, manpower productivity and infrastructure optimisation.\n Establish and standardise SOPs, process controls and operational excellence across stores.\n Drive quality, compliance, shrinkage and wastage control while identifying opportunities for productivity and cost improvement.\n Analyse store and network performance, identify operational gaps and drive corrective actions using data.\n Partner with City Operations, Logistics, Projects, Finance and Business Development teams to improve performance and build\n scalable operating models.\n Drive continuous improvement and sustainable P&L growth as the dark store network expands.\n We hope that you have.. \n 2–5years of overall experience, with 2+ years in Quick Commerce / Dark Store / Store Operations preferred.\n Hands-on experience in Store Operations, manpower productivity, inventory and operational efficiency. Exposure to Store P&L;, revenue, cost control, wastage and profitability.\n Strong proficiency in Microsoft Excel / Google Sheets; data analysis and dashboard/MIS exposure preferred. Strong stakeholder management, communication, problem-solving and execution skills.\n Ability to take ownership of multiple priorities and drive projects independently in a fast-paced environment. Experience in Quick Commerce / E-commerce companies such as Blinkit, Zepto, Swiggy Instamart, BigBasket or similar environments is preferred.\n Knowledge of Python, Last Mile Operations, Project/Program Management is good to have.",
+   "exp_min": 2.0,
+   "exp_max": 5.0,
+   "exp_text": "Seniority level Mid-Senior level Employment type Full-time Industries Food and Beverage Services",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 74,
+    "research": null,
+    "total": 74,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "Bengaluru (+20)",
+     "Experience fits: asks 2+ years (+15)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 74"
+    }
+   ],
+   "updated_at": "2026-11-29T15:04:29+05:30"
+  },
+  {
+   "id": "L2282",
+   "legacy_id": null,
+   "key": "brightmoney|product manager|bengaluru",
+   "type": "job",
+   "company": "Bright Money",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Product Manager",
+   "tier": "2 - Product / Program / BD",
+   "location": "Bengaluru",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495583587",
+   "source_url": "https://www.linkedin.com/jobs/view/4495583587/",
+   "apply_url": "https://www.linkedin.com/jobs/view/4495583587/",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495583587/",
+     "seen": "2026-11-29"
+    }
+   ],
+   "posted_at": "2026-11-29T06:05:21+00:00",
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "open": true,
+   "jd": "About Bright Money \n Bright Money is a Consumer FinTech for middle-income consumers. It brings together SaaS products that help consumers build credit, manage their debt, and access suitable loans and credit cards - the major financial needs of middle-income consumers living paycheck to paycheck.\n Bright is a profitable, India-built, U.S.-market Consumer FinTech, with a revenue trajectory to $100M in the coming 6 months. The business model combines subscription revenue with financial services marketplace revenue from loans, credit cards, and credit-building tools.\n Bright has launched an AI money assistant and AI agentic UX flows for access to credit. It will be the first AI-driven Consumer FinTech for middle-income consumers.\n The Bright product suite has potential for global markets beyond the US. The market size is 100M global middle-income consumers, with a revenue pool opportunity of $15B.\n Bright is backed by three top global venture capital firms and leading tech angel investors in the USA, Europe, and Asia.\n Bright was established in 2019 by a leadership team drawn from McKinsey’s Banking Practice (Petko Plachkov and Avi Patchava) and InMobi’s Data Sciences organisation (Varun Modi and Avi Patchava). The core team is ex-InMobi Engineering and Data Sciences, joined more recently by senior leaders from McKinsey. Bright has a data-driven, fast-paced execution culture, and is building a global Consumer FinTech with all functions operating from India.\n What is the role about? \n We are hiring a UI Product Manager to own the customer-facing experience of the Bright app - onboarding, credit building, offers, money movement, and the AI money assistant - and the metrics those surfaces drive.\n You will work with Design, mobile and frontend Engineering, Data Sciences, and Growth. Based in Bengaluru, in-office.\n What will you do? \n Product Ownership \n Own the roadmap and backlog for customer-facing surfaces across iOS, Android, and web.\n Define success metrics-activation, conversion, engagement, retention-and the trade-offs between them.\n User Experience \n Partner with Design on journeys, wireframes, and prototypes; run design reviews with a clear point of view.\n Own the full experience, including navigation, empty states, error states, and edge cases.\n Drive consistency through the design system, and hold the quality bar at release.\n Experimentation \n Design and run A/B tests on UI and flow changes.\n Use funnel and drop-off analysis to find friction; run usability testing and turn findings into backlog.\n Delivery \n Write PRDs with acceptance criteria and edge-case coverage.\n Prioritise across new features, UX debt, and polish.\n Work day-to-day with mobile and frontend engineers, and sign off on UI quality.\n Stakeholders \n Work with Growth, Data Sciences, Engineering, and Compliance so disclosures and consent are designed into the flow.\n Communicate progress, results, and decisions to senior stakeholders.\n Ideal candidate profile \n Experience & Background: \n 3-5 years in Product Management on consumer-facing mobile or web products.\n Track record of owning UI and UX surfaces end-to-end, with metrics that moved.\n Strong design sensibility; fluent with designers and in Figma.\n Hands-on with funnels, cohorts, and A/B testing; comfortable in SQL, Mixpanel, or Amplitude.\n Working understanding of mobile constraints: release cycles, native versus web, platform guidelines.\n Based in Bengaluru, in-office five days a week.\n Mindset & Operating DNA: \n High bar for craft and detail.\n Uses KPIs and OKRs to drive prioritisation.\n Excellent written and verbal communication.\n Ships iteratively; comfortable with ambiguity and pace.\n Non-Fit Profiles: \n B2B, enterprise, or internal-tools PMs without consumer product experience.\n Platform or backend-only PMs without ownership of customer-facing surfaces.\n PMs who have written specs without owning outcomes or metrics.\n Programme or Project Managers.\n Candidates seeking remote or hybrid.\n Preferred Skills: \n Design system ownership.\n Fintech or another regulated consumer product, with disclosure and consent flows.\n AI or LLM-driven product surfaces.\n Accessibility standards in practice.\n Consumer products built for the U.S. market.\n What Bright Offers? \n A profitable sub-unicorn with U.S. market scale - liquidity potential at $1-3B valuations.\n Real ownership: You own the surfaces customers touch every day, end to end.\n Wealth creation: Equity at an inflection stage of scale.\n A data-driven, high-cadence culture that combines consulting rigor with FinTech speed.\n Location: 5 days from the Bengaluru office each week.",
+   "exp_min": 3.0,
+   "exp_max": 5.0,
+   "exp_text": "Seniority level Associate Employment type Full-time Industries Financial Services",
+   "stretch": true,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 63,
+    "research": null,
+    "total": 63,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "Bengaluru (+20)",
+     "Stretch: asks 3+ years (+4)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 63"
+    }
+   ],
+   "updated_at": "2026-11-29T15:04:29+05:30"
+  },
+  {
+   "id": "L2283",
+   "legacy_id": null,
+   "key": "naraci|founder s office associate|bengaluru",
+   "type": "job",
+   "company": "Naraci Technologies",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Founder's Office Associate",
+   "tier": "1 - Strategy & Ops",
+   "location": "Bangalore",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "instahyre",
+   "source_id": "446419",
+   "source_url": "https://www.instahyre.com/job-446419-founders-office-associate-internship-at-naraci-technologies-bangalore/",
+   "apply_url": "https://www.instahyre.com/job-446419-founders-office-associate-internship-at-naraci-technologies-bangalore/",
+   "sources": [
+    {
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-446419-founders-office-associate-internship-at-naraci-technologies-bangalore/",
+     "seen": "2026-11-29"
+    }
+   ],
+   "posted_at": null,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "open": true,
+   "jd": "One platform that reads legal documents the way senior counsel does Agreements, Case Law, Commercial Contracts, Contracts, Financial Analysis, Financial Modeling, Legal Documents, Legal Research, Regulations",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 66,
+    "research": null,
+    "total": 66,
+    "reasons": [
+     "1 - Strategy & Ops role (+40)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-29T15:04:29+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "instahyre: rule score 66"
+    }
+   ],
+   "updated_at": "2026-11-29T15:04:29+05:30"
   }
  ]
 }

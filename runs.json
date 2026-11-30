@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T16:45:25+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 1 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 1,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-28T16:45:32+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3522,6 +3509,19 @@
    "ok": true,
    "summary": "41 open issues (2 new, 5 diagnosed today), 0 fixed, reply rate 3.2%, bounce rate 4.8%",
    "stats": {}
+  },
+  {
+   "at": "2026-11-30T20:25:17+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 1 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 1
+   }
   }
  ]
 }

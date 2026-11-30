@@ -3075,6 +3075,20 @@
    "result": "PR 17 merged and pulled into the shared folder; 16:45 send run on the new code finished clean; I0043 and I0047 resolved.",
    "ref": "7923bdb",
    "updated_at": "2026-11-23T16:50:36+05:30"
+  },
+  {
+   "id": "W0195",
+   "kind": "review",
+   "lead_id": null,
+   "owner": "claude",
+   "title": "Remind Shlok: change the cold email wording before first emails resume",
+   "detail": "First emails paused 30 Nov (PR 30). Shlok wants to change the wording of the cold emails before anything goes out. Ask him for the new text (founder-v2, job-apply-v1 or both), update the template, then switch active back on only with his yes.",
+   "status": "queued",
+   "created_at": "2026-11-30T11:57:35+05:30",
+   "lease_until": null,
+   "result": "",
+   "ref": "",
+   "updated_at": "2026-11-30T11:57:35+05:30"
   }
  ]
 }

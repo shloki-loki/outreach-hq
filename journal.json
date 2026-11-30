@@ -18161,6 +18161,15 @@
    "title": "First emails paused at Shlok's request",
    "detail": "Shlok, 30 Nov: no cold emails until he changes the wording. campaign stop pulled back 69 approved, unsent emails (60 founder-v2, 9 job-apply-v1, now 'skipped: campaign stopped'). Both templates set active = false so the sender queues no more (PR 30). Follow-ups (followup-v1, 43 queued) keep running. 51 founder emails had already gone today. Before switching back on: Shlok's new wording for the founder and/or job emails.",
    "ref": "ccd13dea"
+  },
+  {
+   "id": "J2019",
+   "at": "2026-11-30T11:57:35+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "Work W0195: add",
+   "detail": "First emails paused 30 Nov (PR 30). Shlok wants to change the wording of the cold emails before anything goes out. Ask him for the new text (founder-v2, job-apply-v1 or both), update the template, then switch active back on only with his yes.",
+   "ref": "W0195"
   }
  ]
 }

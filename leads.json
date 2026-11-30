@@ -36417,15 +36417,62 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 72: qualified"
+    },
+    {
+     "at": "2026-11-30T15:13:45+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 57 -> 68"
     }
    ],
-   "updated_at": "2026-11-30T15:05:10+05:30",
+   "updated_at": "2026-11-30T15:13:45+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "live",
     "why": ""
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "resume": {
+    "made_at": "2026-11-30T15:13:45+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 68,
+    "base_score": 57,
+    "missing": [
+     "project management",
+     "product management",
+     "product strategy",
+     "ownership",
+     "ambiguity",
+     "technical program",
+     "employer.company name",
+     "employer.company founded",
+     "size employer.employee",
+     "employer.employee count"
+    ],
+    "changes": 4,
+    "change_list": [
+     "Ola: reworded \"Worked with COO and CEO on...\", now says communication",
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", now says communication",
+     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", now says communication",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Google Sheets, Notion",
+     "Skills, Tech and AI: added Workflow Automation, AI Agents; left out React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, automation, communication"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0245.pdf",
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))",
+     "ola-3: kept the original (longer than the original (the page must stay one page))",
+     "ola-6: kept the original (longer than the original (the page must stay one page))",
+     "superr-1: kept the original (longer than the original (the page must stay one page))",
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
+    ],
+    "rules": "2026-11-30-no-headline"
+   }
   },
   {
    "id": "L0246",

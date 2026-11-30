@@ -451,7 +451,8 @@ def cmd_resume_build(args: argparse.Namespace) -> None:
     plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))
     result = resume.build(plan, jd, args.title)
     if args.out:
-        Path(args.out).write_bytes(result["pdf"])
+        Path(args.out).expanduser().parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).expanduser().write_bytes(result["pdf"])
     if args.lead:
         resume.save(args.lead, result, "claude (resume-tailor skill)")
     out({k: result[k] for k in ("score", "base_score", "parts", "pages", "changes", "change_list", "missing", "notes", "format")}

@@ -30,6 +30,8 @@ Rules:
 6. Skills: for each line label, choose items from that line's bank only, most relevant to the JD first. Each
    line must print on one line: label plus items at most about 100 characters, so usually 4-7 short items.
    A JD keyword that is not in the bank stays off the resume: list it under "gaps" instead.
+   These bank items are not on his resume yet: {confirmed}. Use at most ONE of them on the whole resume, and
+   only one the JD names. They go on a skills line only, never inside a bullet.
 7. Headline: one line under his name naming the job's function in the JD's words, built only from words
    already on his resume or in the skills bank, separated by " | ". At most 90 characters, no numbers.
    Example: "Program Management | S&OP | Supply Chain | Inventory Planning".

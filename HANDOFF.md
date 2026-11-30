@@ -238,6 +238,16 @@ issues as supervisor and share improvements via PRs, the work queue and journal.
   10-20 applications a day; pay floor stays (his range 24-28 LPA); email preferred over LinkedIn; contacts found by
   Claude searching his signed-in LinkedIn until Apify resets in December; emails guessed and verified first,
   Hunter/Apollo only when that fails. Role list widened to product/data/business analyst, APM and AI product/strategy.
+- **6L (done 2026-11-30): email A/B testing, new sign-off, resume on every first email, confirmed skills.**
+  Shlok: "heavy A/B testing on the cold mails from now on". The signature block is gone; a cold email now ends
+  with the portfolio link, then "Regards," and "Shlok Agrawal" (`settings [signature]`). Every first email carries a
+  resume: the job's tailored PDF, else `assets/Shlok_Agrawal_Resume.pdf` (rebuilt from `base.tex` on 2026-11-30; the
+  old one was from October). Each email is stamped with `settings [ab].version` and the attachment when it goes out;
+  `python3 -m outreach ab [--by version,play,attachment]` shows reply rates. v1 = everything before 2026-11-30,
+  v2 = this recipe; rename the version whenever the recipe changes. Power BI, JIRA, Looker and Figma are now
+  `confirmed` skills: at most one per resume, only when the JD names it, never inside a bullet (`check_plan`). Each
+  tailored resume stores `change_list` (plain bullets: headline, rewordings, reorders, skills, keywords gained),
+  shown at the top of the job's page.
   Open: `skills.toml` `confirmed` is empty until he confirms tools like Power BI/JIRA; `APOLLO_API_KEY` is not a
   GitHub secret yet; score not yet calibrated against Jobscan.
   Not done: LinkedIn's public search ignores its experience filter (`f_E`), so entry-level keywords are the next lever.

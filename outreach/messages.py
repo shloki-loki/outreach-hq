@@ -91,7 +91,7 @@ def _common(text: str, body: str, problems: list[str]) -> None:
         if word_match(hidden, text):
             problems.append(f"mentions {hidden}, which must stay out of messages")
     if re.search(r"https?://|www\.", body):
-        problems.append("contains a link; the portfolio link is added by the signature")
+        problems.append("contains a link; the portfolio link is added on send")
     stiff = sorted({m.group(0) for m in STIFF.finditer(body)}, key=str.lower)
     if stiff:
         problems.append("stiff forms; use contractions instead of: " + ", ".join(f'"{s}"' for s in stiff[:4]))
@@ -131,7 +131,7 @@ def check_draft(kind: str, subject: str, body: str, *, to_name: str = "", compan
     first = profile["person"]["first_name"]
     lines = body.rstrip().splitlines()
     if not lines or lines[-1].strip() != first:
-        problems.append(f"body must end with a line that is just \"{first}\" (the signature is added on send)")
+        problems.append(f"body must end with a line that is just \"{first}\" (the sign-off is added on send)")
     if to_name:
         first_name = to_name.split()[0]
         if kind == "cold" and not re.match(rf"\s*(hi|hello|hey)\s+{re.escape(first_name)}\b", body, re.I):

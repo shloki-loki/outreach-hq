@@ -65,8 +65,10 @@ and **a paragraph that answers "how would he contribute to this company?"**.
    **[enforced]** at most four numbers in the body, so results cannot be stacked.
 4. **A soft close with one question (1-2 sentences).** Low pressure, easy to answer from a phone.
    Exactly one question mark in the whole email. **[enforced]**
-5. **Sign-off:** a last line that is just `Shlok`. **[enforced]** The sender adds the signature with the
-   portfolio link; the body carries no link. **[enforced]**
+5. **Sign-off:** a last line that is just `Shlok`. **[enforced]** On send that line becomes the portfolio
+   link, then "Regards," and "Shlok Agrawal" (no signature block, Shlok 2026-11-30); the body carries no link.
+   **[enforced]** Every first email carries his resume as a PDF: the one tailored to that job when it exists,
+   else the base resume (2026-11-30).
 
 Tone: warm, plain and confident, like a capable person writing to someone they respect. Not salesy, not
 grovelling, not clipped. Read it aloud: if it sounds like a template or a telegram, rewrite it.

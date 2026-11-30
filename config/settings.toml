@@ -19,7 +19,7 @@ unverified_per_day = 2        # verified addresses are the rule; at most this ma
 speculative_per_day = 60      # included in the daily first-email cap
 one_email_per_person_days = 60  # never cold-email the same address twice inside this many days
 max_contacts_per_company = 2    # people at one company who get a cold email for the same lead
-attach_resume = false         # links land in inboxes more reliably than attachments
+attach_resume = true          # Shlok, 2026-11-30: every first email carries the resume (tailored when one exists)
 
 [followups]
 max_followups = 1              # Shlok, 2026-11-27: one follow-up only; a second one annoys people and gets marked spam
@@ -34,10 +34,19 @@ inbox_lookback_days = 45
 send_to = "111shlokagrawal@gmail.com"
 hour_ist = 8
 
+# Shlok, 2026-11-30: no signature block (it looked odd); the portfolio link, then "Regards, Shlok Agrawal".
 [signature]
-text = """Shlok Agrawal
-IIT Guwahati | ex-Ola Electric (Strategy & Operations)
-Portfolio: https://shlokagrawal-portfolio.vercel.app"""
+text = """Portfolio: https://shlokagrawal-portfolio.vercel.app
+
+Regards,
+Shlok Agrawal"""
+
+# A/B testing (Shlok, 2026-11-30). Every email is stamped with this version when it goes out, so
+# `python3 -m outreach ab` can compare reply rates. Change the name whenever the email recipe changes.
+#   v1: until 2026-11-30. Signature block (name, IIT Guwahati, ex-Ola, portfolio), resume mostly not attached.
+#   v2: from 2026-11-30. Portfolio line + "Regards, Shlok Agrawal", resume attached to every first email.
+[ab]
+version = "v2"
 
 # Free tiers only. `limit` is what the code will spend per period; keep it under the provider's
 # real free allowance (check the provider's pricing page when you add the key).

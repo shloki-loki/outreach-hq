@@ -57,7 +57,7 @@ export default function MessageCard({ message, emailBadge, leadLabel, showLead =
           <label className="field"><span>Subject</span>
             <input value={subject} onChange={(event) => setSubject(event.target.value)} disabled={pending} />
           </label>
-          <label className="field"><span>Email ({words} words). Your signature and portfolio link are added on send.</span>
+          <label className="field"><span>Email ({words} words). Your portfolio link, &ldquo;Regards, Shlok Agrawal&rdquo; and the resume are added on send.</span>
             <textarea className={message.kind === 'cold' ? '' : 'short'} value={body} onChange={(event) => setBody(event.target.value)} disabled={pending} />
           </label>
           <div className="button-row" style={{ marginTop: 12 }}>

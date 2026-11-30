@@ -114290,7 +114290,7 @@
     "notes": "",
     "answers": {}
    },
-   "first_contacted_at": null,
+   "first_contacted_at": "2026-11-30T08:58:40+05:30",
    "replied_at": null,
    "contacts": [
     {
@@ -114364,9 +114364,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template founder-v2 email to Shadman Anwer queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T08:58:40+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Imbesat Ahmad"
     }
    ],
-   "updated_at": "2026-11-29T10:05:27+05:30",
+   "updated_at": "2026-11-30T08:58:40+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

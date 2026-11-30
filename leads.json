@@ -299353,9 +299353,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 68"
+    },
+    {
+     "at": "2026-11-30T15:14:12+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 66 -> 66"
     }
    ],
-   "updated_at": "2026-11-30T06:49:31+05:30",
+   "updated_at": "2026-11-30T15:14:12+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -299363,13 +299369,14 @@
    },
    "reject_reason": null,
    "resume": {
-    "made_at": "2026-11-30T06:49:30+05:30",
+    "made_at": "2026-11-30T15:14:11+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 68,
+    "base": "26882879e2",
+    "score": 66,
     "base_score": 66,
     "missing": [
      "business analysis",
+     "sql",
      "communication",
      "analytical",
      "ambiguity",
@@ -299377,22 +299384,27 @@
      "long-term forecasting",
      "amazon's last",
      "delivery speed",
-     "future demands",
-     "demands ensuring"
+     "future demands"
     ],
-    "changes": 0,
+    "changes": 1,
     "change_list": [
-     "Headline added under your name: \"Supply Chain Management | Demand Planning | S&OP | Program Management\"",
+     "SupeRR: reworded \"Rated players by the win probability...\", now says forecasting",
      "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Skills, Strategy and Operations: added Demand Planning; left out Working capital, GTM",
-     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Google Sheets, Notion",
-     "Skills, Tech and AI: added Data Analysis, Experimentation, Workflow Automation, Generative AI; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Projects: SupeRR Selector, Season 2 moved to the top",
+     "Skills, Strategy and Operations: added Demand Forecasting, S&OP, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM",
+     "Skills, Business Tools: added Financial Modelling, Dashboards; left out SAP Ariba, SQL, PowerPoint, Notion",
+     "Skills, Tech and AI: added Data Analysis, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
      "Keywords the ATS now finds: forecasting"
     ],
     "pages": 1,
     "pdf": "resumes/L2199.pdf",
-    "notes": [],
-    "headline": "Supply Chain Management | Demand Planning | S&OP | Program Management"
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))",
+     "ola-3: kept the original (longer than the original (the page must stay one page))",
+     "ola-6: kept the original (longer than the original (the page must stay one page))",
+     "superr-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

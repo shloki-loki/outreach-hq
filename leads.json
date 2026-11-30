@@ -273263,7 +273263,7 @@
    "key": "wwwheavenscakescom|vendor acquisition and city expansion manager|india",
    "type": "job",
    "company": "www.heavenscakes.com",
-   "company_domain": "",
+   "company_domain": "heavenscakes.com",
    "company_url": "",
    "company_linkedin": "",
    "company_note": "",
@@ -273271,7 +273271,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Raipur, Chhattisgarh, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "remote",
    "source": "linkedin",
    "source_id": "4492383267",
    "source_url": "https://in.linkedin.com/jobs/view/vendor-acquisition-city-expansion-manager-4492383267",
@@ -273287,7 +273287,7 @@
    "first_seen": "2026-11-23",
    "last_seen": "2026-11-23",
    "open": true,
-   "jd": "",
+   "jd": "Company Description www.heavenscakes.com is an online platform focused on connecting customers with high-quality cake and dessert vendors. The company aims to simplify how people discover, order, and enjoy specialty baked goods across multiple cities. By building a reliable network of trusted vendors, www.heavenscakes.com helps customers access diverse flavors, designs, and price ranges. The team values strong partnerships, consistent service standards, and a seamless digital experience for both vendors and customers. As the company expands to new cities, it seeks professionals who can help grow its vendor network and regional presence.\n Role Description The Vendor Acquisition & City Expansion Manager is a full-time remote role responsible for identifying, onboarding, and managing cake and dessert vendors across existing and new cities. In this position, the manager researches potential markets, maps vendor opportunities, and develops outreach strategies to build a strong vendor pipeline. Daily tasks include contacting prospective vendors, presenting the value proposition of www.heavenscakes.com, coordinating onboarding processes, and ensuring that vendor profiles, menus, and pricing are accurately set up on the platform. The role also involves maintaining vendor relationships, monitoring performance and service quality, and collaborating with internal teams on promotions, local campaigns, and operational improvements. The manager will track city-level growth metrics, provide regular reports, and recommend strategic initiatives to accelerate expansion while maintaining high standards of customer experience.\n Qualifications \n Experience in business development, vendor acquisition, or partnerships, with a focus on building and managing B2B relationships.\n Strong skills in market research, city or regional expansion planning, and opportunity analysis to identify and prioritize new locations.\n Proficiency in communication, negotiation, and presentation to effectively engage and onboard vendors remotely.\n Ability to manage operations and processes, including coordinating onboarding workflows, tracking performance, and resolving vendor issues.\n Comfort with using online tools and platforms, including CRM or vendor management systems, spreadsheets, and video conferencing tools.\n Proven ability to work independently in a remote setting, manage multiple projects, and meet growth and acquisition targets.\n Background in e-commerce, food delivery, hospitality, or marketplace platforms is highly beneficial.\n Bachelor’s degree in Business, Marketing, Hospitality, or a related field, or equivalent professional experience.\nSeniority level Mid-Senior level | Employment type Full-time",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -273302,8 +273302,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 15,
+    "total": 31,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -273313,15 +273313,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Vendor Expansion Manager at www.heavenscakes.com is a B2B sales and vendor outreach role without stated pay, misaligned with your Strategy & Ops profile.",
+    "fit_notes": "The posting asks for experience in vendor acquisition, business development, B2B sales outreach, and onboarding cake/dessert vendors. Shlok's background ([sop], [ceo-coo], [o2d]) is in supply chain planning, S&OP, and operations management rather than field/outbound B2B sales.",
+    "pay_notes": "No pay stated in the posting or web evidence.",
+    "culture_notes": "No ratings or culture data found for www.heavenscakes.com.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-30T14:40:03+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -273345,9 +273352,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-11-30T14:40:03+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 31: rejected (The core of this role is outbound vendor acquisition and B2B sales outreach (contacting prospective cake/dessert vendors, pitching, and onboarding), which falls under sales/outreach rather than Strategy & Ops or Product Management.)"
     }
    ],
-   "updated_at": "2026-11-23T15:26:35+05:30",
+   "updated_at": "2026-11-30T14:40:03+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -273357,7 +273370,8 @@
     "at": "2026-11-29T22:40:10+05:30",
     "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4492383267",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "The core of this role is outbound vendor acquisition and B2B sales outreach (contacting prospective cake/dessert vendors, pitching, and onboarding), which falls under sales/outreach rather than Strategy & Ops or Product Management."
   },
   {
    "id": "L1992",

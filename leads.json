@@ -306043,10 +306043,10 @@
      "title": "Senior Talent Acquisition Specialist, Square Yards",
      "role_type": "recruiter",
      "linkedin_url": "https://www.linkedin.com/in/madhurima-sarkar-58a86a233/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "madhurima.sarkar@squareyards.com",
+     "email_status": "guess",
+     "email_source": "most likely pattern (first.last), not verified",
+     "confidence": 35,
      "why": "Senior recruiter at Square Yards, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -306083,9 +306083,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Madhurima Sarkar (recruiter, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:32:24+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Madhurima Sarkar: madhurima.sarkar@squareyards.com (guess, 35)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:32:24+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

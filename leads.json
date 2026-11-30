@@ -289426,9 +289426,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 70"
+    },
+    {
+     "at": "2026-11-30T06:49:18+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 66 -> 70"
     }
    ],
-   "updated_at": "2026-11-29T20:58:59+05:30",
+   "updated_at": "2026-11-30T06:49:18+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:07+05:30",
    "live_check": {
@@ -289445,9 +289451,9 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T20:58:58+05:30",
+    "made_at": "2026-11-30T06:49:18+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "5d52b7de03",
     "score": 70,
     "base_score": 66,
     "missing": [
@@ -289463,10 +289469,19 @@
      "power conversion"
     ],
     "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Program Management | Supply Chain Management | Market Research\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Skills, Strategy and Operations: added Market Research, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards, Financial Modelling; left out SAP Ariba, SQL, Tableau, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Generative AI, AI Agents, Prompt Engineering; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: market research"
+    ],
     "pages": 1,
     "pdf": "resumes/L2134.pdf",
     "notes": [],
-    "headline": "Program Management | Supply Chain Management | Market Research | Analytics"
+    "headline": "Program Management | Supply Chain Management | Market Research"
    }
   },
   {

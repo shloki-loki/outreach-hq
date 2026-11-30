@@ -18440,6 +18440,15 @@
    "title": "Failed sends 30 Nov: M1438 and M1448",
    "detail": "Checked message list: both are followup1 (followup-v1) messages, status failed, error 'send interrupted, not in Gmail Sent folder'. M1438 claimed 17:40 IST, issue raised 18:10 (SMTP read timeout). M1448 claimed 18:11 and was still 'sending' at the 19:20 supervisor/check, which marked that run failed; it is failed now. Only 2 failures out of 119 sent today, both SMTP timeouts. Nothing has been resent, so there is no double-send risk until Shlok presses Retry.",
    "ref": "I0127"
+  },
+  {
+   "id": "J2050",
+   "at": "2026-11-30T20:12:47+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Today's sends and bounces, 30 Nov",
+   "detail": "119 sent today: 68 followup-v1, 51 founder-v2 (all before the 11:57 pause of first emails; none of founder-v2 or job-apply-v1 sent after that, confirmed from the 12:23, 14:01, 18:11 runs being follow-ups only). Today 2 bounces, both founder-v2 addresses graded verified: M1348 dushyant@swishclub.in (08:37) and M1359 rhythm@easyeat.ai (09:00). Overall 55 bounces of 1145 sent = 4.8%, under the 5% line, and not more than 2 today, so no new bounce issue. Verified-grade addresses are still bouncing (see I0028).",
+   "ref": ""
   }
  ]
 }

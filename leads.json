@@ -191530,9 +191530,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 75 -> 83"
+    },
+    {
+     "at": "2026-11-30T06:48:28+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 75 -> 83"
     }
    ],
-   "updated_at": "2026-11-29T20:58:05+05:30",
+   "updated_at": "2026-11-30T06:48:28+05:30",
    "research_attempt": {
     "at": "2026-11-16T02:53:28+05:30",
     "why": "the posting page has no readable description",
@@ -191553,9 +191559,9 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T20:58:05+05:30",
+    "made_at": "2026-11-30T06:48:28+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "5d52b7de03",
     "score": 83,
     "base_score": 75,
     "missing": [
@@ -191569,10 +191575,18 @@
      "failures"
     ],
     "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Program Management | S&OP | Supply Chain | Operations\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management; left out Working capital, GTM",
+     "Skills, Business Tools: added Financial Modelling; left out SAP Ariba, SQL, PowerPoint, Notion",
+     "Skills, Tech and AI: added AI Agents, Workflow Automation, Data Analysis; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: financial modelling"
+    ],
     "pages": 1,
     "pdf": "resumes/L1360.pdf",
     "notes": [],
-    "headline": "Program Management | S&OP | Supply Chain | Production and Inventory planning"
+    "headline": "Program Management | S&OP | Supply Chain | Operations"
    }
   },
   {

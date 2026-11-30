@@ -18332,6 +18332,15 @@
    "title": "Ran",
    "detail": "Outreach HQ 30 Nov: 4 replies, 10 to approve, 1 follow-up due",
    "ref": ""
+  },
+  {
+   "id": "J2038",
+   "at": "2026-11-30T19:20:27+05:30",
+   "by": "supervisor/check",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "M1438: failed; needs investigation; M1448: sending; needs investigation",
+   "ref": ""
   }
  ]
 }

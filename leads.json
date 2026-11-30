@@ -309722,7 +309722,7 @@
    "key": "materialdepot|business development associate outreach|bengaluru",
    "type": "job",
    "company": "Material Depot",
-   "company_domain": "",
+   "company_domain": "materialdepot.com",
    "company_url": "https://materialdepot.com",
    "company_linkedin": "https://www.linkedin.com/company/materialdepot",
    "company_note": "YC Winter 2022 · team of 50 · India's Fastest Growing Home Decor destination for Floor & Wall Decor",
@@ -309730,7 +309730,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "yc",
    "source_id": "material-depot:125517",
    "source_url": "https://www.ycombinator.com/companies/material-depot/jobs/x32ZKzH-business-development-associate-outreach",
@@ -309761,8 +309761,8 @@
    },
    "score": {
     "rules": 69,
-    "research": null,
-    "total": 69,
+    "research": 45,
+    "total": 55,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -309771,15 +309771,28 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Associate at Material Depot (YC W22), asks 1+ yrs, but the role focuses on sales outreach.",
+    "fit_notes": "The posting asks for 1+ years of experience in Business Development - Outreach. While the years of experience fit, the core of the job is sales outreach and execution rather than Strategy & Operations, Product, or analytical problem-solving. No MBA or consulting is required.",
+    "pay_notes": "Pay is not stated in the job posting or evidence.",
+    "culture_notes": "Material Depot is a YC Winter 2022 company with a team of 50. No employee ratings or specific culture flags were found in the provided evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-30T06:45:19+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Material Depot website",
+      "url": "https://materialdepot.com"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -309830,9 +309843,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "yc: rule score 69"
+    },
+    {
+     "at": "2026-11-30T06:45:19+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 55: rejected (The role is a Business Development Associate focused on outreach and sales, which falls into a different profession (sales quotas and outbound business development) rather than Shlok's strategy, operations, or product priorities.)"
     }
    ],
-   "updated_at": "2026-11-30T01:10:42+05:30"
+   "updated_at": "2026-11-30T06:45:19+05:30",
+   "reject_reason": "The role is a Business Development Associate focused on outreach and sales, which falls into a different profession (sales quotas and outbound business development) rather than Shlok's strategy, operations, or product priorities."
   }
  ]
 }

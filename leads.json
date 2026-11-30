@@ -295625,9 +295625,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Animesh Suman queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T15:10:43+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 76 -> 76"
     }
    ],
-   "updated_at": "2026-11-30T10:42:16+05:30",
+   "updated_at": "2026-11-30T15:10:43+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -295635,9 +295641,9 @@
     "why": ""
    },
    "resume": {
-    "made_at": "2026-11-30T06:48:03+05:30",
+    "made_at": "2026-11-30T15:10:43+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
+    "base": "26882879e2",
     "score": 76,
     "base_score": 76,
     "missing": [
@@ -295652,20 +295658,18 @@
      "creator",
      "content"
     ],
-    "changes": 1,
+    "changes": 0,
     "change_list": [
-     "Headline added under your name: \"Cross-functional Collaboration | S&OP | Program Management\"",
-     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", now says a/b testing",
-     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
      "Skills, Strategy and Operations: added Cross-functional Collaboration, Stakeholder Management, Program Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
-     "Skills, Tech and AI: added Generative AI, Data Analysis, Prompt Engineering, Workflow Automation; left out Python, TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel"
+     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Data Analysis, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel"
     ],
     "pages": 1,
     "pdf": "resumes/L2172.pdf",
-    "notes": [],
-    "headline": "Cross-functional Collaboration | S&OP | Program Management"
+    "notes": [
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
+    ],
+    "rules": "2026-11-30-no-headline"
    },
    "inmail": {
     "subject": "Associate Product Manager",

@@ -18413,6 +18413,15 @@
    "title": "Diagnosis: send-track 30 Nov: no draftable leads, verifier quota gone",
    "detail": "Cause: Reoon free credits are used up (find-email --recheck says no verifier key or free quota left) and every remaining lead has only guess/catch-all addresses with no score of 80+, so unverified drafts are not allowed. Remedy: Shlok tops up a verifier key or waits for the free daily credits to reset. Do not use --allow-unverified.",
    "ref": "I0125"
+  },
+  {
+   "id": "J2047",
+   "at": "2026-11-30T20:12:24+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: could not tailor the resume for L1926",
+   "detail": "Cause: Gemini HTTP 503 (model overloaded) for one resume at 15:10 on 30 Nov; 13 other resumes tailored fine. The run is marked failed for one transient error. Remedy: re-run resume-tailor for L1926 later; the failed-for-one rule is the same one noted in I0041.",
+   "ref": "I0126"
   }
  ]
 }

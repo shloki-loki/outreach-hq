@@ -308837,7 +308837,7 @@
    "type": "job",
    "company": "Pepper",
    "company_domain": "",
-   "company_url": "",
+   "company_url": "https://www.pepper.inc/",
    "company_linkedin": "https://www.linkedin.com/company/pepperinc",
    "company_note": "",
    "title": "Entrepreneur in Residence",
@@ -308875,8 +308875,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 15,
+    "total": 33,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -308886,15 +308886,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
+    "done": true,
+    "headline": "EIR in the Founder's Office at Pepper (AI marketing services), but asks 6-10 yrs and a founder or function-owner story you do not have; Mumbai in-office.",
+    "fit_notes": "Posting opened 2026-11-30 (LinkedIn page live, valid through 2026-12-30). Requires 6-10 years and having founded a company or owned Ops/Strategy/CS with a team. Shlok has 1.3 years and no people-management of a full-time team.",
     "pay_notes": "",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-30T09:37:25+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -308918,9 +308920,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-11-30T09:37:25+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 33: rejected (Asks 6-10 years and a founder or function-owner background; Mumbai in-office, 12-9pm shift)"
     }
    ],
-   "updated_at": "2026-11-30T01:10:42+05:30"
+   "updated_at": "2026-11-30T09:37:25+05:30",
+   "reject_reason": "Asks 6-10 years and a founder or function-owner background; Mumbai in-office, 12-9pm shift"
   },
   {
    "id": "L2286",

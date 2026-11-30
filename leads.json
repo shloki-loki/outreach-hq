@@ -27660,9 +27660,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 67 -> 67"
+    },
+    {
+     "at": "2026-11-30T15:14:25+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 67 -> 73"
     }
    ],
-   "updated_at": "2026-11-30T06:49:43+05:30",
+   "updated_at": "2026-11-30T15:14:25+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -27684,14 +27690,12 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T06:49:43+05:30",
+    "made_at": "2026-11-30T15:14:24+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 67,
+    "base": "26882879e2",
+    "score": 73,
     "base_score": 67,
     "missing": [
-     "product management",
-     "product strategy",
      "product analytics",
      "machine learning",
      "amplitude",
@@ -27699,22 +27703,27 @@
      "analytical",
      "serving millions",
      "data-driven decision",
-     "identify high-impact"
+     "identify high-impact",
+     "engineering design",
+     "travel"
     ],
-    "changes": 0,
+    "changes": 3,
     "change_list": [
-     "Headline added under your name: \"Program Management | S&OP | Supply Chain | Analytics\"",
-     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, Tableau, Google Sheets, Notion",
-     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: months, demand, forecasting.",
+     "SupeRR: reworded \"Ranked T20 players for IPL 2027...\", new words: forecasting.",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, Tableau, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Generative AI, AI Agents, Experimentation, Workflow Automation; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy"
     ],
     "pages": 1,
     "pdf": "resumes/L0181.pdf",
     "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))",
      "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
     ],
-    "headline": "Program Management | S&OP | Supply Chain | Analytics"
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

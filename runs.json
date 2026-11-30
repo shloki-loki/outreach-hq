@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T04:29:07+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-28T04:59:45+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3461,6 +3454,13 @@
     "settled": 0,
     "followups_due": 5
    }
+  },
+  {
+   "at": "2026-11-30T06:05:23+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
+   "stats": {}
   }
  ]
 }

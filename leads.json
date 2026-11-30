@@ -111872,7 +111872,7 @@
     "answers": {}
    },
    "first_contacted_at": "2026-11-29T09:51:02+05:30",
-   "replied_at": null,
+   "replied_at": "2026-11-30T17:56:27+05:30",
    "contacts": [
     {
      "id": "C1",
@@ -111938,9 +111938,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Rupika Taneja"
+    },
+    {
+     "at": "2026-11-30T17:56:27+05:30",
+     "actor": "follow-up",
+     "event": "replied",
+     "detail": "shailendra@codeyoung.com: Hi Shlok, Are you based out of Bangalore? Let's meet in person if you are around HSR. Else, online works for me. Regards, Shailendra Dhakad Co-founder, Codeyoun"
     }
    ],
-   "updated_at": "2026-11-29T09:59:35+05:30",
+   "updated_at": "2026-11-30T17:56:27+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

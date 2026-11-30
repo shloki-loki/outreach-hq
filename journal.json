@@ -18386,6 +18386,15 @@
    "title": "Sending M1448 failed (30 Nov 18:11)",
    "detail": "Follow-up M1448 (Ratan Anmol Sethi, parksmart.in, lead L0602) was claimed at 18:11:02 IST and ended failed: 'send interrupted, not in Gmail Sent folder'. It was still 'sending' at the 19:20 supervisor check and is now failed. The 19:27 send-track run was marked FAILED (sent 7, failed 1). Second SMTP interruption today after M1438.",
    "ref": "I0128"
+  },
+  {
+   "id": "J2044",
+   "at": "2026-11-30T20:12:14+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Source 'hiringcafe' returned no jobs",
+   "detail": "Cause not confirmed: hiringcafe returned no jobs in the 16:13 scrape while the same run read 6338 jobs from other sources, and the earlier 8:xx run did not flag it. Likely a temporary source outage or its Apify call being skipped because Apify spend is $5.00, over the $3.50 cap (same as I0120). Will clear when the monthly Apify spend resets or Shlok raises the cap; check on the next scrape.",
+   "ref": "I0123"
   }
  ]
 }

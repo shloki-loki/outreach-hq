@@ -104806,9 +104806,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C4",
+    "since": "2026-12-01T00:25:14+05:30"
    },
    "notes": [],
    "timeline": [
@@ -104889,9 +104890,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Anubhab Bandyopadhyay queued (template)"
+    },
+    {
+     "at": "2026-12-01T00:25:14+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T00:25:14+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -105173,9 +105180,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-01T00:25:14+05:30"
    },
    "notes": [],
    "timeline": [
@@ -105238,9 +105246,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Rahul Vamshidhar queued (template)"
+    },
+    {
+     "at": "2026-12-01T00:25:14+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T00:25:14+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -105666,9 +105680,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-01T00:25:14+05:30"
    },
    "notes": [],
    "timeline": [
@@ -105725,9 +105740,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Dilip Chabria queued (template)"
+    },
+    {
+     "at": "2026-12-01T00:25:14+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T00:25:14+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -105834,9 +105855,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-01T00:25:14+05:30"
    },
    "notes": [],
    "timeline": [
@@ -105881,9 +105903,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Deepit Singh queued (template)"
+    },
+    {
+     "at": "2026-12-01T00:25:14+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T00:25:14+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

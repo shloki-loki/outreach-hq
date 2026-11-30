@@ -112459,9 +112459,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Aman Rai"
+    },
+    {
+     "at": "2026-11-30T08:26:35+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Anurag Dani"
     }
    ],
-   "updated_at": "2026-11-30T08:11:53+05:30",
+   "updated_at": "2026-11-30T08:26:35+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

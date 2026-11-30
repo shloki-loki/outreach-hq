@@ -10586,7 +10586,7 @@
    "posted_at": "2026-10-16T12:44:06.067000+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "open": false,
+   "open": true,
    "jd": "What you will do\nAnalysis, customer interviews, user research, competition analysis and other qualitative/quantitative techniques.\n Problem Identification & Prioritization: Adopt a structured approach to identify what problems need to be solved and break them down into smaller chunks. Prioritize what problems need to be solved now vs. later.\n Solution Discovery: Facilitate a process to come up with the best technology-led ideas to solve the prioritised problems. Harness the creativity of not just yourself but of other teams such as design, engineering., business, etc Be willing to experiment with multiple solution ideas and test them using MVPs, prototypes, etc.\n Product Delivery: Define detailed product requirements and work collaboratively with a cross-functional team (design, engg. business, analytics, etc.) to bring a product to life. Ensure high product quality through processes such as user acceptance testing, dogfooding, etc.\n Go-to-Market Planning: Create a go-to-market plan working with business/marketing stakeholders to maximize product adoption and success.\n Adoption & Metrics: Define product metrics for your area, and track them continuously. Identify usage patterns and come up with action plans to move metrics in the right direction.\n Roadmap Creation: Create a product roadmap for your area that has at least a 3-month forward-looking view of key customer/business problems to be solved.\nWhat you will need \nOverall experience of 3+ yrs with at least 1+ yrs in product management in a tech-led company (consumer internet space is preferred).\n Exceptional problem-solving skills based on first principles of thinking.\n Good understanding of technology, and comfort with product management processes such as A/B experimentation, writing product requirement documents, managing product backlogs, and creating roadmaps.\n Good communication and stakeholder management skills to get work done across different functions and drive product development.",
    "exp_min": 1,
    "exp_max": null,
@@ -10827,9 +10827,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: the job board says the posting no longer exists (HTTP 404)"
+    },
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-30T13:38:43+05:30",
+   "updated_at": "2026-11-30T16:13:23+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -12669,7 +12675,7 @@
    "posted_at": "2026-04-17T19:17:20.479+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "open": false,
+   "open": true,
    "jd": "About Sarvam\n\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.\n\n \n\nAbout the Role\n\nWe are hiring a Model Product Manager to own charters for Automatic Speech Recognition (ASR), Text-to-Speech (TTS), and model evaluation pipelines. You will work closely with research and engineering teams to define roadmaps, run training and evaluation cycles, and ship models that directly improve product experience and reliability.\n\n \n\nWhat You'll Do\n\n• Define and drive roadmaps for ASR, TTS, and evaluation systems.\n\n• Partner with engineering and research teams on data collection, training cycles, and model release planning.\n\n• Set up and own evaluation frameworks and quality metrics covering accuracy, latency, MOS, and robustness.\n\n• Run structured experiments — offline tests, A/Bs, and human evaluations — to quantify model improvements.\n\n• Ensure scalable deployment and monitoring of models in collaboration with infra and data teams.\n\n• Translate user and business needs into measurable model goals.\n\n• Communicate priorities, timelines, and trade-offs clearly across stakeholders.\n\n \n\nWhat We're Looking For\n\n• 3+ years of experience building AI, applied AI, ML products, or model training pipelines.\n\n• Familiarity with the model lifecycle: training, fine-tuning, deployment, and monitoring.\n\n• Strong analytical skills and comfort with data-driven decision making.\n\n• Ability to collaborate effectively across research, engineering, and product teams.\n\n \n\nBonus Points\n\n• Exposure to speech technologies (ASR, TTS) or evaluation pipelines.\n\n• Experience with quality metrics such as WER, CER, MOS, or latency tracking.\n\n• Hands-on familiarity with SQL, Python, or ML toolkits.\n\n \n\nWhy Sarvam?\n\nSarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact.\n\n• Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar\n\n• High ownership and high impact, from day one\n\n• Everything we do is AI-first, from the way we build and ship to the way we think about problems\n\n• You can work on problems that could change how an entire country learns, works, and communicates\n\nIf you want to work on problems at the frontier of AI in India, Sarvam is the place to be.",
    "exp_min": 3,
    "exp_max": null,
@@ -12917,9 +12923,15 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 28: rejected (Posting id is no longer on Sarvam's Ashby job board (checked 2026-11-30); role is model PM for ASR/TTS needing research-team depth)"
+    },
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-30T09:37:31+05:30",
+   "updated_at": "2026-11-30T16:13:23+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "closed",
@@ -13771,7 +13783,7 @@
    "posted_at": "2026-10-27T10:27:25.628+00:00",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "open": false,
+   "open": true,
    "jd": "About SpotDraft\nSpotDraft is on a mission to help legal and business teams move faster, together. Our AI-powered contracting platform is redefining how companies manage contracts, and our story deserves to be told in creative, human, and memorable ways.\n\n\n\nTop Outcomes:\n\nThis role sits in the core workflow legal and business teams use every day to get a contract from draft to signature: collaborative editing and redlining, negotiating with counterparties, routing for approval, and signing. It’s one of the highest-usage parts of the product, used by nearly every customer on nearly every contract, and it doesn’t have a single owner today.\n\nScope is flexible and will be shaped around the person we hire, calibrated to their experience during the process rather than fixed in this posting. Part of the job either way is imposing a single prioritised roadmap on an area that today gets pulled in different directions by different stakeholders, rather than treating each piece in isolation.\n\n\n\nDay to Day:\n\n - Own discovery for your area. Run customer and prospect conversations every week, and turn what you learn into a clear view of who you're building for and why it matters to them.\n\n - Make evidence-based calls. Instrument what you ship, state your confidence level upfront, and track whether you were right so your judgment keeps improving.\n\n - Partner through the build, not just at kickoff. Work with engineering and design end to end, and give everyone a release affects, support, sales, whoever’s downstream, a real briefing instead of a surprise.\n\n - De-risk before you build. Test your riskiest assumptions before you commit engineering time to them.\n\n - Prioritise ruthlessly. Keep one ranked backlog sized against real customer demand, and be ready to defend the business case and trade-off behind every roadmap call.\n\n - Ship iteratively. Deliver a working increment every sprint, each one tied to a real outcome or a learning.\n\nWhat success looks like\n\n - A clear, prioritised roadmap for the area you own, with an explicit plan for how scope grows from there.\n\n - Measurable reduction in time and friction from “ready to negotiate” to “signed” within your area.\n\n - Issues resolved through the product, not through a standing support escalation queue.\n\n\n\nRequirements:\n\n - Product management experience owning a feature or workflow end to end to a measurable outcome. Years of experience matter less than the scope you’ve handled: tell us what you’ve owned and we’ll calibrate the role to it.\n\n - Comfortable working in a high-usage, multi-stakeholder area where prioritisation itself is a core skill, not just execution.\n\n - Background in document collaboration, e-signature, contract/legal tech, or workflow automation products is a strong plus.\n\n - Comfortable ramping quickly in a legal or contract-heavy domain if you don’t already have that background.\n\n\n\nNice to have\n\n - Prior experience in a regulated domain where explainability/audit was a hard requirement rather th…",
    "exp_min": null,
    "exp_max": null,
@@ -13929,9 +13941,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: no longer on the company's Ashby job board"
+    },
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-30T13:38:43+05:30",
+   "updated_at": "2026-11-30T16:13:23+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "closed",
@@ -15362,6 +15380,11 @@
      "source": "linkedin",
      "url": "https://in.linkedin.com/jobs/view/founder-s-office-generalist-at-leucine-ai-for-pharma-4485904600",
      "seen": "2026-11-12"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4485904600/",
+     "seen": "2026-11-30"
     }
    ],
    "posted_at": "2026-11-10",
@@ -23246,7 +23269,7 @@
    ],
    "posted_at": "2026-11-06",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "open": true,
    "jd": "Meet the Team\n The Product Operations team plays a critical role in delivering Cisco’s next-generation hardware products on a scale. Working at the intersection of engineering, supply chain, and manufacturing, the team ensures seamless product lifecycle execution—from new product introduction to high-volume production and customer delivery. With a strong focus on reliability, efficiency, and operational excellence, the team drives impact across global operations and enables successful product outcomes.\n Your Impact\n The Cisco Product Operations team is seeking a seasoned Product Lifecycle Program Manager (PLPM) to provide strategic leadership over global cost management and the end-to-end product lifecycle from inception to End-of-Life (EOL). This is a high-visibility, senior-level role that requires the ability to influence cross-functional stakeholders—including Manufacturing, Engineering, Marketing, and Executive Leadership—to align on strategy and execution for a portfolio of complex product solutions. You will be responsible for defining and implementing the frameworks that ensure operational efficiency and market competitiveness across our global manufacturing footprint.\n Key Responsibilities\n Strategic Cost Management & Lifecycle Oversight: Serve as the primary architect for end-to-end product lifecycle strategy, driving rigorous cost management protocols from launch through EOL to ensure sustained profitability. \n Engineering Change Governance: Provide authoritative oversight for Engineering Change Management, ensuring seamless technical transitions and minimal operational disruption. \n Product Quality & Financial Stewardship: Maintain stringent control over product quality benchmarks and cost structures, ensuring alignment with organizational financial targets. \n Complex Problem Resolution: Lead the mitigation of critical sustaining issues, including line-stop resolutions, CAP account management, AVL optimization, and continuous manufacturing process improvement. \n EOL Strategy & Orchestration: Direct the development and execution of holistic EOL strategies, partnering with integrated product teams to ensure smooth sunsetting of legacy solutions. \n Enterprise Risk Management: Oversee proactive risk assessment, including multi-source technology evaluation, component-level analysis, cost variance mitigation, and comprehensive supply chain reviews throughout the lifecycle. \n Field Performance & Margin Optimization: Lead strategic action planning for product field performance and spearhead initiatives to drive continuous improvement in gross margins. \n Minimum Qualifications\n Bachelor’s degree in Engineering, Supply Chain Management, or related technical field. \n 12+ years of progressive experience in Supply Chain management within the high-tech sector. \n Proven track record in complex Program Management and executive-level stakeholder management. \n Deep expertise in supply chain dynamics, specifically within high-tech environments, product ",
    "exp_min": null,
@@ -51841,7 +51864,7 @@
    ],
    "posted_at": null,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-30",
    "open": true,
    "jd": "Fast, secure and compliant payments Product, Business Development, Excel, Presales, Sales, SQL",
    "exp_min": null,
@@ -195892,11 +195915,16 @@
      "source": "linkedin",
      "url": "https://in.linkedin.com/jobs/view/category-manager-in-apparel-in-apparel-category-at-amazon-4472724426",
      "seen": "2026-11-15"
+    },
+    {
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-508227-category-manager-in-apparel-in-apparel-category-at-amazon-bangalore/",
+     "seen": "2026-11-30"
     }
    ],
    "posted_at": "2026-11-14",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-30",
    "open": true,
    "jd": "Description\n Amazon.com strives to be Earth's most customer-centric company where people can find and discover virtually anything they want to buy online. The Category Manager will work on offering dedicated support to top-tiered brands to grow with Amazon by identifying and improving key customer inputs for growth such as content, marketing and stock availability among others. Apart from this, the Category Manager will also help brands leverage Amazon’s tools and programs to improve on their business inputs.\nWe are seeking creative, goal-oriented and highly entrepreneurial people to join our exciting and fast-paced team.\nKey job responsibilities\nA successful candidate will be the business owner, with responsibility for signing the right mix of selection in partnership with brands, adding unique selection, driving traffic conversion, relevant promotion constructs while delivering top notch customer experience on catalog as well. He/She must be an effective leader and communicator working with our most important partners, as well as with internal colleagues and groups. He/She will have strong business judgment with a track record of strong ownership values and relationship management skills. This position offers an exciting opportunity to work on a new business challenge.\nSelf-starters with strong analytical skills and result-orientation who can make and execute independent, data-driven decisions and work with senior stakeholders, both internally and externally.\n Basic Qualifications\n Bachelor's degree in management, business administration, economics, engineering, marketing\n 3+ years of retail, operations, product or program management, or business management/consulting with negotiations and delivering results experience\n Experience with financial analysis and P&L ownership\n Preferred Qualifications\n Experience managing large data sets and utilizing to drive performance and process improvements\n Experience in vendor negotiations, pricing and promotion, inventory management, and product development\n Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n Company - ASSPL - Karnataka - B56\nJob ID: A10561091\nSeniority level Mid-Senior level | Employment type Full-time | Industries Software Development",
    "exp_min": null,
@@ -222796,7 +222824,7 @@
    "posted_at": null,
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-30",
-   "open": false,
+   "open": true,
    "jd": "Flexible Financing For Your Education Business Development, Colleges, Education, FinTech, Institutes, Insurance, Lending, Loans, NBFC, Sales, Universities",
    "exp_min": null,
    "exp_max": null,
@@ -222896,9 +222924,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: the posting says \"This job is no longer accepting\""
+    },
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-30T13:38:43+05:30",
+   "updated_at": "2026-11-30T16:13:23+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "closed",
@@ -252156,7 +252190,7 @@
    "posted_at": null,
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-30",
-   "open": false,
+   "open": true,
    "jd": "Accelerating success PMO, Power BI, Project",
    "exp_min": null,
    "exp_max": null,
@@ -252267,9 +252301,15 @@
      "actor": "live-check",
      "event": "posting_closed",
      "detail": "moved to the Bin: the posting says \"This job is no longer accepting\""
+    },
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "reopened",
+     "detail": "posting is live again"
     }
    ],
-   "updated_at": "2026-11-30T13:38:43+05:30",
+   "updated_at": "2026-11-30T16:13:23+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "closed",
@@ -252462,7 +252502,7 @@
    ],
    "posted_at": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "open": true,
    "jd": "India's Top Crowdfunding Platform Call Center, Contact Center, Quality, Training",
    "exp_min": null,
@@ -286540,7 +286580,7 @@
    ],
    "posted_at": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "open": true,
    "jd": "Location: Mumbai, Maharashtra\n Reporting to: Chief Executive Officer (CEO)\n About Viceroy Properties \n Viceroy Properties is a luxury real estate developer committed to creating exceptional spaces through meticulous planning, aesthetic design and impeccable craftsmanship.\n With 13 international awards, 1.2 million sq. ft. delivered and 3.3 million sq. ft. in the pipeline, Viceroy is expanding its presence across residential, commercial and retail real estate.\n About the Role \n What if you could fast-track your career by learning how a business is actually built, run and scaled, directly from the CEO? \n We are looking for a sharp, ambitious and commercially curious professional to join our CEO’s Office and contribute to strategic initiatives, business performance and organisational priorities.\n This is a high-impact role offering direct exposure to the CEO, senior leadership, strategic decision-making and cross-functional business operations.\n The ideal candidate is someone who combines strong analytical capabilities with business acumen, intellectual curiosity and a willingness to take ownership and drive execution.\n Key Responsibilities \n Business Analysis & Performance \n Analyse financial, sales and operational performance to identify trends, opportunities and areas for improvement.\n Translate complex data into actionable business insights and recommendations.\n Prepare business reports, presentations and decision-support material for the CEO.\n Strategy & Business Initiatives \n Support the CEO in driving strategic initiatives and high-priority business projects.\n Conduct market research, evaluate business opportunities and assess their commercial implications.\n Structure complex business problems and contribute to developing practical solutions.\n Leadership & Cross-functional Coordination \n Participate in key leadership and business review meetings.\n Capture critical decisions, action points and business priorities.\n Coordinate with department heads to ensure timely execution of leadership commitments.\n Track progress across strategic initiatives and drive effective follow-through.\n Qualifications & Experience \n Prior experience in the real estate industry is mandatory.\n Early-career professional with experience in business strategy, business analysis, consulting, operations or related functions.\n MBA from an IIM or another leading business school is preferred, but not mandatory.\n Strong understanding of financial and commercial business fundamentals.\n Proficiency in Microsoft Excel and PowerPoint.\n Strong analytical, research, communication and presentation skills.\n Ability to engage confidently with senior leadership and manage multiple priorities.\n Who We Are Looking For \n A sharp analytical thinker who can connect the dots.\n A commercially curious individual who understands how businesses create value.\n A proactive, resourceful self-starter with a strong sense of ownership.\n Someone comfortable challenging assumptions and solving complex problems.\n An ambitious professional with the aspiration to grow into a future business leader.\n Why Join Viceroy? \n Work directly with the CEO and senior leadership.\n Gain exceptional exposure to strategic business decisions.\n Develop a holistic understanding of how a growing real estate business operates.\n Contribute to high-impact projects across multiple business functions.\n Accelerate your professional growth through hands-on learning, ownership and execution.\n Most professionals spend years working towards exposure to the decisions that drive a business. Here, you will be part of those conversations from day one.\n If you are ambitious, intellectually curious and looking for an opportunity that goes beyond a conventional corporate role, we would love to hear from you.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Real Estate",
    "exp_min": null,
@@ -312364,6 +312404,741 @@
     "state": "live",
     "why": ""
    }
+  },
+  {
+   "id": "L2305",
+   "legacy_id": null,
+   "key": "headout|lead data analyst product|bengaluru",
+   "type": "job",
+   "company": "Headout",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Lead Data Analyst, Product",
+   "tier": "3 - APM / Analyst",
+   "location": "Bengaluru, Remote",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "ashby",
+   "source_id": "headout:e2a14513-97ae-4a57-821e-5e3a052f4b1e",
+   "source_url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e",
+   "apply_url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e/application",
+   "sources": [
+    {
+     "source": "ashby",
+     "url": "https://jobs.ashbyhq.com/headout/e2a14513-97ae-4a57-821e-5e3a052f4b1e",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30T07:54:59.831+00:00",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "👩‍💻 THE ROLE\n\nAs Lead Data Analyst, Product you'll own the analytics function for Headout's growth teams and be the strategic partner to growth leadership. This isn't a reporting role; you'll shape how we measure, forecast, and accelerate Headout's acquisition and retention engine. You'll build the intelligence layer that transforms the team by building forecasting systems, dynamic pricing recommendations, and inventory health metrics that they’ll use to make decisions. You'll also mentor analysts, raise the bar on analytical rigor, and ensure insights are not just correct, but trusted and adopted.\n\nWe believe the best analysts own problems, not tasks. You'll be measured by the outcomes you enable, not the dashboards you ship.\n\n\n🌟 WHAT MAKES THE ROLE STAND OUT?\n\n - Shape Growth Intelligence, Not Just Reporting: You'll build systems that help Growth teams anticipate what's coming, not just measure what happened. Forecasting, pricing intelligence, inventory health;  the foundations that turn reactive reporting into proactive decision-making.\n\n - Strategic Partner: You'll partner with Growth leadership on strategy, not just answer their questions. Your analysis will influence how we allocate resources, prioritise markets, and place bets. This is a seat at the table.\n\n - Global Scale, Real Complexity: Headout operates across 100+ cities with different supply mixes, seasonality patterns, and competitive dynamics. You'll decode what scales globally versus what needs local nuance, and build frameworks that work across markets, seasons, and channels.\n\n\n🎯 WHAT SKILLS YOU NEED TO HAVE\n\n - 4-7 years in data analytics, with significant time in growth, marketing, or product analytics in a consumer internet or B2C environment\n\n - Deep understanding of growth mechanics: CAC/LTV, retention curves, funnel conversion, channel efficiency, and how they interact\n\n - Advanced SQL and strong working knowledge of Python for analysis and automation.\n\n - You've led analytics projects end-to-end: scoping, execution, storytelling, and driving adoption",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": true,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 55,
+    "research": null,
+    "total": 55,
+    "reasons": [
+     "3 - APM / Analyst role (+18)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Company on the strong pay/culture list (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "ashby: rule score 55"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2306",
+   "legacy_id": null,
+   "key": "zoca|founder s office strategy and operations|bengaluru",
+   "type": "job",
+   "company": "Zoca",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "https://www.linkedin.com/company/zocaai",
+   "company_note": "",
+   "title": "Founder's Office- Strategy and Operations",
+   "tier": "1 - Strategy & Ops",
+   "location": "Bengaluru, Karnataka, India",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495688304",
+   "source_url": "https://in.linkedin.com/jobs/view/founder-s-office-strategy-and-operations-at-zoca-4495688304",
+   "apply_url": "https://in.linkedin.com/jobs/view/founder-s-office-strategy-and-operations-at-zoca-4495688304",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://in.linkedin.com/jobs/view/founder-s-office-strategy-and-operations-at-zoca-4495688304",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 71,
+    "research": null,
+    "total": 71,
+    "reasons": [
+     "1 - Strategy & Ops role (+40)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 71"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2307",
+   "legacy_id": null,
+   "key": "z47portfolio|eir founder s office|bengaluru",
+   "type": "job",
+   "company": "Z47 Portfolio Company",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "EIR/Founder's office",
+   "tier": "1 - Strategy & Ops",
+   "location": "Bengaluru, Karnataka, India",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495909140",
+   "source_url": "https://in.linkedin.com/jobs/view/eir-founder-s-office-4495909140",
+   "apply_url": "https://in.linkedin.com/jobs/view/eir-founder-s-office-4495909140",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://in.linkedin.com/jobs/view/eir-founder-s-office-4495909140",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 71,
+    "research": null,
+    "total": 71,
+    "reasons": [
+     "1 - Strategy & Ops role (+40)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 71"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2308",
+   "legacy_id": null,
+   "key": "wombswomensoptimummindbodysupport|founder s office associate|bengaluru",
+   "type": "job",
+   "company": "WOMBS - Women's Optimum Mind & Body Support",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "https://www.linkedin.com/company/wombs-women-s-optimum-mind-body-support",
+   "company_note": "",
+   "title": "Founder's Office Associate",
+   "tier": "1 - Strategy & Ops",
+   "location": "Bengaluru, Karnataka, India",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495902406",
+   "source_url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-wombs-women-s-optimum-mind-body-support-4495902406",
+   "apply_url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-wombs-women-s-optimum-mind-body-support-4495902406",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-wombs-women-s-optimum-mind-body-support-4495902406",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 71,
+    "research": null,
+    "total": 71,
+    "reasons": [
+     "1 - Strategy & Ops role (+40)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 71"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2309",
+   "legacy_id": null,
+   "key": "draperu|founder s office associate|india",
+   "type": "job",
+   "company": "DraperU India",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "https://in.linkedin.com/company/draperuindia",
+   "company_note": "",
+   "title": "Founder's Office Associate",
+   "tier": "1 - Strategy & Ops",
+   "location": "Hyderabad, Telangana, India",
+   "location_bucket": "india",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4494511290",
+   "source_url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-draperu-india-4494511290",
+   "apply_url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-draperu-india-4494511290",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-draperu-india-4494511290",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 59,
+    "research": null,
+    "total": 59,
+    "reasons": [
+     "1 - Strategy & Ops role (+40)",
+     "India, outside Bengaluru (+8)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 59"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2310",
+   "legacy_id": null,
+   "key": "firstclub|program manager customer experience|bengaluru",
+   "type": "job",
+   "company": "FirstClub",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "https://in.linkedin.com/company/firstclub-private-limited",
+   "company_note": "",
+   "title": "Program Manager – Customer Experience",
+   "tier": "2 - Product / Program / BD",
+   "location": "Bengaluru, Karnataka, India",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "linkedin",
+   "source_id": "4495925411",
+   "source_url": "https://in.linkedin.com/jobs/view/program-manager-%E2%80%93-customer-experience-at-firstclub-4495925411",
+   "apply_url": "https://in.linkedin.com/jobs/view/program-manager-%E2%80%93-customer-experience-at-firstclub-4495925411",
+   "sources": [
+    {
+     "source": "linkedin",
+     "url": "https://in.linkedin.com/jobs/view/program-manager-%E2%80%93-customer-experience-at-firstclub-4495925411",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 59,
+    "research": null,
+    "total": 59,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)",
+     "Posted in the last week (+5)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "linkedin: rule score 59"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2311",
+   "legacy_id": null,
+   "key": "hdfcbank|product manager|bengaluru",
+   "type": "job",
+   "company": "HDFC Bank",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Product Manager",
+   "tier": "2 - Product / Program / BD",
+   "location": "Bangalore",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "instahyre",
+   "source_id": "509265",
+   "source_url": "https://www.instahyre.com/job-509265-product-manager-at-hdfc-bank-bangalore/",
+   "apply_url": "https://www.instahyre.com/job-509265-product-manager-at-hdfc-bank-bangalore/",
+   "sources": [
+    {
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-509265-product-manager-at-hdfc-bank-bangalore/",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "Personal Banking Services Banking, GTM, Product",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 54,
+    "research": null,
+    "total": 54,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "instahyre: rule score 54"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
+  },
+  {
+   "id": "L2312",
+   "legacy_id": null,
+   "key": "cricbuzz|associate product manager|bengaluru",
+   "type": "job",
+   "company": "Cricbuzz",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Associate Product Manager",
+   "tier": "2 - Product / Program / BD",
+   "location": "Bangalore",
+   "location_bucket": "bengaluru",
+   "work_mode": "",
+   "source": "instahyre",
+   "source_id": "508767",
+   "source_url": "https://www.instahyre.com/job-508767-associate-product-manager-at-cricbuzz-bangalore/",
+   "apply_url": "https://www.instahyre.com/job-508767-associate-product-manager-at-cricbuzz-bangalore/",
+   "sources": [
+    {
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-508767-associate-product-manager-at-cricbuzz-bangalore/",
+     "seen": "2026-11-30"
+    }
+   ],
+   "posted_at": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "open": true,
+   "jd": "Platform for cricket related information A/B Testing, Billing, Checkout, Excel, Payments, Product Management, Product Manager, SQL",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {
+    "stated": null,
+    "min_lpa": null,
+    "max_lpa": null,
+    "basis": "unknown",
+    "source": "",
+    "fit": "Unknown"
+   },
+   "score": {
+    "rules": 54,
+    "research": null,
+    "total": 54,
+    "reasons": [
+     "2 - Product / Program / BD role (+28)",
+     "Bengaluru (+20)",
+     "Experience not stated (+0)",
+     "Pay not stated; needs evidence (+6)"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "new",
+   "outcome": null,
+   "applied_at": null,
+   "apply": {
+    "status": "not_started",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [],
+   "timeline": [
+    {
+     "at": "2026-11-30T16:13:23+05:30",
+     "actor": "lead-scout",
+     "event": "found",
+     "detail": "instahyre: rule score 54"
+    }
+   ],
+   "updated_at": "2026-11-30T16:13:23+05:30"
   }
  ]
 }

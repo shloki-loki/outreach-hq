@@ -1747,7 +1747,7 @@
    "opened_at": "2026-11-30T10:44:31+05:30",
    "last_seen": "2026-11-30T10:44:31+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: Reoon free credits are used up (find-email --recheck says no verifier key or free quota left) and every remaining lead has only guess/catch-all addresses with no score of 80+, so unverified drafts are not allowed. Remedy: Shlok tops up a verifier key or waits for the free daily credits to reset. Do not use --allow-unverified.",
    "resolved_at": null
   },
   {

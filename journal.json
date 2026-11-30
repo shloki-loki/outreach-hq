@@ -17729,6 +17729,15 @@
    "title": "Ran",
    "detail": "outside the sending window; 130 approved email(s) wait for the next run",
    "ref": ""
+  },
+  {
+   "id": "J1971",
+   "at": "2026-11-30T06:38:41+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "LinkedIn people found for 23 jobs (29 contacts), emails found, InMail notes written",
+   "detail": "Shlok signed in to LinkedIn in the built-in browser; Claude read people-search results only (no connects, no messages). Added 29 contacts (recruiter, hiring manager, founder) to 23 qualified jobs that had none. find-email: 8 verified (PhonePe TA, Wedding Company CEO, ShareChat, ExxonMobil, Meesho x2, slice), 3 pattern, the rest guesses; none for Nuclei, CLO, Brew. InMail notes written on 22 (ExxonMobil 82 words, over 80, left). Skipped: Prodigal L0061 (outcome rejected 2026-11-20), EOS IT Solutions (vendor contract at Google), WorkbuddyHR and Abracon (no one found), 3 Amazon roles (no relevant team found). Drafts: GitHub run 46333052898 (no Gemini key locally).",
+   "ref": "46333052898"
   }
  ]
 }

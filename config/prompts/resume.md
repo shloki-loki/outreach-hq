@@ -32,14 +32,17 @@ Rules:
    A JD keyword that is not in the bank stays off the resume: list it under "gaps" instead.
    These bank items are not on his resume yet: {confirmed}. Use at most ONE of them on the whole resume, and
    only one the JD names. They go on a skills line only, never inside a bullet.
-7. Headline: one line under his name naming the job's function in the JD's words, built only from words
-   already on his resume or in the skills bank, separated by " | ". At most 90 characters, no numbers.
-   Example: "Program Management | S&OP | Supply Chain | Inventory Planning".
-8. Plain text only (no LaTeX). ₹, %, &, — are fine.
+7. No headline: the resume never gets a line under his name.
+8. Framings Shlok confirmed are true for these bullets. When the JD asks for one of these terms, you may use it
+   in that bullet (and only that bullet), still keeping every number and staying within rule 3:
+{framings}
+9. Write like Shlok, not like a resume generator: plain verbs, no buzzword strings, no "leveraging",
+   "spearheaded", "robust", "seamless", "cutting-edge", "dynamic". A recruiter must not be able to tell
+   the line was rewritten by a tool.
+10. Plain text only (no LaTeX). ₹, %, &, — are fine.
 
 Return JSON only, in exactly this shape:
-{{"headline": "...",
- "bullets": {{"ola-3": "rewritten text with **bold** numbers", "...": "..."}},
+{{"bullets": {{"ola-3": "rewritten text with **bold** numbers", "...": "..."}},
  "order": {{"ola": ["ola-3", "ola-1", "..."], "beltech": ["..."]}},
  "projects": ["outreach", "superr", "cate", "mirrorbot"],
  "skills": {{"Strategy and Operations": ["..."], "Business Tools": ["..."], "Tech and AI": ["..."]}},

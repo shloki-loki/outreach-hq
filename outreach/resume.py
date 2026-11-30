@@ -1,7 +1,7 @@
 """A resume tailored to one job description (Shlok, 2026-11-29).
 
 Shlok's own LaTeX resume (config/resume/base.tex) is the only source. For each job a model writes a *plan*:
-bullets reworded in the JD's language, bullets and projects reordered, a one-line headline, and the skills
+bullets reworded in the JD's language, bullets and projects reordered, no headline (Shlok, 2026-11-30), and the skills
 lines picked from config/resume/skills.toml. This module never trusts the plan: `check_plan` throws out any
 rewrite that adds a number, a tool or a claim the original bullet does not have, so the tailored resume says
 nothing the base resume does not. Then `build` renders the LaTeX, compiles it with tectonic, keeps it to one
@@ -118,6 +118,23 @@ def confirmed_skills() -> list[str]:
     return [s for line in data["line"] for s in line.get("confirmed", [])]
 
 
+# Bumped when the tailoring rules change, so every older tailored resume is rebuilt (2026-11-30: no headline,
+# confirmed framings from config/resume/facts.toml).
+RULES = "2026-11-30-no-headline"
+
+
+def framings() -> dict[str, list[str]]:
+    """Terms Shlok confirmed describe a bullet's work (config/resume/facts.toml, 2026-11-30)."""
+    try:
+        return load_config("resume/facts").get("framings", {})
+    except FileNotFoundError:
+        return {}
+
+
+def framings_text() -> str:
+    return "\n".join(f"  {bid}: {', '.join(terms)}" for bid, terms in framings().items()) or "  (none)"
+
+
 def skill_bank() -> dict[str, list[str]]:
     data = tomllib.loads(SKILLS.read_text(encoding="utf-8"))
     return {line["label"]: [*line.get("have", []), *line.get("confirmed", []), *line.get("stretch", [])]
@@ -222,18 +239,8 @@ def check_plan(plan: dict, parsed: dict | None = None, jd: str = "") -> tuple[di
             picked.pop()
         if picked:
             clean["skills"][line["label"]] = picked
-    headline = (plan.get("headline") or "").strip()
-    if headline:
-        vocab = ats.normalise(" ".join([b["text"] for blk in parsed["blocks"] for b in blk["bullets"]]
-                                       + [blk["header"] for blk in parsed["blocks"]]
-                                       + [i for items in bank.values() for i in items]
-                                       + ["Founder's Office Strategy Operations IIT Guwahati Product Program Business "
-                                          "Analyst Analytics Manager Management Planning Growth"])).split()
-        stray = [w for w in ats.normalise(headline).split() if w not in vocab and w not in "|&/·-"]
-        if len(headline) > 95 or _numbers(headline) or NEVER.search(headline) or stray:
-            notes.append(f"headline refused ({'words not on the resume: ' + ', '.join(stray) if stray else 'too long or claims too much'})")
-        else:
-            clean["headline"] = headline
+    if (plan.get("headline") or "").strip():     # Shlok, 2026-11-30: "drop the headline everywhere"
+        notes.append("headline left out: no resume gets a headline")
     return clean, notes
 
 
@@ -444,7 +451,7 @@ def prompt(jd: str, title: str, company: str) -> str:
         title=title or "(not given)", company=company or "(not given)", jd=jd[:9000],
         blocks=json.dumps(blocks, ensure_ascii=False, indent=1),
         skills=json.dumps(skill_bank(), ensure_ascii=False, indent=1),
-        confirmed=", ".join(confirmed_skills()) or "(none)",
+        confirmed=", ".join(confirmed_skills()) or "(none)", framings=framings_text(),
         gaps=", ".join(gaps) or "(none)", never=", ".join(profile["positioning"]["never_claim"]))
 
 
@@ -468,7 +475,7 @@ def save(lead_id: str, result: dict, by: str) -> dict:
     summary = {"made_at": now_iso(), "by": by, "base": base_hash(), "score": result["score"],
                "base_score": result["base_score"], "missing": result["missing"][:10], "changes": result["changes"],
                "change_list": result.get("change_list", [])[:14], "pages": result["pages"], "pdf": f"resumes/{lead_id}.pdf", "notes": result["notes"][:12],
-               "headline": result["plan"].get("headline", "")}
+               "rules": RULES}
 
     def change() -> dict:
         leads = store.load("leads")
@@ -491,7 +498,7 @@ def queue(limit: int) -> list[dict]:
     leads = [l for l in store.load("leads")["leads"]
              if l.get("type") == "job" and l.get("stage") == "qualified" and l.get("open") is not False
              and not l.get("applied_at") and ((l.get("resume") or {}).get("base") != current
-                                              or "change_list" not in l["resume"])]  # made before 2026-11-30
+                                              or l["resume"].get("rules") != RULES)]  # older rules: rebuild
     leads.sort(key=lambda l: -((l.get("score") or {}).get("total") or 0))
     return leads[:limit]
 

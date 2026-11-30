@@ -18431,6 +18431,15 @@
    "title": "Diagnosis: Sending M1448 failed (30 Nov 18:11)",
    "detail": "Cause: Gmail SMTP connection interrupted mid-send, same as I0127. The email is not in Gmail Sent so nothing went out. Remedy: press Retry on M1448 on the Approvals page (together with M1438). Not auto-fixable in a scheduled run.",
    "ref": "I0128"
+  },
+  {
+   "id": "J2049",
+   "at": "2026-11-30T20:12:43+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Failed sends 30 Nov: M1438 and M1448",
+   "detail": "Checked message list: both are followup1 (followup-v1) messages, status failed, error 'send interrupted, not in Gmail Sent folder'. M1438 claimed 17:40 IST, issue raised 18:10 (SMTP read timeout). M1448 claimed 18:11 and was still 'sending' at the 19:20 supervisor/check, which marked that run failed; it is failed now. Only 2 failures out of 119 sent today, both SMTP timeouts. Nothing has been resent, so there is no double-send risk until Shlok presses Retry.",
+   "ref": "I0127"
   }
  ]
 }

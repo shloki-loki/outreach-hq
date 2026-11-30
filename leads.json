@@ -51877,7 +51877,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Adarsh Kumar",
+     "title": "Data Scientist II, Kaleidofin",
+     "role_type": "employee",
+     "linkedin_url": "https://www.linkedin.com/in/adarsh2350/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "IIT Guwahati alum at Kaleidofin; ask for a referral or the PM hiring lead (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -51903,9 +51918,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 63 -> 66"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Adarsh Kumar (employee, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:59:52+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -198806,7 +198827,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Srikar Arekatla",
+     "title": "Senior Strategy and Operations Manager, Revolut",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/srikar-arekatla/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior S&O manager at Revolut India (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -198832,9 +198868,15 @@
      "actor": "people-finder",
      "event": "people",
      "detail": "0 people found on LinkedIn"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Srikar Arekatla (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-27T14:59:05+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -238872,7 +238914,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Pushkar Dongare",
+     "title": "Senior Product Manager, MoEngage",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/pushkardongare/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior PM at MoEngage (ex-Zynga), likely hiring PM-1s (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Ashwin Srinivasan",
+     "title": "VP Product, MoEngage",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/ashwin-srinivasan/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "VP Product at MoEngage (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -238910,9 +238981,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 62 -> 62"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Pushkar Dongare (hiring_manager, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Ashwin Srinivasan (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:52:15+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -244385,7 +244468,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Sagar Sonak",
+     "title": "Product, Branch International",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/sagarsonak/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Product at Branch International, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -244405,9 +244503,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 62: qualified"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Sagar Sonak (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T13:31:59+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -247994,7 +248098,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Juhi Roy",
+     "title": "Campus Recruiting & Talent Acquisition, ExxonMobil",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/jroy190/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Runs AP projects campus recruiting and TA at ExxonMobil Bengaluru; the role is a Capability Connect 2026 intake (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -248056,9 +248175,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 64 -> 68"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Juhi Roy (recruiter, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:58:19+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -253363,7 +253488,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Nikhil Sridhar",
+     "title": "Principal Product Manager - Technical, Amazon Pharmacy",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/nikhilsridhar/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Principal PM-T in Amazon Pharmacy, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -253407,9 +253547,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 73 -> 78"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Nikhil Sridhar (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:59:25+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -254738,7 +254884,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Sandeep Mittal",
+     "title": "Lead Product Manager, MakeMyTrip",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/sandeepm31/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Lead PM for search, discovery and growth at MakeMyTrip; the APM role is Growth and Commons (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -254764,9 +254925,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 63 -> 67"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Sandeep Mittal (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:52:43+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -255191,7 +255358,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Adarsh Pandey",
+     "title": "Co-Founder & CTO, Nuclei",
+     "role_type": "founder",
+     "linkedin_url": "https://www.linkedin.com/in/adarshpandey-nuclei/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Co-founder and CTO of Nuclei, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Tanpreet Singh Sehgal",
+     "title": "Chief Product Officer, Nuclei",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/tanpreetsinghsehgal/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "CPO at Nuclei; the APM/PM role reports into product (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -255211,9 +255407,21 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 62: qualified"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Adarsh Pandey (founder, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Tanpreet Singh Sehgal (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-28T22:46:39+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -263818,7 +264026,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Pawan Gupta",
+     "title": "Co-founder & CEO, The Wedding Company",
+     "role_type": "founder",
+     "linkedin_url": "https://www.linkedin.com/in/pguptasloan/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Co-founder and CEO; category team reports into leadership at this size (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -263856,9 +264079,15 @@
      "actor": "resume-tailor (gemini-3.5-flash)",
      "event": "resume tailored",
      "detail": "ATS 59 -> 57"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Pawan Gupta (founder, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:50:27+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -272380,7 +272609,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Gaurav Sagar",
+     "title": "Senior Product Manager, Zynga",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/gaurav-sagar/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior PM at Zynga Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Sai Pawan",
+     "title": "Senior Product Manager, Zynga",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/sai-pawan-b04474123/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior PM at Zynga Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -272418,9 +272676,21 @@
      "actor": "shlok",
      "event": "applied_undone",
      "detail": ""
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Gaurav Sagar (hiring_manager, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Sai Pawan (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-24T20:43:37+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -278698,7 +278968,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Ankur Singla",
+     "title": "Founder and CEO, Brew",
+     "role_type": "founder",
+     "linkedin_url": "https://www.linkedin.com/in/ankursingla1/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Founder and CEO of Brew; the role is his Founder's Office (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Shivayu Gupta",
+     "title": "Founder's Office, Brew",
+     "role_type": "employee",
+     "linkedin_url": "https://www.linkedin.com/in/shivayu-gupta/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Already in Brew's Founder's Office (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -278730,9 +279029,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 74 -> 81"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Ankur Singla (founder, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Shivayu Gupta (employee, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:51:18+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-25T04:32:04+05:30",
    "live_check": {
@@ -282085,7 +282396,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Divya Mishra",
+     "title": "Employee Experience Manager, CLO Virtual Fashion",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/divs3003/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "People team at CLO Virtual Fashion, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -282111,9 +282437,15 @@
      "actor": "people-finder",
      "event": "people",
      "detail": "0 people found on LinkedIn"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Divya Mishra (recruiter, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-26T03:47:19+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -283813,7 +284145,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Sahana Bhat",
+     "title": "Senior Program Manager, Leap (CEO's Office)",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/sahanabhat1994/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior program manager in Leap's CEO's Office, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -283839,9 +284186,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 59 -> 63"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Sahana Bhat (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:53:10+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "live",
@@ -285789,7 +286142,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Gopal Kumar",
+     "title": "Product, super.money",
+     "role_type": "employee",
+     "linkedin_url": "https://www.linkedin.com/in/kumargopal11/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Product at super.money, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -285815,9 +286183,15 @@
      "actor": "people-finder",
      "event": "people",
      "detail": "0 people found on LinkedIn"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Gopal Kumar (employee, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-26T03:47:13+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:13+05:30",
    "live_check": {
@@ -288388,7 +288762,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Kartik Nawal",
+     "title": "Senior Product Manager, FRND",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/kartiknawal/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior PM at FRND; an APM would likely work under a senior PM (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -288426,9 +288815,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 52 -> 52"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Kartik Nawal (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:57:38+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:46:52+05:30",
    "live_check": {
@@ -292273,7 +292668,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Anita Kumari",
+     "title": "Talent Acquisition, PhonePe",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/anita-kumari-1579a587/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Recruiter at PhonePe, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Himanshu Gupta",
+     "title": "Product, PhonePe",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/iamhgupta/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Product at PhonePe, Bengaluru; likely on the hiring panel (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -292311,9 +292735,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 57 -> 63"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Anita Kumari (recruiter, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Himanshu Gupta (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:57:11+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -293418,7 +293854,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Animesh Suman",
+     "title": "Product Leader, ShareChat",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/animesh-suman-a2627951/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Product leader at ShareChat; ex-InsuranceDekho like Shlok (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -293456,9 +293907,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 76 -> 76"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Animesh Suman (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:50:48+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -295226,7 +295683,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Akshika Verma",
+     "title": "Senior Product Manager, Kirana Club",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/akshikaverma/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior PM at Kirana Club; catalog program sits close to product (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -295264,9 +295736,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 59 -> 68"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Akshika Verma (hiring_manager, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:51:31+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -295746,7 +296224,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Prerna Mahato",
+     "title": "Lead Talent Partner, Meesho (Kirana Club)",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/prerna-mahato-0101/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Lead talent partner at Meesho building the Kirana Club team (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -295784,9 +296277,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 65 -> 76"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Prerna Mahato (recruiter, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:59:38+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -295961,7 +296460,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Prerna Mahato",
+     "title": "Lead Talent Partner, Meesho (Kirana Club)",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/prerna-mahato-0101/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Lead talent partner at Meesho building the Kirana Club team (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -296005,9 +296519,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 72 -> 76"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Prerna Mahato (recruiter, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:58:33+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -301125,7 +301645,36 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Vaibhav Singhal",
+     "title": "Head of Digital Credit Risk, slice",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/vaibhav2909/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Heads digital credit risk at slice; the BA role is in credit risk strategy (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    },
+    {
+     "id": "C2",
+     "name": "Amit Singh",
+     "title": "Credit Risk Strategy, slice",
+     "role_type": "employee",
+     "linkedin_url": "https://www.linkedin.com/in/amitsingh1997/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Works in credit risk strategy at slice (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -301157,9 +301706,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 72"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Vaibhav Singhal (hiring_manager, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Amit Singh (employee, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:58:46+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -305397,7 +305958,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Madhurima Sarkar",
+     "title": "Senior Talent Acquisition Specialist, Square Yards",
+     "role_type": "recruiter",
+     "linkedin_url": "https://www.linkedin.com/in/madhurima-sarkar-58a86a233/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Senior recruiter at Square Yards, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -305423,9 +305999,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 68 -> 78"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Madhurima Sarkar (recruiter, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T22:51:46+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -306681,7 +307263,22 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Harshita Rane",
+     "title": "Product Manager, mCaffeine",
+     "role_type": "employee",
+     "linkedin_url": "https://www.linkedin.com/in/harshitarane/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "PM at mCaffeine, Mumbai (found by Claude on LinkedIn, 2026-11-30)",
+     "found_at": "2026-11-30T06:27:57+05:30",
+     "found_via": "linkedin-search"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -306701,9 +307298,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 62: qualified"
+    },
+    {
+     "at": "2026-11-30T06:27:57+05:30",
+     "actor": "people-finder",
+     "event": "contact_added",
+     "detail": "Harshita Rane (employee, LinkedIn search)"
     }
    ],
-   "updated_at": "2026-11-29T20:53:44+05:30",
+   "updated_at": "2026-11-30T06:27:57+05:30",
    "reject_reason": null
   },
   {

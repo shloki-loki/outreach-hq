@@ -17999,6 +17999,15 @@
    "title": "Top unresearched leads are mostly closed or unreadable",
    "detail": "Of the 12 best-scored unresearched leads, 4 LinkedIn URLs return 404, 4+ Instahyre pages return 403, and Naukri pages (L2222, L1895) render no JD without JS. Also python3 -m outreach scout printed nothing and the lead-scout/scrape timestamp did not change during this run.",
    "ref": "I0124"
+  },
+  {
+   "id": "J2001",
+   "at": "2026-11-30T09:39:20+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "ref": ""
   }
  ]
 }

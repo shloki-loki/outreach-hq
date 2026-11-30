@@ -18449,6 +18449,15 @@
    "title": "Today's sends and bounces, 30 Nov",
    "detail": "119 sent today: 68 followup-v1, 51 founder-v2 (all before the 11:57 pause of first emails; none of founder-v2 or job-apply-v1 sent after that, confirmed from the 12:23, 14:01, 18:11 runs being follow-ups only). Today 2 bounces, both founder-v2 addresses graded verified: M1348 dushyant@swishclub.in (08:37) and M1359 rhythm@easyeat.ai (09:00). Overall 55 bounces of 1145 sent = 4.8%, under the 5% line, and not more than 2 today, so no new bounce issue. Verified-grade addresses are still bouncing (see I0028).",
    "ref": ""
+  },
+  {
+   "id": "J2051",
+   "at": "2026-11-30T20:12:50+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Mac and GitHub Actions both sending",
+   "detail": "git -C data log shows send commits from two clocks interleaved: Actions (+0000, e.g. M1439-M1449 at 12:26-12:41 UTC) and the Mac (+0530, M1448 claimed 18:11 IST = 12:41 UTC, 28 seconds before Actions claimed M1449). No duplicate sends and no repair commits seen, so the claim step works, but two senders at once is how an interrupted send could be misreported. Worth knowing before M1438/M1448 are retried.",
+   "ref": ""
   }
  ]
 }

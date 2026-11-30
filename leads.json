@@ -297800,9 +297800,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 64"
+    },
+    {
+     "at": "2026-11-30T06:49:31+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 66 -> 68"
     }
    ],
-   "updated_at": "2026-11-29T22:51:02+05:30",
+   "updated_at": "2026-11-30T06:49:31+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -297810,24 +297816,32 @@
    },
    "reject_reason": null,
    "resume": {
-    "made_at": "2026-11-29T22:51:02+05:30",
+    "made_at": "2026-11-30T06:49:30+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
-    "score": 64,
+    "base": "5d52b7de03",
+    "score": 68,
     "base_score": 66,
     "missing": [
      "business analysis",
-     "sql",
-     "tableau",
      "communication",
      "analytical",
      "ambiguity",
      "delivery network",
+     "long-term forecasting",
      "amazon's last",
      "delivery speed",
-     "future demands"
+     "future demands",
+     "demands ensuring"
     ],
-    "changes": 2,
+    "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Supply Chain Management | Demand Planning | S&OP | Program Management\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Demand Planning; left out Working capital, GTM",
+     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Workflow Automation, Generative AI; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: forecasting"
+    ],
     "pages": 1,
     "pdf": "resumes/L2199.pdf",
     "notes": [],

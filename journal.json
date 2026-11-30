@@ -17675,6 +17675,15 @@
    "title": "Ran",
    "detail": "outside the sending window; 130 approved email(s) wait for the next run",
    "ref": ""
+  },
+  {
+   "id": "J1965",
+   "at": "2026-11-30T05:55:25+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "Email A/B v2: Regards sign-off, resume on every first email; confirmed skills; resume change list",
+   "detail": "Shlok 2026-11-30. Cold emails end with the portfolio link then 'Regards, Shlok Agrawal' (signature block removed). Every first email attaches the job's tailored PDF, else the base PDF (rebuilt from base.tex; the October one was stale). Each sent email is stamped email_version=v2 plus its attachment; 'python3 -m outreach ab' shows reply rates by version and play (earlier emails count as v1). Power BI, JIRA, Looker, Figma confirmed: at most one per resume, only when the JD names it, never inside a bullet. Each tailored resume stores change_list, shown at the top of the job page. 141 tests pass. Not tested: a real send with the attachment.",
+   "ref": "5f8de11c"
   }
  ]
 }

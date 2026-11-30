@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T14:39:52+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
-   "stats": {
-    "sent": 10,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-28T14:45:10+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3478,6 +3468,19 @@
     "bounces": 1,
     "settled": 0,
     "followups_due": 1
+   }
+  },
+  {
+   "at": "2026-11-30T13:38:47+05:30",
+   "agent": "live-check",
+   "ok": true,
+   "summary": "1346 postings checked: 304 live, 9 moved to the Bin, 1779 could not be checked, 1 confirmed on the company's careers page",
+   "stats": {
+    "checked": 1346,
+    "live": 304,
+    "binned": 9,
+    "unknown": 1779,
+    "confirmed_on_careers_page": 1
    }
   }
  ]

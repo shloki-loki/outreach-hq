@@ -248105,10 +248105,10 @@
      "title": "Campus Recruiting & Talent Acquisition, ExxonMobil",
      "role_type": "recruiter",
      "linkedin_url": "https://www.linkedin.com/in/jroy190/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "juhi.roy@exxonmobil.com",
+     "email_status": "verified",
+     "email_source": "reoon confirmed the mailbox",
+     "confidence": 90,
      "why": "Runs AP projects campus recruiting and TA at ExxonMobil Bengaluru; the role is a Capability Connect 2026 intake (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -248181,9 +248181,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Juhi Roy (recruiter, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:29:58+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Juhi Roy: juhi.roy@exxonmobil.com (verified, 90)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:29:58+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

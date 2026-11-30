@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T11:31:25+05:30",
-   "agent": "send-track",
-   "ok": true,
-   "summary": "0 emails drafted, 0 referral notes, 0 application kits; 3 skipped (L0105 Zamp, L1556 Nat Habit, L0077 Composio: catch-all addresses, score under 80, recheck hung)",
-   "stats": {}
-  },
-  {
    "at": "2026-11-28T11:54:00+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3521,6 +3514,16 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 5
+   }
+  },
+  {
+   "at": "2026-11-30T08:41:15+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "stats": {
+    "sent": 10,
+    "failed": 0
    }
   }
  ]

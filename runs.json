@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T16:27:03+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-28T16:28:31+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3518,6 +3505,16 @@
    "stats": {
     "alerts": 2,
     "open_work": 170
+   }
+  },
+  {
+   "at": "2026-11-30T19:27:32+05:30",
+   "agent": "send-track/send",
+   "ok": false,
+   "summary": "sent 7, failed 1. nothing approved is waiting",
+   "stats": {
+    "sent": 7,
+    "failed": 1
    }
   }
  ]

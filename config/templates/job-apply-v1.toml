@@ -5,7 +5,7 @@
 
 id = "job-apply-v1"
 audience = "jobs"
-active = true
+active = false   # paused 2026-11-30 by Shlok ("dont send any cold mails right now"): he is changing the wording first
 approved_by = "Shlok, in chat on 2026-11-19 (resume line 2026-11-30)"
 per_day = 30
 per_lead = 2

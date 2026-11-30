@@ -26,6 +26,12 @@ class CampaignTests(unittest.TestCase):
         for target in (patch.object(store, "DATA_DIR", Path(temp.name) / "data"), patch.object(store, "sync", lambda *a, **k: None)):
             target.start()
             self.addCleanup(target.stop)
+        # founder-v2 may be paused in config (Shlok paused first emails on 2026-11-30); these tests run it switched on
+        real_load = campaign.load
+        loader = patch.object(campaign, "load",
+                              lambda i: dict(real_load(i), active=True) if i == "founder-v2" else real_load(i))
+        loader.start()
+        self.addCleanup(loader.stop)
         store.save("leads", {"leads": [
             lead(1, [person("C1", "Asha Rao", "asha@co1.com", title="Co-Founder & CTO"),
                      person("C2", "Dr. Vikram Shah", "vikram@co1.com", title="Co-Founder & CEO"),
@@ -123,7 +129,7 @@ class CampaignTests(unittest.TestCase):
         self.assertFalse(campaign.load("founder-v1").get("active"))
         active = [p.stem for p in (campaign.CONFIG_DIR / "templates").glob("*.toml")
                   if campaign.load(p.stem).get("active") and campaign.load(p.stem).get("audience") == "founders"]
-        self.assertEqual(active, ["founder-v2"])
+        self.assertEqual(active, ["founder-v2"])          # setUp switches founder-v2 on; the file may have it paused
 
     def test_queue_targets_every_listed_address_round_robin_and_skips_the_unsafe(self):
         result = campaign.queue("founder-v2")
@@ -170,7 +176,7 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(self.order(), ["vikram@co1.com", "neha@co2.com"])
         self.add_old("M0101", "vikram@co1.com", "skipped", "campaign stopped")
         with patch.object(campaign, "load", lambda t: {**campaign.tomllib.load(open(
-                campaign.CONFIG_DIR / "templates" / f"{t}.toml", "rb")), "per_day": 2}):
+                campaign.CONFIG_DIR / "templates" / f"{t}.toml", "rb")), "per_day": 2, "active": True}):
             result = campaign.requeue("founder-v2")
             self.assertEqual((result["pulled_back"], result["queued"]["queued"]), (2, 2))
             self.assertEqual(self.order(), ["neha@co2.com", "asha@co1.com"])          # vikram now waits at the back

@@ -238927,10 +238927,10 @@
      "title": "Senior Product Manager, MoEngage",
      "role_type": "hiring_manager",
      "linkedin_url": "https://www.linkedin.com/in/pushkardongare/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "pushkar.dongare@moengage.com",
+     "email_status": "guess",
+     "email_source": "most likely pattern (first.last), not verified",
+     "confidence": 35,
      "why": "Senior PM at MoEngage (ex-Zynga), likely hiring PM-1s (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -238941,10 +238941,10 @@
      "title": "VP Product, MoEngage",
      "role_type": "hiring_manager",
      "linkedin_url": "https://www.linkedin.com/in/ashwin-srinivasan/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "ashwin.srinivasan@moengage.com",
+     "email_status": "guess",
+     "email_source": "most likely pattern (first.last), not verified",
+     "confidence": 35,
      "why": "VP Product at MoEngage (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -238999,9 +238999,21 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Ashwin Srinivasan (hiring_manager, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:32:45+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Pushkar Dongare: pushkar.dongare@moengage.com (guess, 35)"
+    },
+    {
+     "at": "2026-11-30T06:32:45+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Ashwin Srinivasan: ashwin.srinivasan@moengage.com (guess, 35)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:32:45+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

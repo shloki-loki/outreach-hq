@@ -245581,8 +245581,8 @@
    },
    "score": {
     "rules": 66,
-    "research": 42,
-    "total": 52,
+    "research": 75,
+    "total": 71,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -245592,24 +245592,33 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "Product Manager 2 at Curefit in Bengaluru, asks 3+ years experience; your background is 1.3 years in operations and supply chain.",
-    "fit_notes": "The posting asks for '3+ years of experience in product management, ideally within consumer or enterprise applications where operational complexity meets user empathy' and a bachelor's or master's degree from a highly regarded institution. Your IIT Guwahati background satisfies the tier 1 education requirement, and your technical internship at InsuranceDekho [idekho] involved building a Flask REST API and Chrome extension, but your main experience is in operations and supply chain ([sop], [ceo-coo]) rather than the requested 3+ years of PM experience.",
-    "pay_notes": "Pay not stated in the job posting.",
-    "culture_notes": "Curefit (Cult.fit) is a well-known health and fitness brand in India, but specific Glassdoor or AmbitionBox ratings were not provided in the search notes.",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": "2026-11-19T23:16:48+05:30",
+    "done": true,
+    "headline": "Product Manager 2 at Curefit for operations excellence, asks 3+ yrs; your S&OP and supply chain optimization work maps directly.",
+    "fit_notes": "The posting asks for \"3+ years of experience in product management, ideally within consumer\". While Shlok has about 1.3 years of experience and is a generalist rather than a traditional PM, his supply chain and operations experience at Ola Electric maps well to this operations excellence role. He built workflow and optimization systems that directly intersect with physical operations and technology, answering the need for translating operational complexity into product solutions. He does not have an MBA, but none is required.",
+    "pay_notes": "Pay is not stated in the posting or fetched evidence.",
+    "culture_notes": "Curefit is eyeing a ₹2,500 Cr IPO [S1]. No specific culture flags or rating details were found in the provided evidence.",
+    "hook": "Curefit is reportedly eyeing a ₹2,500 Cr IPO as it strengthens its board [S1].",
+    "hook_source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUZ0dDRvWDRSek55ejZQSEhtWmJaX0RxZGpGc0tadTlqYlB0UGNJVHkzMkRpOWxNS2hEYThHcWtsRjFjT0JTalRsa2l5QzNMaTZHbnlXb3ZtaDh3Tk5iZGRzSGpNV3EyZDBVSXd4TFduYXZKWXhITnVPV0ZIR0FHbmpLamJNQzN5bmp2UjFHci1hZ1pDUUZ4UHJR?oc=5",
+    "researched_at": "2026-11-30T15:05:40+05:30",
     "by": "research-worker",
-    "sources": [],
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Curefit Eyes ₹2,500 Cr IPO, Strengthens Board - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUZ0dDRvWDRSek55ejZQSEhtWmJaX0RxZGpGc0tadTlqYlB0UGNJVHkzMkRpOWxNS2hEYThHcWtsRjFjT0JTalRsa2l5QzNMaTZHbnlXb3ZtaDh3Tk5iZGRzSGpNV3EyZDBVSXd4TFduYXZKWXhITnVPV0ZIR0FHbmpLamJNQzN5bmp2UjFHci1hZ1pDUUZ4UHJR?oc=5"
+     }
+    ],
     "matched_facts": [
-     "idekho"
+     "msl",
+     "o2d",
+     "sop",
+     "ceo-coo"
     ],
     "review": "pending",
     "model": "gemini-3.8-flash",
-    "evidence_model": "gemini-2.5-flash"
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -245645,9 +245654,15 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-11-30T15:05:40+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 71: qualified"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
+   "updated_at": "2026-11-30T15:05:40+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",

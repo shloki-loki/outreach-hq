@@ -249566,9 +249566,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Juhi Roy queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T15:11:39+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 64 -> 68"
     }
    ],
-   "updated_at": "2026-11-30T10:42:16+05:30",
+   "updated_at": "2026-11-30T15:11:39+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -249583,9 +249589,9 @@
     "reason": "experience not stated"
    },
    "resume": {
-    "made_at": "2026-11-30T06:48:41+05:30",
+    "made_at": "2026-11-30T15:11:39+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
+    "base": "26882879e2",
     "score": 68,
     "base_score": 64,
     "missing": [
@@ -249600,22 +249606,20 @@
      "supply issues",
      "what's possible"
     ],
-    "changes": 0,
+    "changes": 2,
     "change_list": [
-     "Headline added under your name: \"S&OP | Supply Chain Management | Demand Planning | Inventory Planning\"",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", now says forecasting",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: analysing, data, unlock, reduce",
      "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Sales: \"Accelerated festival revenue by 30%, curating...\" moved to the top",
      "Skills, Strategy and Operations: added S&OP, Demand Planning; left out Working capital, GTM",
-     "Skills, Business Tools: left out SAP Ariba, SQL, Notion",
-     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Generative AI; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, SQL, Tableau, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Generative AI; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
      "Keywords the ATS now finds: forecasting"
     ],
     "pages": 1,
     "pdf": "resumes/L1806.pdf",
-    "notes": [
-     "skills 'Tech and AI': not in the skills bank, left out: SQL"
-    ],
-    "headline": "S&OP | Supply Chain Management | Demand Planning | Inventory Planning"
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

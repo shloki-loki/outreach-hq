@@ -18089,6 +18089,15 @@
    "title": "send-track 30 Nov: no draftable leads, verifier quota gone",
    "detail": "All 12 top leads have only guess/catch-all addresses; find-email --recheck returns 'no verifier key or free quota left' (tried L2131, L1734, L1856). No lead scores 80+, so --allow-unverified is not allowed. Referral match found 0 connections. Remaining apply pages are LinkedIn/Instahyre and not readable.",
    "ref": "I0125"
+  },
+  {
+   "id": "J2011",
+   "at": "2026-11-30T10:44:35+05:30",
+   "by": "send-track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "0 emails drafted, 0 referral notes, 2 application kits (L2190 Meesho, L0077 Composio); 12 leads skipped: only guess/catch-all addresses, verifier quota exhausted, none score 80+; other apply pages are LinkedIn/Instahyre and unreadable",
+   "ref": ""
   }
  ]
 }

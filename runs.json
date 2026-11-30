@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T13:45:11+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-28T14:01:04+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3523,6 +3510,13 @@
     "sent": 10,
     "failed": 0
    }
+  },
+  {
+   "at": "2026-11-30T10:44:35+05:30",
+   "agent": "send-track",
+   "ok": true,
+   "summary": "0 emails drafted, 0 referral notes, 2 application kits (L2190 Meesho, L0077 Composio); 12 leads skipped: only guess/catch-all addresses, verifier quota exhausted, none score 80+; other apply pages are LinkedIn/Instahyre and unreadable",
+   "stats": {}
   }
  ]
 }

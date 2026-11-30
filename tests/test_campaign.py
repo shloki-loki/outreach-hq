@@ -323,6 +323,27 @@ class FollowupAndJobTemplateTests(unittest.TestCase):
         self.assertEqual(queued[0]["subject"], "Application: Strategy & Ops (Founder's Office)")
         self.assertFalse(queued[0]["speculative"])
 
+    def test_one_recruiter_hiring_for_two_jobs_gets_one_email(self):
+        # 2026-11-30: a Meesho recruiter on two Kirana Club roles was queued twice in one run
+        self.activate("job-apply-v1")
+        job = lambda i, c: lead(i, c, type="job", source="linkedin_post", stage="qualified", title="Assistant Program Manager")
+        store.save("leads", {"leads": [job(1, [person("C1", "Prerna M", "p@meesho.com", role="recruiter")]),
+                                       job(2, [person("C1", "Prerna M", "p@meesho.com", role="recruiter")])]})
+        store.save("suppression", {"emails": {}})
+        store.save("messages", {"messages": []})
+        campaign.queue("job-apply-v1")
+        queued = [m for m in store.load("messages")["messages"] if m.get("template") == "job-apply-v1"]
+        self.assertEqual([m["to"] for m in queued], ["p@meesho.com"])
+
+    def test_sender_never_sends_a_second_first_email_to_one_address(self):
+        store.save("messages", {"messages": [
+            self.sent("M0001", "L0001", 0, to="p@meesho.com", contact="C1"),
+            {"id": "M0002", "lead_id": "L0002", "contact_id": "C1", "to": "p@meesho.com", "kind": "cold",
+             "status": "approved", "approved_at": now().isoformat(), "email_status": "verified"}]})
+        message, _ = send.pick_next(load_config("settings"), 0)
+        self.assertIsNone(message)
+        self.assertEqual(store.find(store.load("messages")["messages"], "M0002")["status"], "skipped")
+
 
 class VerifierRotationTest(unittest.TestCase):
     def test_most_quota_left_goes_first_and_used_up_ones_are_skipped(self):

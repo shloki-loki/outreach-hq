@@ -27529,9 +27529,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 67 -> 67"
+    },
+    {
+     "at": "2026-11-30T06:49:43+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 67 -> 67"
     }
    ],
-   "updated_at": "2026-11-29T20:59:12+05:30",
+   "updated_at": "2026-11-30T06:49:43+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -27553,9 +27559,9 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T20:59:11+05:30",
+    "made_at": "2026-11-30T06:49:43+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "5d52b7de03",
     "score": 67,
     "base_score": 67,
     "missing": [
@@ -27570,10 +27576,19 @@
      "data-driven decision",
      "identify high-impact"
     ],
-    "changes": 1,
+    "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Program Management | S&OP | Supply Chain | Analytics\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, Tableau, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
+    ],
     "pages": 1,
     "pdf": "resumes/L0181.pdf",
-    "notes": [],
+    "notes": [
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
+    ],
     "headline": "Program Management | S&OP | Supply Chain | Analytics"
    }
   },

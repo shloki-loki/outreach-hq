@@ -17684,6 +17684,15 @@
    "title": "Email A/B v2: Regards sign-off, resume on every first email; confirmed skills; resume change list",
    "detail": "Shlok 2026-11-30. Cold emails end with the portfolio link then 'Regards, Shlok Agrawal' (signature block removed). Every first email attaches the job's tailored PDF, else the base PDF (rebuilt from base.tex; the October one was stale). Each sent email is stamped email_version=v2 plus its attachment; 'python3 -m outreach ab' shows reply rates by version and play (earlier emails count as v1). Power BI, JIRA, Looker, Figma confirmed: at most one per resume, only when the JD names it, never inside a bullet. Each tailored resume stores change_list, shown at the top of the job page. 141 tests pass. Not tested: a real send with the attachment.",
    "ref": "5f8de11c"
+  },
+  {
+   "id": "J1966",
+   "at": "2026-11-30T05:57:53+05:30",
+   "by": "claude",
+   "kind": "fix",
+   "title": "Resume build creates its output folder; old resumes re-tailored with a change list",
+   "detail": "resume build --out failed when ~/Desktop/Resumes did not exist; it now creates it. The worker queue treats resumes made before 2026-11-30 (no change_list) as stale, so the next research run redoes those 14 and their job pages show what changed. Airbound L0125 re-saved by Claude: ATS 76 -> 81, 11 change bullets.",
+   "ref": "PR27"
   }
  ]
 }

@@ -17990,6 +17990,15 @@
    "title": "Ran",
    "detail": "11 researched, 0 qualified, 11 rejected (4 postings 404, 7 over-experience/under-pay), 0 emails found; Naukri (Suguna L2222, OYO L1895) JDs unreadable so left unresearched; Instahyre 403; Apify not used; scout refresh printed nothing, scrape timestamp unchanged",
    "ref": ""
+  },
+  {
+   "id": "J2000",
+   "at": "2026-11-30T09:39:12+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "Top unresearched leads are mostly closed or unreadable",
+   "detail": "Of the 12 best-scored unresearched leads, 4 LinkedIn URLs return 404, 4+ Instahyre pages return 403, and Naukri pages (L2222, L1895) render no JD without JS. Also python3 -m outreach scout printed nothing and the lead-scout/scrape timestamp did not change during this run.",
+   "ref": "I0124"
   }
  ]
 }

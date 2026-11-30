@@ -1789,7 +1789,7 @@
    "opened_at": "2026-11-30T20:12:11+05:30",
    "last_seen": "2026-11-30T20:12:11+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: Gmail SMTP connection interrupted mid-send, same as I0127. The email is not in Gmail Sent so nothing went out. Remedy: press Retry on M1448 on the Approvals page (together with M1438). Not auto-fixable in a scheduled run.",
    "resolved_at": null
   }
  ],

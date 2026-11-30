@@ -18422,6 +18422,15 @@
    "title": "Diagnosis: could not tailor the resume for L1926",
    "detail": "Cause: Gemini HTTP 503 (model overloaded) for one resume at 15:10 on 30 Nov; 13 other resumes tailored fine. The run is marked failed for one transient error. Remedy: re-run resume-tailor for L1926 later; the failed-for-one rule is the same one noted in I0041.",
    "ref": "I0126"
+  },
+  {
+   "id": "J2048",
+   "at": "2026-11-30T20:12:40+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Sending M1448 failed (30 Nov 18:11)",
+   "detail": "Cause: Gmail SMTP connection interrupted mid-send, same as I0127. The email is not in Gmail Sent so nothing went out. Remedy: press Retry on M1448 on the Approvals page (together with M1438). Not auto-fixable in a scheduled run.",
+   "ref": "I0128"
   }
  ]
 }

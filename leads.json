@@ -303641,9 +303641,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Amit Singh queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T15:12:35+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 66 -> 66"
     }
    ],
-   "updated_at": "2026-11-30T10:42:16+05:30",
+   "updated_at": "2026-11-30T15:12:35+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -303659,12 +303665,13 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T06:49:06+05:30",
+    "made_at": "2026-11-30T15:12:34+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 72,
+    "base": "26882879e2",
+    "score": 66,
     "base_score": 66,
     "missing": [
+     "business analysis",
      "analytical",
      "recommendations implemented",
      "applicable law",
@@ -303673,22 +303680,20 @@
      "life",
      "we're",
      "insights",
-     "problem",
-     "come"
+     "problem"
     ],
     "changes": 0,
     "change_list": [
-     "Headline added under your name: \"Business Analysis | Data Analysis | Advanced Excel | SQL\"",
-     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Skills, Strategy and Operations: added Stakeholder Management, Cross-functional Collaboration, Process Improvement; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, Tableau, Google Sheets, Notion",
-     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
-     "Keywords the ATS now finds: business analysis"
+     "Skills, Strategy and Operations: added Stakeholder Management, Cross-functional Collaboration, Business Case Development; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Data Analysis, Generative AI, AI Agents, Prompt Engineering; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
     ],
     "pages": 1,
     "pdf": "resumes/L2233.pdf",
-    "notes": [],
-    "headline": "Business Analysis | Data Analysis | Advanced Excel | SQL"
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

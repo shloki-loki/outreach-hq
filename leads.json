@@ -114231,9 +114231,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Raman Khanduja"
+    },
+    {
+     "at": "2026-11-30T09:07:46+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Rohit Ramana"
     }
    ],
-   "updated_at": "2026-11-30T08:56:49+05:30",
+   "updated_at": "2026-11-30T09:07:46+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

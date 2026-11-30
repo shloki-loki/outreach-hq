@@ -298367,9 +298367,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Prerna Mahato queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T15:12:07+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 72 -> 76"
     }
    ],
-   "updated_at": "2026-11-30T10:42:16+05:30",
+   "updated_at": "2026-11-30T15:12:07+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -298385,9 +298391,9 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T06:48:53+05:30",
+    "made_at": "2026-11-30T15:12:06+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
+    "base": "26882879e2",
     "score": 76,
     "base_score": 72,
     "missing": [
@@ -298402,21 +298408,19 @@
      "retailers",
      "initiatives"
     ],
-    "changes": 1,
+    "changes": 0,
     "change_list": [
-     "Headline added under your name: \"Program Management | Supply Chain Management | Process Improvement\"",
-     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", now says program management",
-     "Skills, Strategy and Operations: added Program Management, Process Improvement; left out Production and Inventory planning, Working capital, GTM",
-     "Skills, Business Tools: added Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
-     "Skills, Tech and AI: added Data Analysis, Experimentation, Workflow Automation, Generative AI; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Ola: \"Worked with COO and CEO on...\" moved to the top",
+     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Logistics Optimisation; left out Production and Inventory planning, Working capital, GTM",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
      "Keywords the ATS now finds: program management"
     ],
     "pages": 1,
     "pdf": "resumes/L2192.pdf",
-    "notes": [
-     "ola-1: kept the original (longer than the original (the page must stay one page))"
-    ],
-    "headline": "Program Management | Supply Chain Management | Process Improvement"
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

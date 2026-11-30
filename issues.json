@@ -1735,6 +1735,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0125",
+   "key": "send-track:send-track 30 Nov: no draftable leads, verifier quota gone",
+   "agent": "send-track",
+   "severity": "warn",
+   "title": "send-track 30 Nov: no draftable leads, verifier quota gone",
+   "detail": "All 12 top leads have only guess/catch-all addresses; find-email --recheck returns 'no verifier key or free quota left' (tried L2131, L1734, L1856). No lead scores 80+, so --allow-unverified is not allowed. Referral match found 0 connections. Remaining apply pages are LinkedIn/Instahyre and not readable.",
+   "status": "open",
+   "opened_at": "2026-11-30T10:44:31+05:30",
+   "last_seen": "2026-11-30T10:44:31+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

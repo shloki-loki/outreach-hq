@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T13:12:55+05:30",
-   "agent": "live-check",
-   "ok": true,
-   "summary": "1344 postings checked: 301 live, 5 moved to the Bin, 1787 could not be checked",
-   "stats": {
-    "checked": 1344,
-    "live": 301,
-    "binned": 5,
-    "unknown": 1787
-   }
-  },
-  {
    "at": "2026-11-28T13:22:00+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3521,6 +3509,19 @@
    "stats": {
     "sent": 10,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-30T09:45:16+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 5 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 5
    }
   }
  ]

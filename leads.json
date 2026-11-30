@@ -292888,9 +292888,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Anita Kumari queued (approved in chat)"
+    },
+    {
+     "at": "2026-11-30T06:47:14+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 57 -> 63"
     }
    ],
-   "updated_at": "2026-11-30T06:45:35+05:30",
+   "updated_at": "2026-11-30T06:47:14+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -292898,9 +292904,9 @@
     "why": "LinkedIn rate limit; skipped this run"
    },
    "resume": {
-    "made_at": "2026-11-29T20:57:11+05:30",
+    "made_at": "2026-11-30T06:47:14+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "5d52b7de03",
     "score": 63,
     "base_score": 57,
     "missing": [
@@ -292915,11 +292921,21 @@
      "complex financial",
      "financial workflows"
     ],
-    "changes": 1,
+    "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Program Management | Cross-functional Collaboration | Stakeholder Management | Working capital\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Cross-functional Collaboration, Stakeholder Management, Program Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Workflow Automation, Data Analysis, REST APIs, Generative AI; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: automation"
+    ],
     "pages": 1,
     "pdf": "resumes/L2163.pdf",
     "notes": [],
-    "headline": "Program Management | Working capital | Cross-functional Collaboration | Stakeholder Management"
+    "headline": "Program Management | Cross-functional Collaboration | Stakeholder Management | Working capital"
    },
    "inmail": {
     "subject": "Product Manager",

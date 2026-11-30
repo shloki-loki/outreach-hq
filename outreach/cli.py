@@ -378,6 +378,12 @@ def cmd_run_log(args: argparse.Namespace) -> None:
     print("logged")
 
 
+def cmd_ab(args: argparse.Namespace) -> None:
+    from . import ab
+    by = tuple(args.by.split(","))
+    print(ab.render(ab.report(store.load("messages")["messages"], by), by))
+
+
 def cmd_status(args: argparse.Namespace) -> None:
     store.sync()
     numbers = metrics.compute()
@@ -448,7 +454,7 @@ def cmd_resume_build(args: argparse.Namespace) -> None:
         Path(args.out).write_bytes(result["pdf"])
     if args.lead:
         resume.save(args.lead, result, "claude (resume-tailor skill)")
-    out({k: result[k] for k in ("score", "base_score", "parts", "pages", "changes", "missing", "notes", "format")}
+    out({k: result[k] for k in ("score", "base_score", "parts", "pages", "changes", "change_list", "missing", "notes", "format")}
         | {"pdf": args.out or (f"stored on {args.lead}" if args.lead else "not written (no --out)")})
 
 
@@ -535,6 +541,9 @@ def main(argv: list[str] | None = None) -> None:
 
     sub.add_parser("metrics", help="store today's numbers").set_defaults(func=lambda a: out(metrics.snapshot()))
     sub.add_parser("status", help="numbers, last runs and open issues").set_defaults(func=cmd_status)
+    p = sub.add_parser("ab", help="reply rates of first emails by email version and play (A/B testing)")
+    p.add_argument("--by", default="version,play", help="comma list of: version, play, attachment, playbook")
+    p.set_defaults(func=cmd_ab)
     sub.add_parser("doctor", help="check setup").set_defaults(func=cmd_doctor)
     sub.add_parser("mail-test", help="send a test email to yourself").set_defaults(func=lambda a: print(send.test_email()))
     sub.add_parser("import-legacy", help="import the earlier tracker batches and do-not-email list").set_defaults(

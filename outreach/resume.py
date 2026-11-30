@@ -107,8 +107,15 @@ def parse(tex: str | None = None) -> dict[str, Any]:
             current["bullets"].append({"id": f"{current['slug']}-{len(current['bullets']) + 1}", "latex": text,
                                        "text": to_plain(text)})
         if section == "Technical Skills" and (m := re.search(r"\\textbf\{([^{}:]+):\}\s*(.*?)\s*(\\\\|\\par\})?\s*$", s)):
-            skills.append({"label": m.group(1), "items": [i.strip() for i in to_plain(m.group(2)).split(",") if i.strip()]})
+            skills.append({"label": m.group(1), "items": [i.strip() for i in re.split(r",(?![^()]*\))", to_plain(m.group(2)))
+                                                                if i.strip()]})
     return {"blocks": blocks, "skills": skills}
+
+
+def confirmed_skills() -> list[str]:
+    """Skills Shlok confirmed in chat but that are not on his resume: one per resume, only when the JD names it."""
+    data = tomllib.loads(SKILLS.read_text(encoding="utf-8"))
+    return [s for line in data["line"] for s in line.get("confirmed", [])]
 
 
 def skill_bank() -> dict[str, list[str]]:
@@ -160,12 +167,16 @@ def check_bullet(original: str, rewrite: str, allowed_names: set[str]) -> str:
     return ""
 
 
-def check_plan(plan: dict, parsed: dict | None = None) -> tuple[dict, list[str]]:
+def check_plan(plan: dict, parsed: dict | None = None, jd: str = "") -> tuple[dict, list[str]]:
     """The plan with every unsafe part removed, and a note for each removal."""
     parsed = parsed or parse()
     notes: list[str] = []
     bank = skill_bank()
-    bank_names = {n for items in bank.values() for i in items for n in _named(i)}
+    confirmed = {s.lower() for s in confirmed_skills()}
+    # a confirmed tool may sit on a skills line, never inside a bullet: the bullet's work did not use it
+    bank_names = {n for items in bank.values() for i in items if i.lower() not in confirmed for n in _named(i)}
+    jd_text = ats.normalise(jd)
+    used_confirmed: list[str] = []
     clean: dict[str, Any] = {"bullets": {}, "order": {}, "projects": [], "skills": {}, "headline": ""}
     by_id = {b["id"]: (block, b) for block in parsed["blocks"] for b in block["bullets"]}
     for bid, text in (plan.get("bullets") or {}).items():
@@ -199,6 +210,14 @@ def check_plan(plan: dict, parsed: dict | None = None) -> tuple[dict, list[str]]
         if refused:
             notes.append(f"skills '{line['label']}': not in the skills bank, left out: {', '.join(refused)}")
         picked = list(dict.fromkeys(picked))
+        for skill in [p for p in picked if p.lower() in confirmed]:
+            names = ats.dictionary().get("tools", {}).get(skill.lower(), [skill])
+            if used_confirmed or not any(ats._has(jd_text, n) for n in names):
+                picked.remove(skill)
+                notes.append(f"skills: left out {skill} (a confirmed skill goes on only when the JD names it, "
+                             f"one per resume{', already used ' + used_confirmed[0] if used_confirmed else ''})")
+            else:
+                used_confirmed.append(skill)
         while picked and len(line["label"]) + len(", ".join(picked)) > 104:
             picked.pop()
         if picked:
@@ -325,6 +344,52 @@ def compile_pdf(tex: str) -> tuple[bytes, int | None, str]:
     return data, pages, text
 
 
+def _topic(text: str, words: int = 6) -> str:
+    plain = re.sub(r"\*\*", "", text).split()
+    return " ".join(plain[:words]) + ("..." if len(plain) > words else "")
+
+
+def describe_changes(parsed: dict, plan: dict, base: dict, tailored: dict) -> list[str]:
+    """What the tailored resume changed, in plain words, for the top of the job's page (Shlok, 2026-11-30:
+    "highlight the changes you made to the resume in the opening itself as bullet points")."""
+    out: list[str] = []
+    if plan.get("headline"):
+        out.append(f"Headline added under your name: \"{plan['headline']}\"")
+    by_id = {b["id"]: (blk, b) for blk in parsed["blocks"] for b in blk["bullets"]}
+    for bid, new in (plan.get("bullets") or {}).items():
+        blk, old = by_id[bid]
+        old_n, new_n = ats.normalise(to_plain(old["text"])), ats.normalise(to_plain(new))
+        old_words = set(old_n.split())
+        added = [w for w in dict.fromkeys(new_n.split()) if w not in old_words and w not in ats.STOP and len(w) > 2]
+        gained = [t for t in tailored.get("matched", []) if not ats._has(old_n, t) and ats._has(new_n, t)]
+        what = (f", now says {', '.join(gained[:4])}" if gained else
+                f", new words: {', '.join(added[:6])}" if added else ", same words in a new order")
+        out.append(f"{blk['header'].split()[0]}: reworded \"{_topic(old['text'])}\"{what}")
+    for blk in parsed["blocks"]:
+        order = (plan.get("order") or {}).get(blk["slug"])
+        if order and order[0] != blk["bullets"][0]["id"]:
+            out.append(f"{blk['header'].split()[0]}: \"{_topic(by_id[order[0]][1]['text'])}\" moved to the top")
+    projects = [b for b in parsed["blocks"] if b["kind"] == "project"]
+    if plan.get("projects") and projects and plan["projects"][0] != projects[0]["slug"]:
+        first = next(b for b in projects if b["slug"] == plan["projects"][0])
+        out.append(f"Projects: {first['header'].split(' (')[0]} moved to the top")
+    before = {line["label"]: line["items"] for line in parsed["skills"]}
+    confirmed = {s.lower() for s in confirmed_skills()}
+    for label, items in (plan.get("skills") or {}).items():
+        added = [i for i in items if i not in before.get(label, [])]
+        dropped = [i for i in before.get(label, []) if i not in items]
+        if added or dropped:
+            parts = [f"added {', '.join(added)}" if added else "", f"left out {', '.join(dropped)}" if dropped else ""]
+            out.append(f"Skills, {label}: " + "; ".join(p for p in parts if p))
+        for item in added:
+            if item.lower() in confirmed:
+                out.append(f"New skill you confirmed: {item} (the JD asks for it)")
+    gained = [t for t in tailored.get("matched", []) if t not in base.get("matched", [])]
+    if gained:
+        out.append(f"Keywords the ATS now finds: {', '.join(gained[:10])}")
+    return out or ["No changes: your base resume already fits this job best."]
+
+
 def fit(plan: dict) -> tuple[bytes, int | None, str]:
     """Compile at the loosest spacing that still gives one page (the last level if none does)."""
     for squeeze in range(len(SQUEEZE)):
@@ -337,7 +402,7 @@ def fit(plan: dict) -> tuple[bytes, int | None, str]:
 def build(plan: dict, jd: str, title: str = "") -> dict[str, Any]:
     """Check, render, compile to one page and score. Returns pdf bytes, scores and notes."""
     parsed = parse()
-    clean, notes = check_plan(plan, parsed)
+    clean, notes = check_plan(plan, parsed, jd)
     base_pdf, base_pages, base_text = fit({})
     base = ats.score(base_text or "\n".join(b["text"] for blk in parsed["blocks"] for b in blk["bullets"]), jd,
                      title, base_pages)
@@ -361,7 +426,8 @@ def build(plan: dict, jd: str, title: str = "") -> dict[str, Any]:
     return {"pdf": pdf, "pages": pages, "text": text, "plan": attempt, "notes": notes,
             "score": tailored["score"], "base_score": base["score"], "parts": tailored["parts"],
             "matched": tailored["matched"], "missing": tailored["missing"], "format": tailored["format"],
-            "changes": len(attempt.get("bullets", {}))}
+            "changes": len(attempt.get("bullets", {})),
+            "change_list": describe_changes(parsed, attempt, base, tailored)}
 
 
 # ---- writing the plan with the free model --------------------------------------------------------------
@@ -378,6 +444,7 @@ def prompt(jd: str, title: str, company: str) -> str:
         title=title or "(not given)", company=company or "(not given)", jd=jd[:9000],
         blocks=json.dumps(blocks, ensure_ascii=False, indent=1),
         skills=json.dumps(skill_bank(), ensure_ascii=False, indent=1),
+        confirmed=", ".join(confirmed_skills()) or "(none)",
         gaps=", ".join(gaps) or "(none)", never=", ".join(profile["positioning"]["never_claim"]))
 
 
@@ -400,7 +467,7 @@ def save(lead_id: str, result: dict, by: str) -> dict:
     """Store the PDF on the data branch and a summary on the lead, in one transaction."""
     summary = {"made_at": now_iso(), "by": by, "base": base_hash(), "score": result["score"],
                "base_score": result["base_score"], "missing": result["missing"][:10], "changes": result["changes"],
-               "pages": result["pages"], "pdf": f"resumes/{lead_id}.pdf", "notes": result["notes"][:12],
+               "change_list": result.get("change_list", [])[:14], "pages": result["pages"], "pdf": f"resumes/{lead_id}.pdf", "notes": result["notes"][:12],
                "headline": result["plan"].get("headline", "")}
 
     def change() -> dict:

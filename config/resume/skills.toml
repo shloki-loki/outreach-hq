@@ -3,7 +3,9 @@
 #
 #   have      = on the resume today
 #   stretch   = honest re-wordings of work the resume already shows (the bullet that backs each is noted)
-#   confirmed = Shlok said yes in chat; add a skill here only after he confirms it
+#   confirmed = Shlok said yes in chat; add a skill here only after he confirms it. He said (2026-11-30)
+#               "include them (one at a time)": a resume shows at most ONE confirmed skill, and only one the JD
+#               names. outreach/resume.py:check_plan enforces both.
 #
 # Each line keeps its label and stays one printed line. The tailor picks and orders items for the job.
 
@@ -34,7 +36,7 @@ stretch = [
   "Data Visualisation",           # same
   "Financial Modelling",          # working-capital and business-case work (Excel)
 ]
-confirmed = []
+confirmed = ["Power BI", "JIRA", "Looker", "Figma"]  # Shlok, 2026-11-30
 
 [[line]]
 label = "Tech and AI"

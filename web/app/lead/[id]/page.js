@@ -75,8 +75,15 @@ export default async function LeadPage({ params }) {
             {lead.resume ? (
               <>
                 <p className="prose">ATS match <strong>{lead.resume.score}</strong> (base resume {lead.resume.base_score}).
-                  {' '}{lead.resume.changes} bullet{lead.resume.changes === 1 ? '' : 's'} reworded in this job&apos;s words; nothing your resume does not already say.
-                  {' '}The first email about this job carries this PDF.</p>
+                  {' '}Nothing on it that your resume does not already say. The first email about this job carries this PDF.</p>
+                {lead.resume.change_list?.length ? (
+                  <>
+                    <p className="muted">What changed from your base resume:</p>
+                    <ul className="prose">{lead.resume.change_list.map((c) => <li key={c}>{c}</li>)}</ul>
+                  </>
+                ) : (
+                  <p className="muted">{lead.resume.changes} bullet{lead.resume.changes === 1 ? '' : 's'} reworded in this job&apos;s words.</p>
+                )}
                 <div className="button-row">
                   <a className="button primary" href={`/resume/${lead.id}?download`}>Download PDF</a>
                   <a className="button" href={`/resume/${lead.id}`} target="_blank" rel="noreferrer">View</a>

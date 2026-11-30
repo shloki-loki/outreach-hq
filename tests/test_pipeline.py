@@ -344,12 +344,15 @@ class SendTest(Base):
         send.run()
         self.assertEqual(len(self.sent), 2)
         self.assertEqual(self.statuses(), ["sent", "sent"])
-        text = self.sent[0].get_content()
-        self.assertIn("Portfolio: https://shlokagrawal-portfolio.vercel.app", text)
+        text = self.sent[0].get_body(("plain",)).get_content()
+        self.assertEqual([p.get_filename() for p in self.sent[0].iter_attachments()], ["Shlok_Agrawal_Resume.pdf"])
+        self.assertIn("Portfolio: https://shlokagrawal-portfolio.vercel.app\n\nRegards,\nShlok Agrawal", text)
+        self.assertNotIn("IIT Guwahati", text)  # no signature block (2026-11-30)
         self.assertNotIn("Beltech", text)
         self.assertEqual(text.count("Shlok Agrawal"), 1)
         stored = store.load("messages")["messages"][0]
         self.assertEqual(self.sent[0]["Message-ID"], stored["message_id"])
+        self.assertEqual((stored["email_version"], stored["attached"]), ("v2", "Shlok_Agrawal_Resume.pdf"))
         send.run()  # a second run must not resend anything
         self.assertEqual(len(self.sent), 2)
         lead = store.load("leads")["leads"][0]

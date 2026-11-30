@@ -113,7 +113,8 @@ def _hold(message_id: str, status: str, reason: str) -> None:
     store.transact(change, f"send: {message_id} {status}")
 
 
-def claim(message_id: str, rfc_id: str, email_status: str | None = None) -> bool:
+def claim(message_id: str, rfc_id: str, email_status: str | None = None, version: str = "",
+          attached: str = "") -> bool:
     """Atomically move approved -> sending. False if someone else got there first."""
     won = {"ok": False}
 
@@ -123,7 +124,8 @@ def claim(message_id: str, rfc_id: str, email_status: str | None = None) -> bool
         message = store.find(data["messages"], message_id)
         if not message or message.get("status") != "approved":
             return
-        message.update(status="sending", sending_at=now_iso(), message_id=rfc_id, error=None)
+        message.update(status="sending", sending_at=now_iso(), message_id=rfc_id, error=None,
+                       email_version=version, attached=attached)
         if email_status:
             message["email_status"] = email_status
         store.save("messages", data)
@@ -155,16 +157,19 @@ def settle(message_id: str, ok: bool, error: str = "") -> None:
 
 
 def resume_for(message: dict) -> Path | None:
-    """The PDF a message carries. A first email about a job carries the resume tailored to that job
-    (Shlok, 2026-11-29: "attach tailored PDF"); follow-ups carry nothing; attach_resume falls back to the base PDF."""
-    tailored = resume_mod.pdf_path(message.get("lead_id") or "")
-    if message.get("kind") == "cold" and message.get("lead_id") and tailored.exists():
-        return tailored
+    """The PDF a message carries. Every first email carries a resume (Shlok, 2026-11-30): the one tailored to
+    that job when it exists (2026-11-29), else the base PDF. Follow-ups carry nothing."""
+    if message.get("kind") == "cold":
+        tailored = resume_mod.pdf_path(message.get("lead_id") or "")
+        if message.get("lead_id") and tailored.exists():
+            return tailored
+        return RESUME if RESUME.exists() else None
     return RESUME if message.get("attach_resume") and RESUME.exists() else None
 
 
 def compose_body(message: dict, settings: dict) -> str:
-    """A cold email swaps its closing first-name line for the full signature; follow-ups stay short."""
+    """A cold email swaps its closing first-name line for the sign-off (portfolio link, then "Regards, Shlok
+    Agrawal"); follow-ups stay short."""
     body = message["body"].rstrip()
     if message.get("kind") != "cold":
         return body + "\n"
@@ -208,10 +213,11 @@ def run() -> dict[str, Any]:
             summary["note"] = reason
             break
         rfc_id = mailbox.new_message_id(box)
-        if not claim(message["id"], rfc_id, message.get("email_status")):
+        attachment = resume_for(message)
+        if not claim(message["id"], rfc_id, message.get("email_status"), settings.get("ab", {}).get("version", ""),
+                     attachment.name if attachment else ""):
             continue
         try:
-            attachment = resume_for(message)
             mail = mailbox.build(box, message["to"], message["subject"], compose_body(message, settings),
                                  message_id=rfc_id, to_name=message.get("to_name") or "",
                                  in_reply_to=message.get("thread_parent"), attachment=attachment,

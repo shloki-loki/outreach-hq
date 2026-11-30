@@ -48,6 +48,40 @@ class CheckTests(unittest.TestCase):
         self.assertTrue(any("Power BI" in n for n in notes))
         self.assertTrue(any("blockchain" in n for n in notes))
 
+    def test_confirmed_skills_go_on_one_at_a_time_and_only_when_the_jd_names_them(self):
+        plan = {"skills": {"Business Tools": ["SQL", "Power BI", "JIRA", "Figma"]}}
+        clean, notes = resume.check_plan(plan, jd="You will build Power BI and JIRA dashboards.")
+        self.assertEqual(clean["skills"], {"Business Tools": ["SQL", "Power BI"]})
+        self.assertTrue(any("JIRA" in n and "already used Power BI" in n for n in notes))
+        self.assertTrue(any("Figma" in n for n in notes))
+        clean, _ = resume.check_plan(plan, jd="Strong SQL.")
+        self.assertEqual(clean["skills"], {"Business Tools": ["SQL"]})
+
+    def test_a_confirmed_tool_never_goes_inside_a_bullet(self):
+        parsed = resume.parse()
+        ola = next(b for b in parsed["blocks"] if b["slug"] == "ola")["bullets"][0]
+        plan = {"bullets": {ola["id"]: ola["text"].replace("program", "program in Power BI", 1)}}
+        clean, notes = resume.check_plan(plan, jd="Power BI")
+        self.assertEqual(clean["bullets"], {})
+
+
+class ChangeListTests(unittest.TestCase):
+    def test_change_list_names_each_change_in_plain_words(self):
+        parsed = resume.parse()
+        ola = next(b for b in parsed["blocks"] if b["slug"] == "ola")["bullets"]
+        plan = {"headline": "Program Management | S&OP",
+                "bullets": {ola[2]["id"]: ola[2]["text"] + " demand"},
+                "order": {"ola": [ola[2]["id"]] + [b["id"] for b in ola if b["id"] != ola[2]["id"]]},
+                "skills": {"Business Tools": ["SQL", "Power BI"]}}
+        out = resume.describe_changes(parsed, plan, {"matched": []}, {"matched": ["sql"]})
+        self.assertIn("Headline added", out[0])
+        self.assertTrue(any(c.startswith("Ola: reworded") and "demand" in c for c in out))
+        self.assertTrue(any("moved to the top" in c for c in out))
+        self.assertTrue(any("added Power BI" in c for c in out))
+        self.assertTrue(any(c.startswith("New skill you confirmed: Power BI") for c in out))
+        self.assertTrue(any("left out SAP ERP (MM, PP), SAP Ariba" in c for c in out))  # one item, not two
+        self.assertEqual(resume.describe_changes(parsed, {}, {}, {}), ["No changes: your base resume already fits this job best."])
+
 
 class RenderTests(unittest.TestCase):
     def test_plain_and_latex_round_trip(self):
@@ -110,7 +144,8 @@ class AttachTests(unittest.TestCase):
             pdf.write_bytes(b"%PDF-1.5")
             self.assertEqual(send.resume_for({"kind": "cold", "lead_id": "L-1"}), pdf)
             self.assertIsNone(send.resume_for({"kind": "followup", "lead_id": "L-1"}))
-            self.assertIsNone(send.resume_for({"kind": "cold", "lead_id": "L-2"}))
+            # no tailored PDF for this job: the base resume goes instead (Shlok, 2026-11-30)
+            self.assertEqual(send.resume_for({"kind": "cold", "lead_id": "L-2"}), send.RESUME)
 
 
 if __name__ == "__main__":

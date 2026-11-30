@@ -291919,17 +291919,17 @@
    "exp_text": "",
    "stretch": false,
    "pay": {
-    "stated": null,
-    "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "stated": "Rs 50,000-75,000 per month",
+    "min_lpa": 6,
+    "max_lpa": 9,
+    "basis": "stated",
+    "source": "LinkedIn posting text",
+    "fit": "Below range (stated)"
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 5,
+    "total": 27,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -291939,15 +291939,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
+    "done": true,
+    "headline": "BD & Operations Manager at BlueTick Academy, Bengaluru: states Rs 6-9 LPA and asks 3-7 yrs, far under your floor.",
+    "fit_notes": "Posting live 2026-11-30; stated in the posting text.",
     "pay_notes": "",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-11-30T09:39:00+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -291971,9 +291973,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-11-30T09:39:00+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 27: rejected (Stated pay Rs 50,000-75,000 per month (about Rs 6-9 LPA) and asks 3-7 years)"
     }
    ],
-   "updated_at": "2026-11-26T02:20:42+05:30",
+   "updated_at": "2026-11-30T09:39:00+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",
@@ -291983,7 +291991,8 @@
     "at": "2026-11-29T13:24:08+05:30",
     "why": "model answer failed the checks: an estimated pay must name a site that the evidence reported pay from",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "Stated pay Rs 50,000-75,000 per month (about Rs 6-9 LPA) and asks 3-7 years"
   },
   {
    "id": "L2151",

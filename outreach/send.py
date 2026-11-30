@@ -82,6 +82,15 @@ def pick_next(settings: dict, sent_this_run: int) -> tuple[dict | None, str]:
             held = f"{message['id']}: no follow-up, {delivery_problem(messages, message['to'])}"
             _hold(message["id"], "skipped", held)
             continue
+        if message.get("kind") == "cold" and any(
+                m is not message and m.get("id") != message["id"] and m.get("kind") == "cold"
+                and m.get("to", "").lower() == message["to"].lower() and m.get("status") in ("sent", "replied", "sending")
+                and (now() - (parse_iso(m.get("sent_at") or m.get("sending_at")) or now())).days
+                < int(cfg.get("one_email_per_person_days", 60)) for m in messages):
+            held = f"{message['id']}: {message['to']} already got a first email (one per person per " \
+                   f"{cfg.get('one_email_per_person_days', 60)} days)"
+            _hold(message["id"], "skipped", held)
+            continue
         if message.get("kind") == "cold" and message["to"].lower().rsplit("@", 1)[-1] in dead:
             held = f"{message['id']}: another address at {message['to'].rsplit('@', 1)[-1]} bounced; no more cold email there"
             _hold(message["id"], "skipped", held)

@@ -146,6 +146,7 @@ def targets(template: dict, leads: list[dict], messages: list[dict], days: int) 
                 (l.get("source") == template["source"] and l.get("type") == "company"
                  and l.get("stage") not in ("rejected", "skipped")))]
     pool.sort(key=lambda l: (-((l.get("score") or {}).get("total") or 0), l["id"]))
+    picked: set[str] = set()  # one address once across all leads: a recruiter hiring for 3 roles gets one email
     for rank, lead in enumerate(pool):
         contacts = sorted(lead.get("contacts", []), key=lambda c: (
             (0 if c.get("role_type") == "hiring_manager" else 1 if c.get("role_type") == "founder" else
@@ -155,12 +156,13 @@ def targets(template: dict, leads: list[dict], messages: list[dict], days: int) 
         seen = set()
         for contact in contacts:
             email = (contact.get("email") or "").lower()
-            if not email or email in seen or email in taken or contact.get("email_status") not in TRUSTED:
+            if not email or email in seen or email in picked or email in taken or contact.get("email_status") not in TRUSTED:
                 continue
             if email in blocked or email.rsplit("@", 1)[-1] in dead or recently_contacted(email, messages, days) \
                     or len(seen) >= per_lead:
                 continue
             seen.add(email)
+            picked.add(email)
             out.append((email in back, len(seen) - 1, rank, lead, contact))
     # Round-robin: every company's first person before anyone's second, so co-founders don't get the same
     # text in the same hour and the whole list is reached sooner. Never-sent people go last, round-robin too.

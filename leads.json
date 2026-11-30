@@ -301706,10 +301706,10 @@
      "title": "Head of Digital Credit Risk, slice",
      "role_type": "hiring_manager",
      "linkedin_url": "https://www.linkedin.com/in/vaibhav2909/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "vaibhav.singhal@sliceit.com",
+     "email_status": "verified",
+     "email_source": "reoon confirmed the mailbox",
+     "confidence": 90,
      "why": "Heads digital credit risk at slice; the BA role is in credit risk strategy (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -301720,10 +301720,10 @@
      "title": "Credit Risk Strategy, slice",
      "role_type": "employee",
      "linkedin_url": "https://www.linkedin.com/in/amitsingh1997/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "amit.singh@sliceit.com",
+     "email_status": "pattern",
+     "email_source": "company pattern is first.last (from a confirmed address)",
+     "confidence": 70,
      "why": "Works in credit risk strategy at slice (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -301772,9 +301772,21 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Amit Singh (employee, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:31:20+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Vaibhav Singhal: vaibhav.singhal@sliceit.com (verified, 90)"
+    },
+    {
+     "at": "2026-11-30T06:31:20+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Amit Singh: amit.singh@sliceit.com (pattern, 70)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:31:20+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",

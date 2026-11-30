@@ -286215,10 +286215,10 @@
      "title": "Product, super.money",
      "role_type": "employee",
      "linkedin_url": "https://www.linkedin.com/in/kumargopal11/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "gopal.kumar@super.money",
+     "email_status": "guess",
+     "email_source": "most likely pattern (first.last), not verified",
+     "confidence": 35,
      "why": "Product at super.money, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -286255,9 +286255,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Gopal Kumar (employee, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:37:06+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Gopal Kumar: gopal.kumar@super.money (guess, 35)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:37:06+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:13+05:30",
    "live_check": {

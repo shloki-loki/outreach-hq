@@ -1733,7 +1733,7 @@
    "opened_at": "2026-11-30T09:39:12+05:30",
    "last_seen": "2026-11-30T09:39:12+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: the top unresearched leads are old Naukri/Instahyre/LinkedIn postings that are closed or return JS shells/403 (see I0012, I0039, I0114). Not a code fault. Live-check moved 9 postings to the Bin on 30 Nov; 1779 could not be checked. Remedy: let live-check keep binning; Shlok can bulk-skip leads older than 3 weeks.",
    "resolved_at": null
   },
   {

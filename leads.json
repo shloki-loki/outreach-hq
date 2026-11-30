@@ -290881,9 +290881,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 70"
+    },
+    {
+     "at": "2026-11-30T15:14:00+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 66 -> 78"
     }
    ],
-   "updated_at": "2026-11-30T06:49:18+05:30",
+   "updated_at": "2026-11-30T15:14:00+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:07+05:30",
    "live_check": {
@@ -290900,14 +290906,12 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T06:49:18+05:30",
+    "made_at": "2026-11-30T15:13:59+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 70,
+    "base": "26882879e2",
+    "score": 78,
     "base_score": 66,
     "missing": [
-     "product management",
-     "product strategy",
      "pricing",
      "communication",
      "analytical",
@@ -290915,22 +290919,29 @@
      "distribution partners",
      "antenna solutions",
      "technical expertise",
-     "power conversion"
+     "power conversion",
+     "energy storage",
+     "line"
     ],
-    "changes": 0,
+    "changes": 4,
     "change_list": [
-     "Headline added under your name: \"Program Management | Supply Chain Management | Market Research\"",
-     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says product management, product strategy, management",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", same words in a new order",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
      "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
-     "Skills, Strategy and Operations: added Market Research, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: added Dashboards, Financial Modelling; left out SAP Ariba, SQL, Tableau, Google Sheets, Notion",
-     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Generative AI, AI Agents, Prompt Engineering; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
-     "Keywords the ATS now finds: market research"
+     "Sales: \"Accelerated festival revenue by 30%, curating...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Market Research, Demand Forecasting; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, SQL, Tableau",
+     "Skills, Tech and AI: added AI Agents, Prompt Engineering, Workflow Automation, Generative AI, Data Analysis; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy, market research"
     ],
     "pages": 1,
     "pdf": "resumes/L2134.pdf",
-    "notes": [],
-    "headline": "Program Management | Supply Chain Management | Market Research"
+    "notes": [
+     "ola-6: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

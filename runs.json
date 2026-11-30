@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-28T11:31:21+05:30",
-   "agent": "lead-scout",
-   "ok": true,
-   "summary": "0 researched, 0 qualified, 0 rejected, 0 emails found; top leads (L2222 Suguna, L1895 OYO, L1640 FinAgg) postings unreadable (Naukri/Instahyre 403); no qualifying without verification; Apify not used",
-   "stats": {}
-  },
-  {
    "at": "2026-11-28T11:31:25+05:30",
    "agent": "send-track",
    "ok": true,
@@ -3515,6 +3508,19 @@
    "stats": {
     "sent": 10,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-11-30T08:26:14+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 5 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 5
    }
   }
  ]

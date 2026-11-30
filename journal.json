@@ -18458,6 +18458,15 @@
    "title": "Mac and GitHub Actions both sending",
    "detail": "git -C data log shows send commits from two clocks interleaved: Actions (+0000, e.g. M1439-M1449 at 12:26-12:41 UTC) and the Mac (+0530, M1448 claimed 18:11 IST = 12:41 UTC, 28 seconds before Actions claimed M1449). No duplicate sends and no repair commits seen, so the claim step works, but two senders at once is how an interrupted send could be misreported. Worth knowing before M1438/M1448 are retried.",
    "ref": ""
+  },
+  {
+   "id": "J2052",
+   "at": "2026-11-30T20:12:53+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Drafts waiting and resources",
+   "detail": "10 drafts are waiting: M0681, M0682 (25 Nov), M0847 (26 Nov), M0867 (26 Nov), M1014 (27 Nov) are over 3 days old; M1532-M1536 are from today. 1 follow-up due. Gemini free quota is used up for today on gemini-3.5 to 3.8 flash, so the writer drafted 0. Apify spend is $5.00 against the $3.50 cap, so people-finder and wellfound are stopped. Email verifier credits are exhausted (I0125). LinkedIn connections imported: 0 (doctor TODO).",
+   "ref": ""
   }
  ]
 }

@@ -18467,6 +18467,15 @@
    "title": "Drafts waiting and resources",
    "detail": "10 drafts are waiting: M0681, M0682 (25 Nov), M0847 (26 Nov), M0867 (26 Nov), M1014 (27 Nov) are over 3 days old; M1532-M1536 are from today. 1 follow-up due. Gemini free quota is used up for today on gemini-3.5 to 3.8 flash, so the writer drafted 0. Apify spend is $5.00 against the $3.50 cap, so people-finder and wellfound are stopped. Email verifier credits are exhausted (I0125). LinkedIn connections imported: 0 (doctor TODO).",
    "ref": ""
+  },
+  {
+   "id": "J2053",
+   "at": "2026-11-30T20:13:06+05:30",
+   "by": "supervisor",
+   "kind": "review",
+   "title": "Daily review 2026-11-30",
+   "detail": "RAN: lead-scout/scrape 16:13, follow-up/track every ~20 min to 20:05, follow-up/digest 18:15, send-track/send (4 runs: 10+10+10+7 sent), follow-up 11:54, research-worker 15:05 (22 researched, 5 qualified, 7 Gemini 503 errors), writer 15:17 (0 drafted, Gemini free quota gone), people-finder 15:14 (0, Apify over the $3.50 cap), live-check 13:38, send-track 10:44 (0 drafted). resume-tailor 15:14 marked failed (13 tailored, 1 failed on Gemini 503). Nothing missing. PROBLEMS TODAY: I0127 M1438 and I0128 M1448 follow-ups failed on Gmail SMTP timeout, not sent, diagnosed, need Retry. I0125 no draftable leads, verifier quota gone (diagnosed). I0126 resume for L1926 failed on Gemini 503 (diagnosed). I0123 hiringcafe returned no jobs, probable Apify cap (diagnosed). I0124 top unresearched leads closed or unreadable (diagnosed). I0117 and I0120 Naukri and Wellfound empty (already diagnosed). CHANGES TODAY (by others): first emails paused at Shlok's request 11:57 (PR 30); job email says resume attached (PR 29); never two first emails to one address (PR 28); resumes carry no headline (PR 31). I made no changes. GitHub runs all green except the supervisor/check run at 13:50 UTC, which is marked FAILED only because it found M1438 and M1448 stuck. FUNNEL: 2312 leads; found 350 in 7 days; researched 983; qualified 116 total (75 now); contacted 328; applied 29 (31 total); replied 19 (21 people); interviews 1; offers 0. Emails sent 1145 total, 119 today. Reply rate 3.2%, bounce rate 4.8% (55 of 1145), 2 bounces today. VERIFIER CREDITS: exhausted (Reoon). NEEDS SHLOK: press Retry on M1438 and M1448; write the new cold-email wording so founder-v2 and job-apply-v1 can be switched on again; top up the email verifier and the Apify cap or accept no new drafts; approve or skip the 10 waiting drafts (5 are over 3 days old).",
+   "ref": ""
   }
  ]
 }

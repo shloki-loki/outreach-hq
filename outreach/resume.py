@@ -490,7 +490,8 @@ def queue(limit: int) -> list[dict]:
     current = base_hash()
     leads = [l for l in store.load("leads")["leads"]
              if l.get("type") == "job" and l.get("stage") == "qualified" and l.get("open") is not False
-             and not l.get("applied_at") and (l.get("resume") or {}).get("base") != current]
+             and not l.get("applied_at") and ((l.get("resume") or {}).get("base") != current
+                                              or "change_list" not in l["resume"])]  # made before 2026-11-30
     leads.sort(key=lambda l: -((l.get("score") or {}).get("total") or 0))
     return leads[:limit]
 

@@ -1777,6 +1777,20 @@
    "count": 1,
    "remedy": "Cause: Gmail SMTP dropped the connection mid-send (read timeout) at 17:40-18:10 on 30 Nov for follow-up M1438 (Paras Batra, leafstudios.in); it is not in Gmail Sent, so nothing went out. Same pattern as I0102-I0116. Fix: press Retry on M1438 on the Approvals page. A retry with backoff in the sender would stop this recurring; left for Shlok.",
    "resolved_at": null
+  },
+  {
+   "id": "I0128",
+   "key": "supervisor:Sending M1448 failed (30 Nov 18:11)",
+   "agent": "supervisor",
+   "severity": "warn",
+   "title": "Sending M1448 failed (30 Nov 18:11)",
+   "detail": "Follow-up M1448 (Ratan Anmol Sethi, parksmart.in, lead L0602) was claimed at 18:11:02 IST and ended failed: 'send interrupted, not in Gmail Sent folder'. It was still 'sending' at the 19:20 supervisor check and is now failed. The 19:27 send-track run was marked FAILED (sent 7, failed 1). Second SMTP interruption today after M1438.",
+   "status": "open",
+   "opened_at": "2026-11-30T20:12:11+05:30",
+   "last_seen": "2026-11-30T20:12:11+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

@@ -46,7 +46,24 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(clean["bullets"], {})
         self.assertEqual(clean["headline"], "")
         self.assertTrue(any("Power BI" in n for n in notes))
-        self.assertTrue(any("blockchain" in n for n in notes))
+        self.assertTrue(any("headline left out" in n for n in notes))
+
+    def test_no_resume_gets_a_headline(self):
+        # Shlok, 2026-11-30: "drop the headline everywhere"
+        clean, notes = resume.check_plan({"headline": "Program Management | S&OP"})
+        self.assertEqual(clean["headline"], "")
+        self.assertNotIn("Headline", resume.PROMPT.read_text(encoding="utf-8").split("Return JSON")[1])
+
+    def test_confirmed_framings_reach_the_prompt(self):
+        # Shlok, 2026-11-30: MSL = product strategy, S&OP = forecasting, IPL model = forecasting, for every job
+        framings = resume.framings()
+        self.assertIn("product strategy", framings["ola-1"])
+        self.assertIn("forecasting", framings["superr-1"])
+        text = resume.prompt("We need product strategy and forecasting.", "Product Manager", "Acme")
+        self.assertIn("ola-1: product strategy", text)
+        bullet = next(b for blk in resume.parse()["blocks"] for b in blk["bullets"] if b["id"] == "ola-3")
+        rewrite = bullet["text"].replace("Owned S&OP production planning", "Owned S&OP demand forecasting and production planning")
+        self.assertEqual(resume.check_bullet(bullet["text"], rewrite, set()), "")
 
     def test_confirmed_skills_go_on_one_at_a_time_and_only_when_the_jd_names_them(self):
         plan = {"skills": {"Business Tools": ["SQL", "Power BI", "JIRA", "Figma"]}}

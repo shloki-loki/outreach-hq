@@ -245744,14 +245744,54 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 71: qualified"
+    },
+    {
+     "at": "2026-11-30T15:14:37+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 61 -> 76"
     }
    ],
-   "updated_at": "2026-11-30T15:05:40+05:30",
+   "updated_at": "2026-11-30T15:14:37+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-11-30T15:14:37+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 76,
+    "base_score": 61,
+    "missing": [
+     "process improvement",
+     "ownership",
+     "operations excellence",
+     "housekeeping staff",
+     "central governance",
+     "real-time visibility",
+     "measure center",
+     "center health",
+     "automation systems",
+     "operational"
+    ],
+    "changes": 2,
+    "change_list": [
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: months, demand, forecasting.",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: lists, analysing, data.",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Program Management, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
+     "Skills, Tech and AI: added Workflow Automation, Data Analysis, Experimentation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy, automation"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L1776.pdf",
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

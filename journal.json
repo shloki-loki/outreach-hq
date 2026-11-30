@@ -17693,6 +17693,15 @@
    "title": "Resume build creates its output folder; old resumes re-tailored with a change list",
    "detail": "resume build --out failed when ~/Desktop/Resumes did not exist; it now creates it. The worker queue treats resumes made before 2026-11-30 (no change_list) as stale, so the next research run redoes those 14 and their job pages show what changed. Airbound L0125 re-saved by Claude: ATS 76 -> 81, 11 change bullets.",
    "ref": "PR27"
+  },
+  {
+   "id": "J1967",
+   "at": "2026-11-30T06:05:15+05:30",
+   "by": "follow-up/track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "0 replies, 0 bounces, 5 follow-ups due",
+   "ref": ""
   }
  ]
 }

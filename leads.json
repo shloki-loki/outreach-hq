@@ -112760,9 +112760,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "cold email to Narayanan Venkatasubramanian"
+    },
+    {
+     "at": "2026-11-30T08:28:18+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "cold email to Anand Budni"
     }
    ],
-   "updated_at": "2026-11-30T08:15:38+05:30",
+   "updated_at": "2026-11-30T08:28:18+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

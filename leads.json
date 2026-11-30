@@ -15147,9 +15147,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 80 -> 80"
+    },
+    {
+     "at": "2026-11-30T06:47:39+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 80 -> 80"
     }
    ],
-   "updated_at": "2026-11-29T20:57:24+05:30",
+   "updated_at": "2026-11-30T06:47:39+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
@@ -15176,9 +15182,9 @@
     "by": "live-check"
    },
    "resume": {
-    "made_at": "2026-11-29T20:57:24+05:30",
+    "made_at": "2026-11-30T06:47:38+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "5d52b7de03",
     "score": 80,
     "base_score": 80,
     "missing": [
@@ -15193,10 +15199,17 @@
      "priorities"
     ],
     "changes": 0,
+    "change_list": [
+     "Headline added under your name: \"Program Management | Stakeholder Management | Cross-functional Collaboration\"",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, SQL, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI, Workflow Automation; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
+    ],
     "pages": 1,
     "pdf": "resumes/L0095.pdf",
     "notes": [],
-    "headline": "Program Management | Strategy and Operations | Cross-functional Collaboration"
+    "headline": "Program Management | Stakeholder Management | Cross-functional Collaboration"
    }
   },
   {

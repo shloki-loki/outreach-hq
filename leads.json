@@ -19676,9 +19676,15 @@
      "actor": "claude (resume-tailor skill)",
      "event": "resume tailored",
      "detail": "ATS 76 -> 81"
+    },
+    {
+     "at": "2026-11-30T15:06:56+05:30",
+     "actor": "resume-tailor (gemini-3.6-flash)",
+     "event": "resume tailored",
+     "detail": "ATS 76 -> 80"
     }
    ],
-   "updated_at": "2026-11-30T05:56:41+05:30",
+   "updated_at": "2026-11-30T15:06:56+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "live",
@@ -19700,41 +19706,44 @@
     "at": "2026-11-29T20:44:21+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T05:56:40+05:30",
-    "by": "claude (resume-tailor skill)",
-    "base": "5d52b7de03",
-    "score": 81,
+    "made_at": "2026-11-30T15:06:56+05:30",
+    "by": "resume-tailor (gemini-3.6-flash)",
+    "base": "26882879e2",
+    "score": 80,
     "base_score": 76,
     "missing": [
-     "product strategy",
-     "forecasting",
+     "stakeholder management",
      "pricing",
+     "fundraising",
      "ownership",
+     "analytical",
      "ambiguity",
      "attention to detail",
      "flight",
      "we're",
-     "operational",
      "grow"
     ],
-    "changes": 4,
+    "changes": 10,
     "change_list": [
-     "Headline added under your name: \"Strategy & Operations | Operations Planning | Cost Optimisation | Supply Chain\"",
-     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, cutting",
-     "Ola: reworded \"Developed a lotting algorithm utilising MSL...\", new words: built, data-driven, removing, route, bottlenecks, cut",
-     "Ola: reworded \"Worked with COO and CEO on...\", now says cost",
-     "Beltech: reworded \"Launched 2 new revenue streams beyond...\", new words: evaluated, lines",
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says strategy, product strategy",
+     "Ola: reworded \"Developed a lotting algorithm utilising MSL...\", new words: data, resolve, route, bottlenecks",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", now says forecasting",
+     "Ola: reworded \"Implemented SAP MRP (Material Requirements Planning)...\", new words: eliminate, inventory, bottlenecks",
+     "Ola: reworded \"Worked with COO and CEO on...\", new words: direct, communication, managing, optimizing, cutting",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: analysing, data, lead, unlock, reduce, optimised",
+     "Ola: reworded \"Drove backend production planning for Bharat...\", now says operational",
+     "Beltech: reworded \"Tenders & bid strategy — Owned...\", now says financial",
+     "Beltech: reworded \"Launched 2 new revenue streams beyond...\", now says financial",
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", now says operational",
      "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
-     "Skills, Strategy and Operations: added S&OP; left out GTM, Supply Chain Management",
-     "Skills, Business Tools: added Financial Modelling; left out SAP Ariba, Google Sheets, Notion",
-     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, GitHub Actions, Vercel",
-     "Keywords the ATS now finds: financial modelling, analytical, financial"
+     "Skills, Strategy and Operations: added Product Strategy, Demand Forecasting, S&OP, Business Case Development; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Financial Modelling, Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Experimentation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
     ],
     "pages": 1,
     "pdf": "resumes/L0125.pdf",
     "notes": [],
-    "headline": "Strategy & Operations | Operations Planning | Cost Optimisation | Supply Chain"
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

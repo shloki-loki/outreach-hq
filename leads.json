@@ -244499,10 +244499,10 @@
      "title": "Product, Branch International",
      "role_type": "hiring_manager",
      "linkedin_url": "https://www.linkedin.com/in/sagarsonak/",
-     "email": "",
-     "email_status": "none",
-     "email_source": "",
-     "confidence": 0,
+     "email": "sagar.sonak@branch.co",
+     "email_status": "guess",
+     "email_source": "most likely pattern (first.last), not verified",
+     "confidence": 35,
      "why": "Product at Branch International, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -244533,9 +244533,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Sagar Sonak (hiring_manager, LinkedIn search)"
+    },
+    {
+     "at": "2026-11-30T06:37:17+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Sagar Sonak: sagar.sonak@branch.co (guess, 35)"
     }
    ],
-   "updated_at": "2026-11-30T06:27:57+05:30",
+   "updated_at": "2026-11-30T06:37:17+05:30",
    "live_check": {
     "at": "2026-11-29T12:47:57+05:30",
     "state": "unknown",

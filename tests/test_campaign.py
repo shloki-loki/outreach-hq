@@ -53,6 +53,14 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(campaign.check(subject, body, "Neha", "Co2"), [])
         self.assertTrue(campaign.check(subject, body.replace("Co2", "{company}"), "Neha", "Co2"))
 
+    def test_job_email_says_the_resume_is_attached(self):
+        # Shlok, 2026-11-30: every first email attaches the resume, so the job template says so.
+        template = campaign.load("job-apply-v1")
+        subject, body = campaign.render(template, {"name": "Neha Jain"}, {"company": "Acme", "title": "Strategy Associate"})
+        self.assertIn("I've attached my resume, and my portfolio is linked below.", body)
+        self.assertNotIn("on my portfolio", body)
+        self.assertEqual(campaign.check(subject, body, "Neha", "Acme"), [])
+
     def test_one_bounce_stops_cold_email_to_that_company(self):
         # Shlok, 2026-11-29: after a bounce at a company, nobody else there gets a cold email.
         from outreach.messages import bounced_domains

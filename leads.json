@@ -267023,9 +267023,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Pawan Gupta queued (approved in chat)"
+    },
+    {
+     "at": "2026-12-01T08:37:21+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 68"
     }
    ],
-   "updated_at": "2026-11-30T10:42:16+05:30",
+   "updated_at": "2026-12-01T08:37:21+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -267033,10 +267039,10 @@
     "why": ""
    },
    "resume": {
-    "made_at": "2026-11-30T06:47:26+05:30",
+    "made_at": "2026-12-01T08:37:20+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 66,
+    "base": "26882879e2",
+    "score": 68,
     "base_score": 59,
     "missing": [
      "p&l",
@@ -267047,23 +267053,22 @@
      "category strategy",
      "venues",
      "wedding",
-     "margins",
-     "improvement"
+     "margins"
     ],
     "changes": 0,
     "change_list": [
-     "Headline added under your name: \"Program Management | Stakeholder Management | Market Research | Cross-functional Collaboration\"",
      "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
      "Sales: \"Accelerated festival revenue by 30%, curating...\" moved to the top",
-     "Skills, Strategy and Operations: added Stakeholder Management, Cross-functional Collaboration, Program Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, SQL, Notion",
-     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
-     "Keywords the ATS now finds: market research, market"
+     "Skills, Strategy and Operations: added Market Research, Process Improvement; left out Production and Inventory planning, GTM",
+     "Skills, Business Tools: added Dashboards, Financial Modelling; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
+     "Skills, Tech and AI: added AI Agents, Workflow Automation, Data Analysis, Experimentation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: market research, market, improvement"
     ],
     "pages": 1,
     "pdf": "resumes/L1926.pdf",
     "notes": [],
-    "headline": "Program Management | Stakeholder Management | Market Research | Cross-functional Collaboration"
+    "rules": "2026-11-30-no-headline"
    },
    "inmail": {
     "subject": "Category Manager",

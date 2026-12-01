@@ -19124,6 +19124,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 51 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2126",
+   "at": "2026-12-01T09:02:55+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "ref": ""
   }
  ]
 }

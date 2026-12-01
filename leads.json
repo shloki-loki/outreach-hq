@@ -296509,9 +296509,15 @@
      "actor": "claude (resume-tailor skill)",
      "event": "resume tailored",
      "detail": "ATS 57 -> 83"
+    },
+    {
+     "at": "2026-12-01T10:44:33+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Anita Kumari awaiting approval"
     }
    ],
-   "updated_at": "2026-11-30T12:12:20+05:30",
+   "updated_at": "2026-12-01T10:44:33+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",

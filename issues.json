@@ -1675,8 +1675,8 @@
    "detail": "wellfound: Apify spend this month is $5.00; one more run (up to $0.30) would pass the $3.50 cap",
    "status": "open",
    "opened_at": "2026-11-29T00:46:08+05:30",
-   "last_seen": "2026-12-01T05:58:23+05:30",
-   "count": 5,
+   "last_seen": "2026-12-01T23:45:59+05:30",
+   "count": 6,
    "remedy": "Cause: Apify monthly spend is $5.00, over the $3.50 cap, so wellfound (an Apify-backed source) is skipped by design; naukri is affected the same way. Remedy for Shlok: raise the cap in settings.toml or wait for the month to roll over on 1 Dec.",
    "resolved_at": null
   },

@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T02:05:21+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-29T02:25:14+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3506,6 +3499,17 @@
     "no_posting": 1,
     "failed": 0,
     "out_of_quota": 0
+   }
+  },
+  {
+   "at": "2026-12-01T08:40:31+05:30",
+   "agent": "people-finder",
+   "ok": true,
+   "summary": "0 companies searched on LinkedIn, 0 people added; stopped: Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap",
+   "stats": {
+    "leads": 0,
+    "people_added": 0,
+    "skipped": "Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap"
    }
   }
  ]

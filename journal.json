@@ -19601,6 +19601,15 @@
    "title": "Diagnosis: Scout 1 Dec: 0 of 12 researched, Naukri 403 and rest closed",
    "detail": "Cause: the two top unresearched leads (Suguna L2222, OYO L1895) are Naukri pages that return 403, and the next ten are marked closed but still sit in the unresearched queue. Fix: exclude open=false leads from the research queue and read Naukri JDs via Apify once the spend cap allows (see I0130). Same root as I0012/I0039/I0114. Left for Shlok.",
    "ref": "I0129"
+  },
+  {
+   "id": "J2179",
+   "at": "2026-12-01T20:12:51+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Sending M1438 failed",
+   "detail": "Still failed at 20:xx 1 Dec: not in Gmail Sent, nothing went out. Press Retry on M1438 (Paras Batra, leafstudios.in) on the Approvals page. Recurs because the sender has no retry after an SMTP read timeout; left for Shlok.",
+   "ref": "I0127"
   }
  ]
 }

@@ -19556,6 +19556,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 29 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2174",
+   "at": "2026-12-01T20:12:21+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Apify monthly spend $5.00 is over the $3.50 cap; people-finder and scout Apify paused",
+   "detail": "At 08:40 1 Dec people-finder stopped: Apify spend this month is $5.00, and one more run (up to $0.06) would pass the $3.50 cap. 0 companies searched, 0 people added. lead-scout at 09:28 also skipped Apify for the same reason. Spend is already above the cap, so something spent past it (a run before the cap check, or the cap was lowered).",
+   "ref": "I0130"
   }
  ]
 }

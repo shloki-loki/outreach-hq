@@ -315118,7 +315118,12 @@
      "detail": "linkedin: rule score 59"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T05:58:16+05:30",
+   "research_attempt": {
+    "at": "2026-12-01T08:27:42+05:30",
+    "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4494532841",
+    "by": "research-worker"
+   }
   },
   {
    "id": "L2319",

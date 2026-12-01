@@ -41147,7 +41147,12 @@
     "state": "live",
     "why": ""
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "research_attempt": {
+    "at": "2026-12-02T04:58:13+05:30",
+    "why": "model answer failed the checks: pay basis is 'stated' but the posting states no figure; use estimate or unknown",
+    "by": "research-worker"
+   }
   },
   {
    "id": "L0276",

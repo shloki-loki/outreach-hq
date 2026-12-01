@@ -233734,7 +233734,7 @@
    "posted_at": "2026-11-17",
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-01",
-   "open": true,
+   "open": false,
    "jd": "",
    "exp_min": null,
    "exp_max": null,
@@ -233805,16 +233805,22 @@
      "actor": "lead-scout",
      "event": "reopened",
      "detail": "posting is live again"
+    },
+    {
+     "at": "2026-12-02T04:50:50+05:30",
+     "actor": "research-worker",
+     "event": "posting_closed",
+     "detail": "moved to the Bin: the posting says \"No longer accepting applications\""
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30",
+   "updated_at": "2026-12-02T04:50:50+05:30",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
    "bin": {
-    "at": "2026-11-28T14:22:38+05:30",
+    "at": "2026-12-02T04:50:50+05:30",
     "reason": "the posting says \"No longer accepting applications\"",
     "by": "research-worker"
    }

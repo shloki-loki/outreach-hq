@@ -19646,6 +19646,15 @@
    "title": "Workflows, data branch and bounces checked 1 Dec",
    "detail": "gh run list shows the last 15 scheduled runs (Supervisor checks 05:50Z, Track and send 03:16Z, Research and write 02:51Z, Lead scout 00:20Z 1 Dec) all success; no failed workflow. Data branch log is clean: only run, draft, log and metrics commits, no repair commits and no interleaved same-second commits. Bounces: 56 of 1215 sent = 4.6%, under 5%; 3 on 30 Nov-1 Dec (M1348, M1354 swishclub.in, M1359 easyeat.ai), all 'verified' addresses, so the verifier's grade is not catching them. Today (1 Dec) 70 emails sent, 0 failed, 1 bounce seen at 10:25. SITE_URL not checked (WebFetch not used in this run).",
    "ref": ""
+  },
+  {
+   "id": "J2184",
+   "at": "2026-12-01T20:13:24+05:30",
+   "by": "supervisor",
+   "kind": "review",
+   "title": "Daily review 2026-12-01",
+   "detail": "RAN: lead-scout/scrape 05:58 (6352 jobs, 8 new), research-worker 08:36 (26 researched, 3 qualified), resume-tailor 08:40 (14 tailored), people-finder 08:40 (stopped, Apify cap), writer 08:41 (0 drafted, Gemini quota), send-track/send 4 runs (70 sent, 0 failed), lead-scout 09:28 (0 researched), send-track 10:44 (6 cold drafts), follow-up 11:47 (48 drafts), follow-up/track every 20 min through 20:05, follow-up/digest last 30 Nov 18:15 (none today yet at check). All GitHub workflows succeeded. PROBLEMS: I0127/I0128 M1438 and M1448 follow-ups failed on SMTP timeout 30 Nov, still unsent (diagnosed); I0129 scout 0 of 12 researched, Naukri 403 and closed leads in the queue (diagnosed); I0130 Apify spend 5.00 vs cap 3.50 (new, diagnosed); I0131 Gemini free quota gone so writer drafted 0 (new, diagnosed). 45 older issues from 11-30 Nov remain open with remedies, none verified gone. CHANGES to system: none by me. FUNNEL: 2320 leads, 119 qualified, 1215 emails sent (648 cold), 31 applied, 22 people replied, 1 interview, 0 offers, 59 drafts waiting. Reply rate 3.4%, bounce rate 4.6% (56 of 1215). Verifier: reoon key present, quota issue from I0016/I0125 not rechecked; credits used today not shown by the CLI. NEEDS SHLOK: press Retry on M1438 and M1448; approve or skip the 59 drafts (check the six wrong-company follow-up addresses first; 5 older drafts are 4-6 days old); decide on the Apify cap; check whether L0629, L0630, L0632 first emails really went.",
+   "ref": ""
   }
  ]
 }

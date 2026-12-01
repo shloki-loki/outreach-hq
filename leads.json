@@ -314710,15 +314710,15 @@
    "key": "sapathealth|entrepreneur in residence|india",
    "type": "job",
    "company": "Sapat global health pvt. ltd.",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "arjunventures.com",
+   "company_url": "https://arjunventures.com",
    "company_linkedin": "https://in.linkedin.com/company/sapat-and-company",
    "company_note": "",
    "title": "Entrepreneur in Residence",
    "tier": "1 - Strategy & Ops",
    "location": "Mumbai, Maharashtra, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4493894223",
    "source_url": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-at-sapat-global-health-pvt-ltd-4493894223",
@@ -314749,8 +314749,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 45,
+    "total": 51,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -314760,15 +314760,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Entrepreneur in Residence at Sapat Global Health in Mumbai; requires on-site presence which violates your location rule.",
+    "fit_notes": "The posting asks for an Entrepreneur in Residence focusing on new business initiatives, business strategy, financial modeling, and cross-functional project management. It requires a Bachelor's degree in Business, health sciences, Management, Engineering, or a related field (an MBA is an advantage). Shlok has relevant strategy and operations experience at Ola Electric ([sop], [ceo-coo]) and strong problem-solving skills. However, the role is strictly on-site in Mumbai, which conflicts with Shlok's location preference of Bengaluru or remote-first.",
+    "pay_notes": "Pay not stated in the posting; no evidence found in web searches.",
+    "culture_notes": "Company is Sapat Group (established 1897), a diversified conglomerate across tea, consumer health, retail, realty, and education. No employee rating sources found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-01T08:26:40+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -314792,9 +314802,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-01T08:26:40+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 51: rejected (Location is Mumbai, India on-site, which violates Shlok's strict location preference for Bengaluru or remote-first.)"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:26:40+05:30",
+   "reject_reason": "Location is Mumbai, India on-site, which violates Shlok's strict location preference for Bengaluru or remote-first."
   },
   {
    "id": "L2316",

@@ -112751,9 +112751,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T00:25:21+05:30"
    },
    "notes": [],
    "timeline": [
@@ -112828,9 +112829,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Alie Tan queued (template)"
+    },
+    {
+     "at": "2026-12-02T00:25:21+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T00:05:29+05:30",
+   "updated_at": "2026-12-02T00:25:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -113111,9 +113118,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T00:25:21+05:30"
    },
    "notes": [],
    "timeline": [
@@ -113170,9 +113178,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Srivatsan Sridhar queued (template)"
+    },
+    {
+     "at": "2026-12-02T00:25:21+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T00:05:29+05:30",
+   "updated_at": "2026-12-02T00:25:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -113279,9 +113293,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T00:25:21+05:30"
    },
    "notes": [],
    "timeline": [
@@ -113338,9 +113353,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Nalin Negi queued (template)"
+    },
+    {
+     "at": "2026-12-02T00:25:21+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T00:05:29+05:30",
+   "updated_at": "2026-12-02T00:25:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -113447,9 +113468,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T00:25:21+05:30"
    },
    "notes": [],
    "timeline": [
@@ -113506,9 +113528,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Bharat Gupta queued (template)"
+    },
+    {
+     "at": "2026-12-02T00:25:21+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T00:05:29+05:30",
+   "updated_at": "2026-12-02T00:25:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

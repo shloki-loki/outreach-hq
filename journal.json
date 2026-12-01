@@ -18917,6 +18917,15 @@
    "title": "Ran",
    "detail": "outside the sending window; 70 approved email(s) wait for the next run",
    "ref": ""
+  },
+  {
+   "id": "J2103",
+   "at": "2026-12-01T05:58:19+05:30",
+   "by": "lead-scout/scrape",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "6352 jobs read, 173 passed rules, 8 new leads",
+   "ref": ""
   }
  ]
 }

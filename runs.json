@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T07:28:43+05:30",
-   "agent": "follow-up/track",
-   "ok": false,
-   "summary": "inbox scan failed: abort: socket error: [SYS] unknown error (_ssl.c:2406)",
-   "stats": {}
-  },
-  {
    "at": "2026-11-29T08:08:34+05:30",
    "agent": "follow-up/track",
    "ok": false,
@@ -3563,6 +3556,13 @@
     "settled": 0,
     "followups_due": 34
    }
+  },
+  {
+   "at": "2026-12-01T11:47:59+05:30",
+   "agent": "follow-up",
+   "ok": true,
+   "summary": "48 follow-ups drafted (M1613-M1660, one per lead), 2 reply notes added (Gozocabs, Codeyoung), 18 older reply flags already noted, 0 bounces; 3 leads skipped (first email may not have sent)",
+   "stats": {}
   }
  ]
 }

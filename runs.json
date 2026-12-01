@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T03:39:47+05:30",
-   "agent": "supervisor/check",
-   "ok": true,
-   "summary": "Deterministic checks passed",
-   "stats": {
-    "alerts": 0,
-    "open_work": 169
-   }
-  },
-  {
    "at": "2026-11-29T03:45:17+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3538,6 +3528,19 @@
    "stats": {
     "sent": 10,
     "failed": 0
+   }
+  },
+  {
+   "at": "2026-12-01T09:25:23+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 51 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 51
    }
   }
  ]

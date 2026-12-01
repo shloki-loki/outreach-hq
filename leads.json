@@ -299657,9 +299657,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "template job-apply-v1 email to Prerna Mahato queued (approved in chat)"
+    },
+    {
+     "at": "2026-12-01T08:37:49+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 65 -> 76"
     }
    ],
-   "updated_at": "2026-11-30T06:45:35+05:30",
+   "updated_at": "2026-12-01T08:37:49+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -299675,13 +299681,12 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T20:59:38+05:30",
+    "made_at": "2026-12-01T08:37:49+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
+    "base": "26882879e2",
     "score": 76,
     "base_score": 65,
     "missing": [
-     "communication",
      "problem solving",
      "ownership",
      "analytical",
@@ -299690,13 +299695,30 @@
      "issue resolution",
      "retailers",
      "systems",
-     "kirana"
+     "kirana",
+     "better"
     ],
-    "changes": 0,
+    "changes": 3,
+    "change_list": [
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", now says communication",
+     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", now says communication",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
+     "Skills, Tech and AI: added Workflow Automation, AI Agents; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, automation, communication"
+    ],
     "pages": 1,
     "pdf": "resumes/L2191.pdf",
-    "notes": [],
-    "headline": "Program Management | Strategy and Operations | Process Improvement"
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))",
+     "ola-3: kept the original (longer than the original (the page must stay one page))",
+     "ola-5: kept the original (longer than the original (the page must stay one page))",
+     "ola-6: kept the original (longer than the original (the page must stay one page))",
+     "superr-1: kept the original (longer than the original (the page must stay one page))",
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

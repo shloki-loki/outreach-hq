@@ -1803,7 +1803,7 @@
    "opened_at": "2026-12-01T09:28:23+05:30",
    "last_seen": "2026-12-01T09:28:23+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: the two top unresearched leads (Suguna L2222, OYO L1895) are Naukri pages that return 403, and the next ten are marked closed but still sit in the unresearched queue. Fix: exclude open=false leads from the research queue and read Naukri JDs via Apify once the spend cap allows (see I0130). Same root as I0012/I0039/I0114. Left for Shlok.",
    "resolved_at": null
   },
   {

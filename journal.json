@@ -19592,6 +19592,15 @@
    "title": "Diagnosis: Writer drafted nothing 1 Dec: Gemini free quota used up",
    "detail": "Cause: Gemini free tier allows 20 requests per model per day and all four configured models were used by 08:41. It resets daily. Fix: nothing needed if drafting by the Claude sessions continues; for more automated drafts add another model or a paid key. Not changed here.",
    "ref": "I0131"
+  },
+  {
+   "id": "J2178",
+   "at": "2026-12-01T20:12:48+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Scout 1 Dec: 0 of 12 researched, Naukri 403 and rest closed",
+   "detail": "Cause: the two top unresearched leads (Suguna L2222, OYO L1895) are Naukri pages that return 403, and the next ten are marked closed but still sit in the unresearched queue. Fix: exclude open=false leads from the research queue and read Naukri JDs via Apify once the spend cap allows (see I0130). Same root as I0012/I0039/I0114. Left for Shlok.",
+   "ref": "I0129"
   }
  ]
 }

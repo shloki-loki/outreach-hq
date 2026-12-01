@@ -241768,9 +241768,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Ashwin Srinivasan: ashwin.srinivasan@moengage.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-01T08:40:10+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 62 -> 69"
     }
    ],
-   "updated_at": "2026-11-30T10:41:57+05:30",
+   "updated_at": "2026-12-01T08:40:10+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -241778,28 +241784,44 @@
    },
    "reject_reason": null,
    "resume": {
-    "made_at": "2026-11-29T22:52:15+05:30",
+    "made_at": "2026-12-01T08:40:10+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
-    "score": 62,
+    "base": "26882879e2",
+    "score": 69,
     "base_score": 62,
     "missing": [
      "product management",
      "requirements gathering",
-     "powerpoint",
      "communication",
      "ownership",
      "ambiguity",
      "consumer brands",
      "messaging channels",
      "release note",
-     "feature"
+     "feature",
+     "campaigns"
     ],
-    "changes": 1,
+    "changes": 4,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", new words: india, product, strategy.",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: months, demand, forecasting.",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: analysing, data",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Generative AI, Workflow Automation, REST APIs; left out Python, TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: automation"
+    ],
     "pages": 1,
     "pdf": "resumes/L1734.pdf",
-    "notes": [],
-    "headline": "Program Management | Market Research | Process Improvement"
+    "notes": [
+     "ola-5: kept the original (longer than the original (the page must stay one page))",
+     "outreach-2: kept the original to keep one page"
+    ],
+    "rules": "2026-11-30-no-headline"
    },
    "inmail": {
     "subject": "Product Manager-1",

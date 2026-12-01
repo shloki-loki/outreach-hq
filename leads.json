@@ -319869,7 +319869,7 @@
    "key": "gushwork|associate product manager|bengaluru",
    "type": "job",
    "company": "Gushwork",
-   "company_domain": "",
+   "company_domain": "gushwork.ai",
    "company_url": "",
    "company_linkedin": "https://www.linkedin.com/company/gushwork",
    "company_note": "",
@@ -319877,7 +319877,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4496351843",
    "source_url": "https://in.linkedin.com/jobs/view/associate-product-manager-at-gushwork-4496351843",
@@ -319893,7 +319893,7 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "open": true,
-   "jd": "",
+   "jd": "Gushwork is building an Agent Operating System for small and mid-sized businesses around the world. It is modern business software where AI agents and humans work together. Business owners and leaders set the goals. They decide what each agent is allowed to do. Then they review the metric each agent delivers.\nWe started with an SEO agent. It owns one metric: organic leads. Once it ranks pages and brings in leads, it reports them back to the customer. We are now expanding into a Paid Ads agent and a Developer agent, each owning a metric the business cares about.\nOur customers sell high-value goods and services and have fewer than 200 employees. Most of them are in industries that are not digitally native: manufacturers, industrial distributors, commercial services. They do not buy AI. They buy outcomes. Our job is to make agents reliable enough that a business owner can trust them with a number.\nWe are a team of about 90 people based in Bengaluru, backed by Lightspeed and SIG. If you want to want to help us build reliable agents that runs real businesses, we're excited to meet you!\n About The Role\n This is a high-agency role for someone who wants ownership, not a well-defined lane. Gushwork is expanding and building new products, and you will own agents and features across them: some going from 0 to 1, others scaling from 1 to 10, often at the same time. Problems arrive half-defined and priorities move fast. You will decide what to build, ship it yourself in some cases and with the product engineers in others, measure whether it worked, and own the outcome.\n What You'll Do\n AI Agents & Product Ownership\n Own agents and features end to end: scope the problem, write a lean spec, and stay on it until it ships and works. In some cases you ship it yourself. In others you hand it to the engineers. \n Define what each agent owns: the metric it is responsible for, what it is allowed to do on its own, and what needs a human to approve. \n Make agents reliable enough that a business owner trusts them with a number: design how an agent fails, recovers and reports back. \n Write, test and evaluate prompts, and set up evals so agent quality is measured \n Prototype agent workflows yourself with AI coding tools (Claude Code, Cursor, Codex) \n Connect tools and agents through APIs, webhooks and MCPs. \n Decide what not to build: rank requests by impact and say no to the low-value ones, with reasons. \n Product Analytics & Insights\n Instrument and analyse how users and agents perform across our features and workflows. \n Build dashboards to track activation, adoption, retention, and agent output quality and cost. \n Know what each agent costs to run, per customer and per step, and where to bring it down. \n Define success metrics for every launch before it ships; monitor them and iterate. \n Launches & Product Operations\n Take features from beta to full rollout with engineering: documentation, internal comms, dashboards and enablement. \n Own migrations when users move to new features or systems: comms, timelines, execution and QA. \n Write SOPs and rollout docs so teams work from the same process. \n Track rollout performance, find the friction and push fixes through. \n What We're Looking For\n Must have\n 1 to 3 years of experience in product, growth, ops, or founder's office roles in B2B SaaS / tech. \n Strong analytical foundation; comfortable with dashboards, cohort analysis, funnel tracing, SQL/notebooks (or willingness to learn fast). \n Hands on experience in building with AI: an agent, an automation, an app or a script that someone uses. You have written prompts and tested whether they work on real cases. \n High agency. When you take on a task, you finish it without being chased and raise blockers early. \n Clear thinking and writing. You can explain a problem, the options and your decision on one page. \n Curiosity about how things work and ruthless prioritisation. You can say what not to do, and why. \n Preferred Nice To Have\n Experience building evals for LLM agents: writing prompts, testing them against a set of cases and measuring the results. \n Exposure to marketing technology, ads, CRM or GTM workflows in B2B SaaS. \n Prior experience in fast-paced startup environments with rapid prototyping cycles. \n A degree from a top-tier institute is a plus, but not a requirement. \n Why you will love us\n You'll be part of an early team at a fast-growing company, with a lot of impact\n You'll get to work with really smart and helpful people\n We constantly adopt the latest technologies and stay close to the latest ai innovations\n Opportunity to influence the direction of the product and engineering culture\n Flexible PTO policy\n Unlimited ai usage\n Plus cool swag, a stocked pantry, and other benefits\n We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Business Consulting and Services, IT Services and IT Consulting, and Professional Training and Coaching",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -319908,8 +319908,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 70,
+    "total": 66,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -319919,15 +319919,32 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "APM at Lightspeed-backed Gushwork, asks 1-3 yrs in product/ops; your InsuranceDekho API/extension build [idekho] and S&O experience match well.",
+    "fit_notes": "Posting asks 1-3 years in product, growth, ops, or founder's office; strong SQL/analytics; and hands-on experience building an app, script, or automation. Shlok has 1.3 years in Strategy & Ops at Ola Electric [sop, ceo-coo], built a Flask API with Chrome extension at InsuranceDekho [idekho], and has SQL skills. Neither an MBA nor consulting background is required.",
+    "pay_notes": "Pay not stated in posting and no verified evidence found for Gushwork APM roles.",
+    "culture_notes": "Backed by Lightspeed and SIG; ~90-person team in Bengaluru. No specific Glassdoor rating data available in search evidence.",
+    "hook": "Gushwork's expansion from the initial SEO agent into Paid Ads and Developer agents owning core business outcomes.",
+    "hook_source": "https://in.linkedin.com/jobs/view/associate-product-manager-at-gushwork-4496351843",
+    "researched_at": "2026-12-02T04:50:12+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Nayrhit Bhattacharya - Co-founder and CEO, Gushwork - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01ckh4MXF2RC1KNWVhYmF4UGkxUlVrX2pqWW1ncFRzMmoxaGJjeFdKWjlGUVJ2Wk43OXlEWHUtLWlhWGctaUNxcktQdUFSSndLUFE?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "idekho",
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -319951,9 +319968,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-02T04:50:12+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 66: qualified"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30"
+   "updated_at": "2026-12-02T04:50:12+05:30",
+   "reject_reason": null
   },
   {
    "id": "L2340",

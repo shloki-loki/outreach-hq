@@ -19070,6 +19070,15 @@
    "title": "Ran",
    "detail": "26 researched (3 qualified, 23 rejected), 0 closed postings binned, 13 left for a person, 1 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
    "ref": ""
+  },
+  {
+   "id": "J2120",
+   "at": "2026-12-01T08:40:28+05:30",
+   "by": "resume-tailor",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "tailored 14 resumes; 1 without a readable posting; 0 failed",
+   "ref": ""
   }
  ]
 }

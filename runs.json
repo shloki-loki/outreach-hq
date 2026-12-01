@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T14:05:27+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 1 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 1,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T14:05:36+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3612,6 +3599,19 @@
      "wellfound": 0,
      "hiringcafe": 0
     }
+   }
+  },
+  {
+   "at": "2026-12-02T00:05:25+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 53 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 53
    }
   }
  ]

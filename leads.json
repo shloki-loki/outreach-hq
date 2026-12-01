@@ -314819,15 +314819,15 @@
    "key": "collegedunia|entrepreneur in residence nit iit bits nsit dtu|india",
    "type": "job",
    "company": "Collegedunia",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "collegedunia.com",
+   "company_url": "https://collegedunia.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Entrepreneur In Residence-NIT/IIT/BITS/NSIT/DTU",
    "tier": "1 - Strategy & Ops",
    "location": "Gurugram, Haryana, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494510214",
    "source_url": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-nit-iit-bits-nsit-dtu-at-collegedunia-4494510214",
@@ -314858,8 +314858,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 45,
+    "total": 51,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -314869,15 +314869,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "AI EIR at Collegedunia in Gurugram, but the location is outside Bengaluru and the role is AI product-heavy.",
+    "fit_notes": "The posting asks for candidates with 'Entrepreneurial, leadership and Management Skills' and 'Startup Experience', focusing heavily on 'AI Product Development', 'LLM & Agentic Workflow Implementation', and 'AI-Driven Business Operations'. It does not state years required, and does not demand an MBA or consulting. However, Shlok wants Bengaluru or remote-first, and this role is onsite in Gurgaon. Furthermore, the core of the job is AI product management and technical implementation, which does not align with his background in operations, S&OP, and supply chain.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "Collegedunia is described as having 1000+ professionals, crossed Rs 200 Cr in revenue, and turned profitable. No Glassdoor or AmbitionBox ratings were found in the research notes.",
+    "hook": "Collegedunia has crossed ₹200 Cr in revenue and turned profitable, with ambitions to scale 3X and go public.",
+    "hook_source": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-nit-iit-bits-nsit-dtu-at-collegedunia-4494510214",
+    "researched_at": "2026-12-01T08:27:01+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -314901,9 +314908,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-01T08:27:01+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 51: rejected (Location is Gurugram, Haryana and the role is explicitly onsite, violating Shlok's strict location rule of Bengaluru or remote-first. Additionally, the core of the role is heavy AI product development and implementation, which does not match his generalist/ops background.)"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:27:01+05:30",
+   "reject_reason": "Location is Gurugram, Haryana and the role is explicitly onsite, violating Shlok's strict location rule of Bengaluru or remote-first. Additionally, the core of the role is heavy AI product development and implementation, which does not match his generalist/ops background."
   },
   {
    "id": "L2317",

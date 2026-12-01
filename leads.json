@@ -314399,15 +314399,15 @@
    "key": "otavoai|entrepreneur in residence|bengaluru",
    "type": "job",
    "company": "Otavo.ai",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "otavo.ai",
+   "company_url": "https://otavo.ai",
    "company_linkedin": "https://in.linkedin.com/company/otavo",
    "company_note": "",
    "title": "Entrepreneur in Residence",
    "tier": "1 - Strategy & Ops",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4496333983",
    "source_url": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-at-otavo-ai-4496333983",
@@ -314429,17 +314429,17 @@
    "exp_text": "Seniority level Mid-Senior level Employment type Full-time Industries Staffing and Recruiting",
    "stretch": true,
    "pay": {
-    "stated": "₹25–36L",
+    "stated": "₹25–36L CTC",
     "min_lpa": 25.0,
     "max_lpa": 36.0,
     "basis": "stated",
-    "source": "linkedin",
+    "source": "posting",
     "fit": "In range (stated)"
    },
    "score": {
     "rules": 89,
-    "research": null,
-    "total": 89,
+    "research": 75,
+    "total": 81,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -314449,15 +314449,27 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "EIR at an employee engagement platform via Otavo.ai, asks 3-7 yrs, ₹25-36L CTC; your launch ops and SAP MRP work map well.",
+    "fit_notes": "Posting asks for 3-7 years experience in category/product management or early-team roles for physical products/kits, owning launches, vendor management, and packaging costing. Shlok has 1.3 years in Strategy & Ops at Ola Electric. His work on SAP MRP/vendor inventory [mrp], pan-India stock and fulfilment ops [ceo-coo, sop], and BESS/cell product launches [cell] covers physical ops and launches, though he lacks explicit D2C P&L ownership.",
+    "pay_notes": "Posting states ₹25–36L CTC, which meets the ≥₹24.5 LPA threshold.",
+    "culture_notes": "Hiring company name is anonymous (client of Otavo.ai); described as a profitable, fast-growing global employee engagement platform serving 500+ enterprises.",
+    "hook": "I noticed Otavo.ai is recruiting an EIR for a global employee engagement platform to build physical volunteering kits and offerings end-to-end.",
+    "hook_source": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-at-otavo-ai-4496333983",
+    "researched_at": "2026-12-01T08:23:52+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "mrp",
+     "sop",
+     "ceo-coo",
+     "cell"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -314481,9 +314493,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 89"
+    },
+    {
+     "at": "2026-12-01T08:23:52+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 81: qualified"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:23:52+05:30",
+   "reject_reason": null
   },
   {
    "id": "L2315",

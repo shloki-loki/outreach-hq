@@ -19637,6 +19637,15 @@
    "title": "Follow-up drafts need a look before approving",
    "detail": "48 follow-up drafts (M1613-M1660) and 6 cold drafts (M1607-M1612) wait for approval, all created 1 Dec, none older than a day. Follow-up logged that six follow-up addresses may belong to a different company (L0663 navi.com, L0683 pocketfm.com, L0679 matrixpartners.in, L0672 tuningbill.com, L0651 abhiloans.com, L0688 truestate.in), and that L0629, L0630 and L0632 were not drafted because their first email probably never sent. Also 5 older follow-up drafts from 25-27 Nov (2 on 25th, 2 on 26th, 1 followup2 on 27th) are still waiting, 4-6 days, over the 3-day mark.",
    "ref": ""
+  },
+  {
+   "id": "J2183",
+   "at": "2026-12-01T20:13:12+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Workflows, data branch and bounces checked 1 Dec",
+   "detail": "gh run list shows the last 15 scheduled runs (Supervisor checks 05:50Z, Track and send 03:16Z, Research and write 02:51Z, Lead scout 00:20Z 1 Dec) all success; no failed workflow. Data branch log is clean: only run, draft, log and metrics commits, no repair commits and no interleaved same-second commits. Bounces: 56 of 1215 sent = 4.6%, under 5%; 3 on 30 Nov-1 Dec (M1348, M1354 swishclub.in, M1359 easyeat.ai), all 'verified' addresses, so the verifier's grade is not catching them. Today (1 Dec) 70 emails sent, 0 failed, 1 bounce seen at 10:25. SITE_URL not checked (WebFetch not used in this run).",
+   "ref": ""
   }
  ]
 }

@@ -101724,9 +101724,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Piyush Verma queued (template)"
+    },
+    {
+     "at": "2026-12-01T08:53:59+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Piyush Verma"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T08:53:59+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

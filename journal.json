@@ -19178,6 +19178,15 @@
    "title": "Ran",
    "detail": "0 researched, 0 qualified, 0 rejected, 0 emails found; top 2 open leads (Suguna L2222, OYO L1895) are Naukri pages that return 403, so left unresearched; next 10 by score are already marked closed (Instahyre/LinkedIn); Apify skipped: people-finder reports monthly spend at $5.00 vs $3.50 cap; scrape last ran 05:58 today so not refreshed",
    "ref": ""
+  },
+  {
+   "id": "J2132",
+   "at": "2026-12-01T09:28:23+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "Scout 1 Dec: 0 of 12 researched, Naukri 403 and rest closed",
+   "detail": "Naukri JDs L2222 and L1895 return HTTP 403 to WebFetch (also WebSearch finds no listing for Suguna). Remaining top unresearched leads (L2278, L1540, L1538, L0258, L1484, L1497, L1509, L1545, L1600, L1640) are open=false. Apify not used: monthly spend already $5.00 per people-finder. Needs a different readable source for Naukri JDs or a way to filter open=false leads out of the unresearched queue.",
+   "ref": "I0129"
   }
  ]
 }

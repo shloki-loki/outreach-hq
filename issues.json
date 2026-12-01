@@ -1791,6 +1791,20 @@
    "count": 1,
    "remedy": "Cause: Gmail SMTP connection interrupted mid-send, same as I0127. The email is not in Gmail Sent so nothing went out. Remedy: press Retry on M1448 on the Approvals page (together with M1438). Not auto-fixable in a scheduled run.",
    "resolved_at": null
+  },
+  {
+   "id": "I0129",
+   "key": "lead-scout:Scout 1 Dec: 0 of 12 researched, Naukri 403 and rest closed",
+   "agent": "lead-scout",
+   "severity": "warn",
+   "title": "Scout 1 Dec: 0 of 12 researched, Naukri 403 and rest closed",
+   "detail": "Naukri JDs L2222 and L1895 return HTTP 403 to WebFetch (also WebSearch finds no listing for Suguna). Remaining top unresearched leads (L2278, L1540, L1538, L0258, L1484, L1497, L1509, L1545, L1600, L1640) are open=false. Apify not used: monthly spend already $5.00 per people-finder. Needs a different readable source for Naukri JDs or a way to filter open=false leads out of the unresearched queue.",
+   "status": "open",
+   "opened_at": "2026-12-01T09:28:23+05:30",
+   "last_seen": "2026-12-01T09:28:23+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

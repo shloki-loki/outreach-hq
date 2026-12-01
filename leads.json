@@ -313787,7 +313787,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4495909140",
    "source_url": "https://in.linkedin.com/jobs/view/eir-founder-s-office-4495909140",
@@ -313803,7 +313803,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01",
    "open": true,
-   "jd": "",
+   "jd": "About the Role: \n We are looking to engage high-calibre operators as Entrepreneurs-in-Residence (EIRs) to work with our portfolio companies across Sales, Operations, Marketing and other key business functions.\n The role is designed for entrepreneurial individuals who enjoy solving complex business problems, building from the ground up and working closely with founders and leadership teams. EIRs will take on high-priority projects and business challenges, with the opportunity to transition into function leadership roles within portfolio companies.\n Open for Bangalore as well as Gurgaon.\n Key Responsibilities \n Work closely with founders and leadership teams on critical business priorities and strategic initiatives.\n Drive high-impact projects across Sales, Business Operations, Marketing, Growth and GTM.\n Identify opportunities to improve business performance, build scalable processes and drive operational efficiencies.\n Build and execute initiatives from the ground up, taking ownership from problem identification through implementation.\n Work across teams to solve ambiguous business challenges and deliver measurable outcomes.\n Bring fresh perspectives, best practices and learnings from previous experiences to portfolio companies.\n Ideal Candidate \n 5–12 years of experience across startups, high-growth businesses or established organisations.\n Background in one or more of the following: Sales, Business Operations, Marketing, Growth, Strategy or GTM.\n Strong track record of building, scaling or transforming business functions.\n Entrepreneurial mindset with a bias for action and a willingness to get hands-on.\n Comfortable working in ambiguous, fast-paced environments with significant ownership.\n Strong problem-solving, analytical and stakeholder management capabilities.\n Someone who is keen to work closely with founders and build businesses, rather than operate within narrowly defined roles.\nSeniority level Mid-Senior level | Employment type Full-time",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -313818,8 +313818,8 @@
    },
    "score": {
     "rules": 71,
-    "research": null,
-    "total": 71,
+    "research": 45,
+    "total": 55,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -313829,15 +313829,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "EIR/Founder's Office at a Z47 Portfolio Company, but asks 5-12 years which exceeds your limit.",
+    "fit_notes": "The posting asks for '5–12 years of experience across startups, high-growth businesses or established organisations' and background in 'Sales, Business Operations, Marketing, Growth, Strategy or GTM'. Shlok has ~1.3 years of experience. While his work in S&OP and fulfilment operations maps to business operations and strategy, the 5-12 years requirement makes this a strict reject.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "Z47 Portfolio Company is an unverified portfolio placeholder with no company website or reviews found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-01T08:25:17+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -313861,9 +313871,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 71"
+    },
+    {
+     "at": "2026-12-01T08:25:17+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 55: rejected (The posting asks for 5-12 years of experience, which exceeds Shlok's maximum rule of 3 years minimum.)"
     }
    ],
-   "updated_at": "2026-11-30T16:13:23+05:30"
+   "updated_at": "2026-12-01T08:25:17+05:30",
+   "reject_reason": "The posting asks for 5-12 years of experience, which exceeds Shlok's maximum rule of 3 years minimum."
   },
   {
    "id": "L2308",

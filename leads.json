@@ -289232,9 +289232,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Sahana Bhat: sahana.bhat@leapscholar.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-02T05:02:38+05:30",
+     "actor": "resume-tailor (gemini-3.6-flash)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 71"
     }
    ],
-   "updated_at": "2026-11-30T06:34:47+05:30",
+   "updated_at": "2026-12-02T05:02:38+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",
@@ -289242,28 +289248,43 @@
    },
    "reject_reason": null,
    "resume": {
-    "made_at": "2026-11-29T22:53:10+05:30",
-    "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
-    "score": 63,
+    "made_at": "2026-12-02T05:02:38+05:30",
+    "by": "resume-tailor (gemini-3.6-flash)",
+    "base": "26882879e2",
+    "score": 71,
     "base_score": 59,
     "missing": [
      "project management",
-     "market research",
-     "process improvement",
      "ambiguity",
      "employer.company name",
      "similar jobs",
      "title jobs",
      "oppvalue.job workex",
      "employer.company founded",
-     "size employer.employee"
+     "size employer.employee",
+     "employer.employee count",
+     "count expandcount"
     ],
-    "changes": 0,
+    "changes": 9,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", new words: managed",
+     "Ola: reworded \"Developed a lotting algorithm utilising MSL...\", now says process improvement",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", now says stakeholder management",
+     "Ola: reworded \"Worked with COO and CEO on...\", new words: maintained, direct, communication, cutting, costs",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: drove, analysing, data, redistribute",
+     "Beltech: reworded \"Tenders & bid strategy — Owned...\", now says market research",
+     "Beltech: reworded \"Launched 2 new revenue streams beyond...\", now says market research",
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", new words: donor, communication, conducts, research, flagging, action",
+     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", new words: drives, rapid, experimentation, communication, pitches",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Market Research, Process Improvement; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards, Data Visualisation, Financial Modelling; left out SAP ERP (MM, PP), SAP Ariba, Tableau, Google Sheets, Notion",
+     "Skills, Tech and AI: added Experimentation, Workflow Automation; left out React, Next.js, LLM APIs, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, market research, process improvement"
+    ],
     "pages": 1,
     "pdf": "resumes/L2093.pdf",
     "notes": [],
-    "headline": "Program Management | Strategy | Supply Chain | Analytics"
+    "rules": "2026-11-30-no-headline"
    },
    "inmail": {
     "subject": "Program Manager",

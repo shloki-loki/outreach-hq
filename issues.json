@@ -1817,7 +1817,7 @@
    "opened_at": "2026-12-01T20:12:21+05:30",
    "last_seen": "2026-12-01T20:12:21+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: monthly Apify spend reached $5.00, above the $3.50 cap, so every Apify step refuses to run. Fix: Shlok decides whether to raise the cap in config/settings.toml (or wait for the new month on 1 Jan). Until then people-finder adds no contacts and the scout cannot use Apify to read Naukri/LinkedIn pages. Not changed in this scheduled run.",
    "resolved_at": null
   },
   {

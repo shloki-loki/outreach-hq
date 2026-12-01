@@ -19619,6 +19619,15 @@
    "title": "Diagnosis: Sending M1448 failed (30 Nov 18:11)",
    "detail": "Still failed on 1 Dec, not in Gmail Sent. Press Retry on M1448 (Ratan, parksmart.in) together with M1438.",
    "ref": "I0128"
+  },
+  {
+   "id": "J2181",
+   "at": "2026-12-01T20:13:06+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Failed supervisor/check 1 Dec 11:20 explained",
+   "detail": "The 11:20 IST supervisor/check run was marked failed only because M1438 (Paras, leafstudios.in) and M1448 (Ratan, parksmart.in), both follow-ups claimed 30 Nov 17:40 and 18:11, are still in status failed with 'send interrupted, not in Gmail Sent'. They were never retried, so nothing went out. See I0127 and I0128; Shlok presses Retry.",
+   "ref": "I0127"
   }
  ]
 }

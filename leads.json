@@ -105197,9 +105197,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C4",
+    "since": "2026-12-01T10:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -105316,9 +105317,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Anubhab Bandyopadhyay"
+    },
+    {
+     "at": "2026-12-01T10:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T09:52:23+05:30",
+   "updated_at": "2026-12-01T10:05:15+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -105612,9 +105619,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-01T10:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -105695,9 +105703,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Rahul Vamshidhar"
+    },
+    {
+     "at": "2026-12-01T10:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T09:54:03+05:30",
+   "updated_at": "2026-12-01T10:05:15+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -106141,9 +106155,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-01T10:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -106212,9 +106227,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Dilip Chabria"
+    },
+    {
+     "at": "2026-12-01T10:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T09:57:23+05:30",
+   "updated_at": "2026-12-01T10:05:15+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -106321,9 +106342,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-01T10:05:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -106380,9 +106402,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Deepit Singh"
+    },
+    {
+     "at": "2026-12-01T10:05:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-01T09:58:59+05:30",
+   "updated_at": "2026-12-01T10:05:15+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

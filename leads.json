@@ -306079,15 +306079,15 @@
    "key": "xiaomi|business analyst|bengaluru",
    "type": "job",
    "company": "Xiaomi India",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "mi.com",
+   "company_url": "https://www.mi.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Business Analyst(A196945)",
    "tier": "3 - APM / Analyst",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494786530",
    "source_url": "https://www.linkedin.com/jobs/view/4494786530/",
@@ -306109,7 +306109,7 @@
    "exp_text": "Seniority level Entry level Employment type Full-time Industries Software Development",
    "stretch": true,
    "pay": {
-    "stated": null,
+    "stated": "null",
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
@@ -306118,8 +306118,8 @@
    },
    "score": {
     "rules": 53,
-    "research": null,
-    "total": 53,
+    "research": 75,
+    "total": 66,
     "reasons": [
      "3 - APM / Analyst role (+18)",
      "Bengaluru (+20)",
@@ -306129,15 +306129,57 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Business Analyst at Xiaomi India, asks 1-3 years; your S&OP, MRP, and data analysis work maps directly.",
+    "fit_notes": "The posting asks for a 'Bachelor’s or master’s degree in business Analytics, Data Science, Engineering, or a related field' and 'Proven experience (1‒3 years) in Sales Analytics, Business Intelligence, or Performance Reporting roles' with proficiency in Power BI, Excel (advanced), and SQL. No MBA or consulting is required. Shlok's experience in S&OP and production planning ([sop], [mrp], [rebalance]), SQL skills, and engineering degree from IIT Guwahati directly address the analytical and sales tracking requirements.",
+    "pay_notes": "Pay not stated in posting or evidence.",
+    "culture_notes": "Headcount, ratings, and specific culture notes not found in evidence. One flag noted from Reuters regarding India's Serious Fraud Office recommending a detailed probe into Xiaomi's business in the country [S2].",
+    "hook": "Xiaomi is looking to EVs for growth while smartphone cost pressures ease [S5].",
+    "hook_source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFRYQnpLMVVFZjJ6UVhyZ0RNbkhzRVFCMnZOOE5IMkp3dDhLQ2gtYXplV0ZPMGhCMmZ4RFpIemJ2eGxvbmN3YnJYaktaVVdqOTlrZ1dwTGRTUWhSNHczaDFPanZfQWlXM2Z3enR1RF9haDY3T3VWdFFZZldZeDltT0xaTVplSlBnVzFJanJwZjh0Wl9HV1VVLWdZWElyZUZDY1NqdVhFVDEtbXM?oc=5",
+    "researched_at": "2026-12-02T04:57:16+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Xiaomi 18 Pro gets one step closer to launching in India - GSMArena.com news - GSMArena.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGVOeTNzX2xsZ2Z2TkhxUzU5UllrV1BPX1dqZWZCRmUzYndVbEVBMHNuRnhHd3gyWWJKRGxPNk0wcjlSZ2o5QUE0dW03ZVNIb0dHVkEzU1NhZU9sQjFwZHJCa293QXpQWlA1N1lacFhpNm1tR0VPTElzbzU0Z2dWZXg2eHhGdk96bkNmb0Jsd3JmVXY4VXV3MW5rN0vSAZgBQVVfeXFMUGpwcE9JcmV1RFkweWNIRTE4OGlKenB2eWNZblh2Vmx5eEFnVnpja29UZGZiYk1ua2Jaak43emRKdkJEcmFySm1rT0pqb0sySHN1dTlmWFMyMlVGOS1BcXE3RnJBMF9LeHY4MWV2b3ljZkNRQWdRYlZJNmFOM3Z6VWdTN1RIc2djZENha3pLeVlCMjJDUUJPekw?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "EXCLUSIVE: India's Serious Fraud Office recommends 'detailed' probe into Xiaomi's business in country - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHg4WTBWRU9RMm16bXRLQnA2WHZfYm9ydEdPNnBXdHpKSEpRQi1rVS1hcW5VUk9DdlA3SE9ZWXpLMVZFNDUydzBYM2ROdmRqeEZfMmZtN0MxWDNRTnA3UklLYjNfTDlNNzcyY3Etb2JaSVZ2TGpIYVJWQWhsbGhTY0ZHdFNrS3FtYmdBN0pwU053OUZLU1NLT2ttZDM1emJ3VE10N3d6NF96UUxkLTFWUVV3elpNMTRLdjdjaV9MbHZDa2s3eTIxTEdrMk9CNl9oa0E?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Xiaomi 18 tipped to get 100W charging via 3C listing; Xiaomi 18T specifications and India launch tipped - 91Mobiles",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFEyV2w1NzFFUFV3WnFEb3Q2NG9Wc3l5RWIxbkkzZkFjWXZGUHlWMWV2VjM0SGVmdk9wUlFudG13Yjd4VDF0bjdVNzZmeUxEYVRCejhLRGVndWgzTzNENGJ5WmpBc0s2MllyYzYtYUp4ZHp1b0hTTXFxY0RlSnNMQzdxTDhWMlXSAYwBQVVfeXFMTi1uUm9aYXprUGE1OGhkcWtCOUxJY2k0SlFCeUdwN1BPdTZGMWZrNWt3NFh0YTR5bHJZa1FHeXZubzdENy1JTERRNkpYb1d3VHUxT25wZkE4dWRzM2ZEMXJrb1RuYmxDb2xROGstYk1peUVxS3hSTnNwanczeV9zXzJHYzNib3lsTVg1X0M?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Another report says that the Xiaomi 18 Ultra has been canceled, reveals monster specs - GSMArena.com news - GSMArena.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY0x3eXl0WDdkalFwQzZ1MHIzLWU4cTh5UUpQRVVscm82TjNtVDkwaGhVdTZvQVNHTUl6RzJDTTA5ZXFvZ2dXdUctWlU4YVVYS1FIYUxITjhhZG5tT0V4N1VOSXNVTjdjQS1XTWxYOXBmX2YzMThxcDZSSWlWRmdMd1p0UmlDNElCUXNrZ3RGTk02V0pTX195MGoyZDlYcmVZcFVLRHBReXRGeEJoLVFHcnpaZ0UwZFBFVVl0ZXlrRTdid9IBvgFBVV95cUxQaWl3N01hTXJaTklscFAzYmFYZG5NQ2hxQ1JybEM3NmlyRXVSbzlPcVZ2WGFmX1duTHlTRkZIdnRwbE42N3lRRV9IaEJ5U3NoeE9XX3IxVUE1dC1ub2lOTXVfSXZGNDhkcGhreDNnbS1WeVJzcW9yX25sQ3RodW5CX0FkRlJCdm0zeTRHVjlJb1FFY2RMalZvRWszNWhiN0RFdGMyajJjQ2RDc2Jrc3RVakYtbzlibG90RDA1SWlB?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Xiaomi sees smartphone cost pressures easing, looks to EVs for growth - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFRYQnpLMVVFZjJ6UVhyZ0RNbkhzRVFCMnZOOE5IMkp3dDhLQ2gtYXplV0ZPMGhCMmZ4RFpIemJ2eGxvbmN3YnJYaktaVVdqOTlrZ1dwTGRTUWhSNHczaDFPanZfQWlXM2Z3enR1RF9haDY3T3VWdFFZZldZeDltT0xaTVplSlBnVzFJanJwZjh0Wl9HV1VVLWdZWElyZUZDY1NqdVhFVDEtbXM?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Xiaomi 18 Pro India pricing tipped ahead of launch: here’s how much it could cost - 91Mobiles",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaRGRGY1FFSmVKbXR0M2MwalBQeWlKeS1rNENuVGhzV2EzNkRDTEwyUkxIejdaZHFsNmtjWGtaZkluMEFsOTR5NHpySTNTV3VMOWNyMmFEcXpuakk3ZDVoeVVfaEV6a0lBaEdlU1Jn0gFzQVVfeXFMT0VvVlVCd3dmbU9DZ1pkLUlIel9aSkxhZV9IRW9jOEFpYzJ0c2YzaUcyU3d1cWE0TmFHbGpqdHYtd2JtcFNUaUZUN2tUU2xmOEZDUkMzdkt5cXBrMmd1Tlo3cnRwcE1ELUZaeUxwckhneWozaw?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "mrp",
+     "rebalance"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -306161,9 +306203,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 53"
+    },
+    {
+     "at": "2026-12-02T04:57:16+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 66: qualified"
     }
    ],
-   "updated_at": "2026-11-27T15:53:17+05:30",
+   "updated_at": "2026-12-02T04:57:16+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -306173,7 +306221,8 @@
     "at": "2026-12-01T08:34:24+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": null
   },
   {
    "id": "L2228",

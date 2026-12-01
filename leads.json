@@ -259627,9 +259627,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Sandeep Mittal: sandeep.mittal@makemytrip.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-02T05:00:30+05:30",
+     "actor": "resume-tailor (gemini-3.7-flash)",
+     "event": "resume tailored",
+     "detail": "ATS 63 -> 78"
     }
    ],
-   "updated_at": "2026-11-30T10:42:07+05:30",
+   "updated_at": "2026-12-02T05:00:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -259644,28 +259650,45 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T22:52:42+05:30",
-    "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
-    "score": 67,
+    "made_at": "2026-12-02T05:00:30+05:30",
+    "by": "resume-tailor (gemini-3.7-flash)",
+    "base": "26882879e2",
+    "score": 78,
     "base_score": 63,
     "missing": [
-     "product management",
-     "product strategy",
      "product analytics",
      "requirements gathering",
-     "communication",
      "ownership",
      "user acquisition",
      "homepage",
      "offers",
-     "influence"
+     "influence",
+     "key",
+     "feedback"
     ],
-    "changes": 0,
+    "changes": 7,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says product management",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Ola: reworded \"Worked with COO and CEO on...\", now says communication",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: analysing, data, redistribute",
+     "Outreach: reworded \"Automated the Foundation's fundraising outreach with...\", now says communication",
+     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", now says communication",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: custom, forecasting",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Market Research, KPI Design; left out Production and Inventory planning, Working capital, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Google Sheets",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, REST APIs; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy, market research, communication"
+    ],
     "pages": 1,
     "pdf": "resumes/L1856.pdf",
-    "notes": [],
-    "headline": "Program Management | Cross-functional Collaboration | Market Research | SQL"
+    "notes": [
+     "superr-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

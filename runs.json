@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T01:45:22+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 130 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-29T02:05:12+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3477,6 +3470,43 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 51
+   }
+  },
+  {
+   "at": "2026-12-01T08:36:14+05:30",
+   "agent": "research-worker",
+   "ok": true,
+   "summary": "26 researched (3 qualified, 23 rejected), 0 closed postings binned, 13 left for a person, 1 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
+   "stats": {
+    "researched": 26,
+    "qualified": 3,
+    "rejected": 23,
+    "binned": 0,
+    "left_for_a_person": 13,
+    "errors": 1,
+    "models": {
+     "research": [
+      "gemini-2.5-flash",
+      "gemini-3.8-flash"
+     ],
+     "judge": [
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite",
+      "groq:openai/gpt-oss-120b"
+     ],
+     "reader": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "groq:openai/gpt-oss-120b"
+     ]
+    }
    }
   }
  ]

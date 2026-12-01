@@ -248683,9 +248683,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Sarbani Paul (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-12-02T05:04:23+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 67 -> 71"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-12-02T05:04:23+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-19T23:44:23+05:30",
    "live_check": {
@@ -248705,6 +248711,37 @@
     "job_url": "https://www.linkedin.com/jobs/view/4491350991/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-02T05:04:22+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 71,
+    "base_score": 67,
+    "missing": [
+     "sql",
+     "communication",
+     "ownership",
+     "ambiguity",
+     "attention to detail",
+     "market intelligence",
+     "finance",
+     "monthly",
+     "recurring",
+     "repeatable"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Process Improvement, S&OP, Stakeholder Management; left out Production and Inventory planning, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards, Financial Modelling; left out SAP ERP (MM, PP), SAP Ariba, SQL, Tableau, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: process improvement, automation"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L1775.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

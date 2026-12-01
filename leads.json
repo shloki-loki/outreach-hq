@@ -317824,15 +317824,15 @@
    "key": "silq|product manager|bengaluru",
    "type": "job",
    "company": "Silq",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "silq.com",
+   "company_url": "https://silq.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Product Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4496094832",
    "source_url": "https://www.linkedin.com/jobs/view/4496094832/",
@@ -317858,13 +317858,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "None provided in posting or evidence for India.",
     "fit": "Unknown"
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -317874,15 +317874,58 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Product Manager at Silq asks 4-6 years in PM, exceeding your 3-year max threshold rule.",
+    "fit_notes": "The posting requires '4 to 6 years in product management, ideally on B2B products.' Shlok has ~1.3 years of experience. While his work in S&OP planning [sop], inventory tools [mrp], logistics algorithms [o2d], and prototyping [idekho] aligns with Silq's internal tooling focus, the 4-year minimum requirement triggers an automatic reject.",
+    "pay_notes": "No pay stated in posting; evidence search returned no India salary data for Silq.",
+    "culture_notes": "No employee reviews or culture flags found for Silq in India.",
+    "hook": "Silq was founded by former Flexport executives to tackle wasted space in freight shipping where the average US container is only 65% full.",
+    "hook_source": "https://www.linkedin.com/jobs/view/4496094832/",
+    "researched_at": "2026-12-02T04:40:32+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Latham Advises SILQ on US$75 Million Financing Facility - Latham & Watkins LLP",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFhXSk8tU0tFOUVCUFhGaGlGYjZ3R1VsbnpqT0dGalJzdDQ4NC0zblh6ZW50NWw5UVNJZmNGUE5vLUZsVGViSHZDVUp0emlHV1hNTzRTZTltUFZ1dVU4UmhNTFBoZjJ2M1hxTll1dVAxM01FLTlHYVJTTWlaUzdmOU5R?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "SILQ secures $100 m facility to accelerate embedded SME financing - Arab News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSk5Kckp4V2hRUS1nVllmN1Q4dWlwVHhCa2VHNDZ6VjlDZ0I1eHhGbDI3bzE2MXczMm5wWnNCdTY5Xy1PTjVhaGpXUmw1UDBJZFUtSE9lY2JYT1dfNGF6RW5WOXRNZC1YSW9tZmpBd2FNVUdlNGE3SDNHbk94MDBuVXNBX3g2ZEpMUmlpam9kU3ZSa1RvQkxKTXNLVEZIVGtZNmlDc3RLRTV3MmM0UWxJTzRSMk1fR0Q5STZwdGxaNnQ1blZrRUVVeA?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "SILQ lands $75m Fasanara debt line for Saudi SME lender Fina - FinTech Futures",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmZDUm5mc3pZcGhWQVBzaE1pcHpUekhUejNIVmZSN3B1LVVSWFBnRFg5U2dHWXBkMHQ3SEFkSnh6anMzdC1tdHIyQjczRVJ6NEl5QzBDbktVZWlxSElzVFFjdlhCVy1rdjhONG1aNExwMURMZDNiQzdNeUN2OGV2ZnpWTGNURi1tZnNqUTJOZw?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Sohn Tokyo Preview: SILQ Capital’s Hideki Kinuhata on Japan’s Mid-Cap Mispricings, Why Liquidity Is Valuable, and More - Hedge Fund Alpha",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PdV90NzlScGEzc3VXQlRxdlpCQTFnUldrRXVtd01lMWJBM3lfWi1nQ3JCbzhPZV9KdmNkRkJseHBOUjVXOGRMRUJJd01Rc3Z2OV8zV2tQX0gtdzRNaVpYVzhMajBqaks3VFMxSm9QLVdfenlMTWc3Y2JpOA?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "4-Ingredient Adas bis-Silq (Lentil & Chard Soup) Is Like a Hug from My Jida - EatingWell",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UEtYY2VBU21wZ0VTY3EwTnJDMlo3bUR0Z1dKYVoyTzBMYnd5VVBrOTNBZ0Vad1NITmlXeFVfMW81RkRUYU5aZGlLN2hHeUIyZlduSGR3RUJQam1kM3VpOVZWeUF5bzJGNERmdE1sZ2VfalF4a0RYM1NR?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Saudi Arabia's SILQ raises $20 million from Gemcorp to expand financing services for small and medium enterprises. - jawlah.co",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1vY2twMWFfUmhyVEh3aDlQeWwyS1NUSFpmakhLeVY5TFd3NVNITFU2MGhOclVoU0RTdzFjWEdKcw?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "mrp",
+     "o2d",
+     "idekho"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -317906,9 +317949,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-02T04:40:32+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The posting requires a minimum of 4 years of product management experience ('4 to 6 years in product management'), exceeding Shlok's maximum threshold of 3 years.)"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30"
+   "updated_at": "2026-12-02T04:40:32+05:30",
+   "reject_reason": "The posting requires a minimum of 4 years of product management experience ('4 to 6 years in product management'), exceeding Shlok's maximum threshold of 3 years."
   },
   {
    "id": "L2322",

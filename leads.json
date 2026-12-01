@@ -299546,9 +299546,15 @@
      "actor": "send-track",
      "event": "apply_kit",
      "detail": "application answers prepared"
+    },
+    {
+     "at": "2026-12-01T08:39:22+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 70 -> 70"
     }
    ],
-   "updated_at": "2026-11-30T10:44:15+05:30",
+   "updated_at": "2026-12-01T08:39:22+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
@@ -299560,7 +299566,33 @@
     "why": "model answer failed the checks: hook_source must be exactly the posting URL or one of the numbered source URLs",
     "by": "research-worker"
    },
-   "verified_at": "2026-11-30T13:38:43+05:30"
+   "verified_at": "2026-11-30T13:38:43+05:30",
+   "resume": {
+    "made_at": "2026-12-01T08:39:22+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 70,
+    "base_score": 70,
+    "missing": [
+     "ownership",
+     "buy",
+     "retailers",
+     "kirana"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
+     "Sales: \"Accelerated festival revenue by 30%, curating...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint",
+     "Skills, Tech and AI: added AI Agents, Data Analysis, Experimentation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2190.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
+   }
   },
   {
    "id": "L2191",

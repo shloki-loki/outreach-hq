@@ -274159,7 +274159,7 @@
    "key": "gripit|associate product manager|india",
    "type": "job",
    "company": "GRIPIT",
-   "company_domain": "",
+   "company_domain": "gripit.in",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/gripit-india",
    "company_note": "",
@@ -274198,8 +274198,8 @@
    },
    "score": {
     "rules": 62,
-    "research": 45,
-    "total": 52,
+    "research": 35,
+    "total": 46,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -274209,14 +274209,14 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "Associate Product Manager at GRIPIT in Ahmedabad, asks 2-4 yrs; your experience is 1.3 yrs.",
-    "fit_notes": "The posting asks for '2–4 years of experience in product management, NPD or consumer durables' and a 'B.E./B.Tech in Mechanical, Electrical, Electronics or Industrial Engineering. MBA in Operations or Product Management is an advantage.' Shlok has a B.Tech in Electrical and Electronics Engineering from IIT Guwahati and has done extensive production planning and supply chain work ([sop], [ceo-coo]), but his total experience is about 1.3 years, which does not meet the 2-year minimum.",
+    "done": true,
+    "headline": "Associate Product Manager for physical home appliances at GRIPIT in Ahmedabad, asking 2-4 yrs; location is not Bengaluru.",
+    "fit_notes": "The posting asks for '2–4 years of experience in product management, NPD or consumer durables', 'Understanding of BOM, product costing and manufacturing processes', and 'Strong Excel and PowerPoint skills'. His BOM, manufacturing, and S&OP background ([sop], [mrp], [ceo-coo]) map well to the manufacturing and cost optimization requirements. However, the role is based in Ahmedabad, Gujarat, violating his location preference (Bengaluru or remote first).",
     "pay_notes": "Pay not stated in the posting.",
-    "culture_notes": "Headcount, ratings, stage/funding, and culture details were not found in the evidence.",
+    "culture_notes": "Company stage, funding, headcount, ratings, and culture flags were not found in the evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": "2026-11-24T02:13:29+05:30",
+    "researched_at": "2026-12-01T08:34:59+05:30",
     "by": "research-worker",
     "sources": [
      {
@@ -274227,13 +274227,14 @@
     ],
     "matched_facts": [
      "sop",
+     "mrp",
      "ceo-coo"
     ],
     "review": "pending",
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -274269,10 +274270,16 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-12-01T08:34:59+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 46: rejected (The location is Ahmedabad, Gujarat, which is not Bengaluru and the role is not remote-first. Additionally, it requires physical presence to coordinate with Chinese and Indian manufacturers and handle physical product samples and prototyping on-site.)"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
-   "reject_reason": null,
+   "updated_at": "2026-12-01T08:34:59+05:30",
+   "reject_reason": "The location is Ahmedabad, Gujarat, which is not Bengaluru and the role is not remote-first. Additionally, it requires physical presence to coordinate with Chinese and Indian manufacturers and handle physical product samples and prototyping on-site.",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

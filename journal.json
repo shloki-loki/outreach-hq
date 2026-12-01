@@ -19799,6 +19799,15 @@
    "title": "Follow-ups: 70 queued",
    "detail": "generic follow-up template",
    "ref": "M1661"
+  },
+  {
+   "id": "J2201",
+   "at": "2026-12-02T00:05:37+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "outside the sending window; 70 approved email(s) wait for the next run",
+   "ref": ""
   }
  ]
 }

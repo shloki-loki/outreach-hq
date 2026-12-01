@@ -920,15 +920,15 @@
    "leads_total": 2320,
    "by_status": {
     "applied": 29,
-    "contacted": 277,
+    "contacted": 285,
     "new": 1010,
     "rejected": 843,
     "replied": 19,
     "skipped": 4,
     "interview": 1,
     "qualified": 78,
-    "to_approve": 9,
-    "followup_due": 50
+    "to_approve": 4,
+    "followup_due": 47
    },
    "by_source": {
     "linkedin_post": 58,
@@ -951,19 +951,19 @@
    "qualified_total": 119,
    "researched_total": 1009,
    "with_email_total": 1046,
-   "emails_sent_total": 1205,
-   "emails_sent_today": 60,
+   "emails_sent_total": 1215,
+   "emails_sent_today": 70,
    "cold_sent_total": 648,
    "people_replied": 21,
    "bounces_total": 55,
    "reply_rate": 0.032,
-   "bounce_rate": 0.046,
+   "bounce_rate": 0.045,
    "applied_total": 31,
    "referrals_sent": 0,
    "interviews": 1,
    "offers": 0,
    "to_approve": 5,
-   "followups_due": 50,
+   "followups_due": 47,
    "new_leads_7d": 326
   }
  }

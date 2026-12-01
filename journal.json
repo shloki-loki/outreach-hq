@@ -19934,6 +19934,15 @@
    "title": "Ran",
    "detail": "outside the sending window; 70 approved email(s) wait for the next run",
    "ref": ""
+  },
+  {
+   "id": "J2216",
+   "at": "2026-12-02T04:59:07+05:30",
+   "by": "research-worker",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "25 researched (4 qualified, 21 rejected), 2 closed postings binned, 9 left for a person, 4 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
+   "ref": ""
   }
  ]
 }

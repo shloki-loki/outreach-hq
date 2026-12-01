@@ -106686,10 +106686,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-01T00:05:24+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -106716,9 +106715,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-01T11:42:57+05:30",
+     "actor": "follow-up",
+     "event": "drafted",
+     "detail": "followup1 email to Dilip Chabria awaiting approval"
     }
    ],
-   "updated_at": "2026-12-01T00:05:24+05:30",
+   "updated_at": "2026-12-01T11:42:57+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

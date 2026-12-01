@@ -314964,8 +314964,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 60,
+    "total": 60,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -314975,15 +314975,25 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Founder's Office at Impact Beacon, but pay is unknown and location is India (not explicitly Bengaluru or remote).",
+    "fit_notes": "The posting asks for someone who is 'a thinking partner to leadership' to 'take on open-ended challenges from leadership, frame the real problem and come back with clear, workable options' and 'help us expand into new markets'. It lists 'Good to have: experience with nonprofits, international development, consulting or business development.' It does not state years of experience required, does not require an MBA or consulting as a hard requirement (lists consulting as a 'good to have'), and does not state pay. Shlok's experience partnering with Ola Electric's COO and CEO on fulfilment operations [ceo-coo] and running S&OP planning [sop] map well to structured problem solving and working closely with leadership, but the pay and exact location remain unknown risks.",
+    "pay_notes": "Pay is not stated in the posting, and no web search evidence was found for Impact Beacon.",
+    "culture_notes": "No company website, ratings, or reviews found in search results.",
+    "hook": "I noticed Impact Beacon is scaling its knowledge partner model into the US and UK while expanding its global network of Impact Catalysts.",
+    "hook_source": "https://in.linkedin.com/jobs/view/founder%E2%80%99s-office-growth-and-innovation-at-impact-beacon-4494518531",
+    "researched_at": "2026-12-01T08:27:08+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "ceo-coo",
+     "sop"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -315007,9 +315017,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-01T08:27:08+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 60: rejected (Pay is completely unknown with no evidence to suggest it meets the Rs 24.5 LPA threshold, location is 'India' without confirmation of Bengaluru or remote-first status, and the role is outside Bengaluru.)"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:27:08+05:30",
+   "reject_reason": "Pay is completely unknown with no evidence to suggest it meets the Rs 24.5 LPA threshold, location is 'India' without confirmation of Bengaluru or remote-first status, and the role is outside Bengaluru."
   },
   {
    "id": "L2318",

@@ -300530,9 +300530,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 72 -> 76"
+    },
+    {
+     "at": "2026-12-01T10:44:50+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Prerna Mahato awaiting approval"
     }
    ],
-   "updated_at": "2026-11-30T15:12:07+05:30",
+   "updated_at": "2026-12-01T10:44:50+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",

@@ -285334,7 +285334,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Gurugram, Haryana, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494331873",
    "source_url": "https://in.linkedin.com/jobs/view/founder%E2%80%99s-office-associate-at-offcomfrt-apparels-llp-4494331873",
@@ -285365,8 +285365,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 15,
+    "total": 33,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -285376,15 +285376,24 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Founder's Office Associate at Offcomfrt Apparels asks 0+ yrs, but pays ₹25k-₹30k/month (~3.6 LPA max) which is far below the pay floor.",
+    "fit_notes": "The role accepts fresh graduates (0+ years) to assist the Founder & CEO with project tracking and business coordination. While Shlok's experience partnering with C-level leadership [ceo-coo] matches the core responsibilities, this is a junior execution role.",
+    "pay_notes": "Posting states a salary of ₹25,000–₹30,000 per month (3–3.6 LPA), which is below the target compensation.",
+    "culture_notes": "No company reviews or culture information available.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-02T04:38:04+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -285408,9 +285417,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-02T04:38:04+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 33: rejected (The role offers ₹25,000–₹30,000 per month (~3–3.6 LPA), which is far below the ₹15 LPA minimum floor.)"
     }
    ],
-   "updated_at": "2026-11-25T03:13:39+05:30",
+   "updated_at": "2026-12-02T04:38:04+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -285420,7 +285435,8 @@
     "at": "2026-12-01T08:25:45+05:30",
     "why": "model answer failed the checks: pay basis is 'stated' but the posting states no figure; use estimate or unknown",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "The role offers ₹25,000–₹30,000 per month (~3–3.6 LPA), which is far below the ₹15 LPA minimum floor."
   },
   {
    "id": "L2064",

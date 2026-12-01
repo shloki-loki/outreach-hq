@@ -19628,6 +19628,15 @@
    "title": "Failed supervisor/check 1 Dec 11:20 explained",
    "detail": "The 11:20 IST supervisor/check run was marked failed only because M1438 (Paras, leafstudios.in) and M1448 (Ratan, parksmart.in), both follow-ups claimed 30 Nov 17:40 and 18:11, are still in status failed with 'send interrupted, not in Gmail Sent'. They were never retried, so nothing went out. See I0127 and I0128; Shlok presses Retry.",
    "ref": "I0127"
+  },
+  {
+   "id": "J2182",
+   "at": "2026-12-01T20:13:09+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Follow-up drafts need a look before approving",
+   "detail": "48 follow-up drafts (M1613-M1660) and 6 cold drafts (M1607-M1612) wait for approval, all created 1 Dec, none older than a day. Follow-up logged that six follow-up addresses may belong to a different company (L0663 navi.com, L0683 pocketfm.com, L0679 matrixpartners.in, L0672 tuningbill.com, L0651 abhiloans.com, L0688 truestate.in), and that L0629, L0630 and L0632 were not drafted because their first email probably never sent. Also 5 older follow-up drafts from 25-27 Nov (2 on 25th, 2 on 26th, 1 followup2 on 27th) are still waiting, 4-6 days, over the 3-day mark.",
+   "ref": ""
   }
  ]
 }

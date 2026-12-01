@@ -314306,15 +314306,15 @@
    "key": "glance|senior product manager|bengaluru",
    "type": "job",
    "company": "Glance",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "glance.com",
+   "company_url": "https://glance.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Senior Product Manager",
    "tier": "2 - Product / Program / BD",
    "location": "bangalore",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "greenhouse",
    "source_id": "glance:8276036",
    "source_url": "https://job-boards.greenhouse.io/glance/jobs/8276036",
@@ -314345,8 +314345,8 @@
    },
    "score": {
     "rules": 80,
-    "research": null,
-    "total": 80,
+    "research": 45,
+    "total": 59,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -314357,15 +314357,56 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "APM at Glance in Bengaluru asks 1-3 yrs PM experience; your InsuranceDekho product intern work and Alcheringa app build map to it.",
+    "fit_notes": "The posting asks for '1 to 3 years of Product Management experience, preferably with B2C mobile products' and 'experience launching consumer-facing products'. No MBA or consulting background is required. Shlok's Technical Product Internship at InsuranceDekho [idekho] and building the ticketing portal/app at Alcheringa [alcheringa] directly demonstrate product building and execution.",
+    "pay_notes": "Pay is not stated in the posting and no company-specific salary data was found in the search evidence.",
+    "culture_notes": "Glance (InMobi Group) is backed by Mithril Capital, Google, Jio Platforms, and recently L Catterton. Specific Glassdoor ratings were not provided in the search context.",
+    "hook": "Glance recently secured a strategic investment from L Catterton to expand its AI-driven shopping business in the US.",
+    "hook_source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjNyendvVGwycDdJemE4OXVVNjM2c1VOM1Nwb0xrSTZVZktMQUw0U0VXcUdjSmtfUkFySkdab3pGZm1sQ0VOOVFaS1I2QksxNXR2ejhOWUNkVHJmUXFwYVRRMS0yZTlmU2VJY2xoU1h5N0RrbTB6cmVYY0lxRXRUUkxkSm8xeTJQWmZrRDVLRzRTaU9oSF9BckxsUEJmRnJlTVhhTmtB?oc=5",
+    "researched_at": "2026-12-01T08:24:17+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Glance brings agentic shopping to iOS - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkd1eEFrazNxYnJjR09VTmlSd2I0ZUNQTTRkaThrdm9ZMmNieWM2TnpCSjZheVRJbl9uaVlSbDZDTlFzTXA0WWxWR2lLZmFibmJyM2dKd1J5Tm4ycnpfcFdNTU1LaXdMODZmal9uSjdlMDlmelpuMlBvQ20zb0ZORWlQeG9XeDBjY2hZU2JqMDhCYkxKMmdZcUhJdjRmQnMxTzlJNm1jQ1ZScXVleXoyX1NOQXUycDdpbk1EVE9ZMDfSAcYBQVVfeXFMTk9GSTUyNjBibjFib2xvN1Zjd3pHSzZETVZETUxvUHMyUVNjWUFfMTE1SFc1Z2NYMWxUTi1tOGJuc21Lcmd5QnF3dU1nQnk5cG9VS1E1OVpNV2VZdUxIVkZrcWlyZWVqdlMyd3czZE9ReGFKZlNQMHZ4WFkyZUdFc19kbzc3Si11cHdJMnhKN3BvT0szZUZkTy1hQUFaUlV4RmxGN3F1Y0huelpHbHJmQkVNajVFS3VfaTVDLWp5SmJQd3ZZYllB?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "L Catterton makes strategic investment in Jio Platforms-backed Glance - Entrackr",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmIyNVdBTEw4empHMThpWmZSTUpfMGVSNEdhNHZ6UGdZVUYxYzd2bEVJdDZ2NTd4bEREZVRRazVJYlIteFdWU2UxYXJ5UUJLUTU4S2xoYUFjcS1uZFgxQ29yejBZWGpLd1R1N3RVQjFab3pNQTVLZ1IxWkhKcy1hazdfVk9ZblJxMnJrZmM0a2Z3LWhKNUUyeE0xR3pkaGhBNFZTVU1aVjNJRm5o0gGsAUFVX3lxTE5WYjI1V0FMTDh6akcxOGlaZlJNSl8wZVI0R2E0dnpQZ1lVRjFjN3ZsRUl0NnY1N3hsRERlVFFrNUliUi14V1ZTZTFhcnlRQktRNThLbGhhQWNxLW5kWDFDb3J6MFlYakt3VHU3dFVCMVpvek1BNUtnUjFaSEpzLWFrN19WT1luUnEycmtmYzRrZnctaEo1RTJ4TTFHemRoaEE0VlNVTVpWM0lGbmg?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Glance integrates agentic commerce technology with Apple iOS - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObHQtMUlqZ0lnN184cHhBSWh6TXRxUTJRMm5kZmV5cXJGR25KTzBETnZNU3d4d2pGNUFpT3hHbl9tOGpsQTU1V1RuSHluLXB0WnVMQmp3Y21KSzIySzZycWZTZExocVNiRzZLNExPMFBCeTdKbTJNRWdDeXp2LWkyR2ljUjVZX1hQRUNnSkJDekY5aDVfM2kxYmp4YzBQRl9DTTVRUDIzNFJiM2JhNlRnSzh0c3FNNkdZd1dnQ2dHLVQzZzjSAcoBQVVfeXFMTWpmRGRya0hXVW5iTnJCd2ZuckZORkpKakZtV0FaWURuRXhMZHM4TFhHQU5rcTFkMFUzRHJfOE1YLXN1NmRNNExIbG1GNHcyYTdqZ2JvU2hyLW1nQ2l0X2dtSVhTWWI4ZVlUbENYSlhKclFFal8ydnRMSm8zZm40VzV6YWxwbkRjeGowZmtBOHAxS3RoUUkwSG9tNG10YUF1UjRKZG5rS0M5VHdZZDNEeHRKX3hRMENndFdjdk1mRVBIZHVqSFpQdTdjQQ?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "L Catterton Backs InMobi-Backed Glance To Expand Its AI Shopping Business In US - Inc42",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjNyendvVGwycDdJemE4OXVVNjM2c1VOM1Nwb0xrSTZVZktMQUw0U0VXcUdjSmtfUkFySkdab3pGZm1sQ0VOOVFaS1I2QksxNXR2ejhOWUNkVHJmUXFwYVRRMS0yZTlmU2VJY2xoU1h5N0RrbTB6cmVYY0lxRXRUUkxkSm8xeTJQWmZrRDVLRzRTaU9oSF9BckxsUEJmRnJlTVhhTmtB?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Indian AI company Glance wants iPhone users to talk to Siri for their shopping - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeW9zd1R6bFVWN0FPZElxMUk5emJNYl8tZl9xNTNROHpzUzNsZGpDX3dCYUM5SlFXaWdFdmpkS2g3SmgxWnJIb0poY0NzV0VNYjh5NkV1bEV5WTdLRlFYOG8td2FSSDVFN3ZVWHU3SXYtTUxLcDdWSG83RlF2NDN1N24zclY0ME9iVVNzd2RpOHFDS0dKOFkxZmpoa3p2UWdfZnphaG94bktyMlNBcldBWkV5enBfUXZ4OU1PeDRsM1JvcHcxUmdGLUFMR2lFZ0pjTXk5alh4Ym9oSXVEX0HSAeMBQVVfeXFMUEJpeHpWSGNnN3RiTjIyV3pWSFp2dzQ2YzFobHhvbjRJdTJ2c0FXZnhoZE9pcWZhSWhxQnVlcUlkSXNqQXJxanlybUtqaWpkSlBfeXE5eEhCV3h4YW5IdnNnNy1femFjU21nLXFiR3VqTi1RNUVQd3Y0M3VhYldBUjBkRFpSU0FBeDlCX3BaMVJTcUZzWmdpNTdWZDZraHdIaWVzdDBuTmxMOWlleXhkaEFGQWp2MXdlTmhmLXdJQnE0QUN4VGFCVl95dENtQmF5OWVVWk5YMlhxU2lWbF9lLVpsZk0?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Tajikistan at a glance | FAO in Tajikistan | The Food and Agriculture Organization of the United Nations - Food and Agriculture Organization",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81QkNXM28wMTlmNVZXUmtNUkM0a1BYQjA5M0FDendHRGhTS0Q5U3ZpWTJzT0h1STQzNzBwM3dMRHIxRGpBNjVRY0RiMW5PWkdlZVF3amlZOE01VjBIeVlCdHBVZTgzX2M?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "idekho",
+     "alcheringa"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -314389,9 +314430,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "greenhouse: rule score 80"
+    },
+    {
+     "at": "2026-12-01T08:24:17+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 59: rejected (score 59 is under 60)"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:24:17+05:30",
+   "reject_reason": "score 59 is under 60"
   },
   {
    "id": "L2314",

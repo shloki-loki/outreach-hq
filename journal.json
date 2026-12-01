@@ -19313,6 +19313,15 @@
    "title": "3 follow-ups skipped: first email may not have sent",
    "detail": "L0629 HireQuotient, L0630 Clearfeed, L0632 Neural Defend show status sent but last_error says the send was interrupted / SMTP disconnected and not in Gmail Sent. Not drafted a follow-up; check whether the first email really went.",
    "ref": ""
+  },
+  {
+   "id": "J2147",
+   "at": "2026-12-01T11:47:56+05:30",
+   "by": "follow-up",
+   "kind": "note",
+   "title": "Possible wrong-company addresses on follow-ups",
+   "detail": "L0663 Chaitanya India goes to a navi.com address; L0683 Chirrup to pocketfm.com; L0679 DSLR to matrixpartners.in; L0672 TradeLyncs to tuningbill.com; L0651 KNAB Finance to abhiloans.com; L0688 Podeum to truestate.in. Check before approving. No news search was run per lead (48 leads).",
+   "ref": ""
   }
  ]
 }

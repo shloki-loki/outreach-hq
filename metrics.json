@@ -920,14 +920,14 @@
    "leads_total": 2320,
    "by_status": {
     "applied": 29,
-    "contacted": 270,
+    "contacted": 277,
     "new": 1010,
     "rejected": 843,
     "replied": 19,
     "skipped": 4,
     "interview": 1,
     "qualified": 78,
-    "to_approve": 16,
+    "to_approve": 9,
     "followup_due": 50
    },
    "by_source": {
@@ -951,8 +951,8 @@
    "qualified_total": 119,
    "researched_total": 1009,
    "with_email_total": 1046,
-   "emails_sent_total": 1195,
-   "emails_sent_today": 50,
+   "emails_sent_total": 1205,
+   "emails_sent_today": 60,
    "cold_sent_total": 648,
    "people_replied": 21,
    "bounces_total": 55,

@@ -19583,6 +19583,15 @@
    "title": "Diagnosis: Apify monthly spend $5.00 is over the $3.50 cap; people-finder and scout Apify paused",
    "detail": "Cause: monthly Apify spend reached $5.00, above the $3.50 cap, so every Apify step refuses to run. Fix: Shlok decides whether to raise the cap in config/settings.toml (or wait for the new month on 1 Jan). Until then people-finder adds no contacts and the scout cannot use Apify to read Naukri/LinkedIn pages. Not changed in this scheduled run.",
    "ref": "I0130"
+  },
+  {
+   "id": "J2177",
+   "at": "2026-12-01T20:12:45+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Writer drafted nothing 1 Dec: Gemini free quota used up",
+   "detail": "Cause: Gemini free tier allows 20 requests per model per day and all four configured models were used by 08:41. It resets daily. Fix: nothing needed if drafting by the Claude sessions continues; for more automated drafts add another model or a paid key. Not changed here.",
+   "ref": "I0131"
   }
  ]
 }

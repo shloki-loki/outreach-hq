@@ -284406,14 +284406,56 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 70: qualified"
+    },
+    {
+     "at": "2026-12-01T08:38:07+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 65 -> 88"
     }
    ],
-   "updated_at": "2026-12-01T08:35:33+05:30",
+   "updated_at": "2026-12-01T08:38:07+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-12-01T08:38:06+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 88,
+    "base_score": 65,
+    "missing": [
+     "technical program",
+     "risk management",
+     "complex",
+     "identity",
+     "partners",
+     "development",
+     "google's"
+    ],
+    "changes": 4,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says product strategy",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Ola: reworded \"Worked with COO and CEO on...\", now says communication",
+     "SupeRR: reworded \"Rated players by the win probability...\", new words: forecasting",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP Ariba, PowerPoint, Notion",
+     "Skills, Tech and AI: added AI Agents, Generative AI, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, product strategy, communication"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2068.pdf",
+    "notes": [
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)",
+     "ola-6: kept the original to keep one page"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

@@ -309707,9 +309707,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Madhurima Sarkar: madhurima.sarkar@squareyards.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-01T08:39:36+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 68 -> 68"
     }
    ],
-   "updated_at": "2026-11-30T06:32:24+05:30",
+   "updated_at": "2026-12-01T08:39:36+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -309729,13 +309735,14 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-29T22:51:46+05:30",
+    "made_at": "2026-12-01T08:39:36+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "d18698a822",
-    "score": 78,
+    "base": "26882879e2",
+    "score": 68,
     "base_score": 68,
     "missing": [
      "machine learning",
+     "powerpoint",
      "communication",
      "ambiguity",
      "should possess",
@@ -309745,11 +309752,19 @@
      "estate",
      "proptech"
     ],
-    "changes": 1,
+    "changes": 0,
+    "change_list": [
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Sales: \"Accelerated festival revenue by 30%, curating...\" moved to the top",
+     "Skills, Strategy and Operations: added Market Research, Stakeholder Management, Program Management, Bid Strategy; left out Production and Inventory planning, Working capital, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, SQL, PowerPoint",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: market research"
+    ],
     "pages": 1,
     "pdf": "resumes/L2269.pdf",
     "notes": [],
-    "headline": "Business Development | Stakeholder Management | Market Research"
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

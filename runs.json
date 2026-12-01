@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T03:45:17+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T03:45:25+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3542,6 +3529,13 @@
     "settled": 0,
     "followups_due": 51
    }
+  },
+  {
+   "at": "2026-12-01T09:28:19+05:30",
+   "agent": "lead-scout",
+   "ok": true,
+   "summary": "0 researched, 0 qualified, 0 rejected, 0 emails found; top 2 open leads (Suguna L2222, OYO L1895) are Naukri pages that return 403, so left unresearched; next 10 by score are already marked closed (Instahyre/LinkedIn); Apify skipped: people-finder reports monthly spend at $5.00 vs $3.50 cap; scrape last ran 05:58 today so not refreshed",
+   "stats": {}
   }
  ]
 }

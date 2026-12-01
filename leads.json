@@ -315139,7 +315139,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Panaji, Goa, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494541107",
    "source_url": "https://in.linkedin.com/jobs/view/founder%E2%80%99s-office-%E2%80%93-strategy-business-growth-maritime-offshore-5%E2%80%9310-yrs-at-bennet-and-bernard-custom-homes-4494541107",
@@ -315155,7 +315155,7 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "open": true,
-   "jd": "",
+   "jd": "Location: Goa, India (On-site)\n Employment Type: Full-time\n Experience: 5–10 years\n Target Domains: Naval Architecture & Shipbuilding | Marine Engineering | Maritime & Offshore Operations | Corporate Strategy & New Ventures\n 1. Role Overview \n We are seeking entrepreneurial, commercially astute professionals (5–10 years of experience) to join the Founder’s Office in Goa and work directly with the Founder on business growth, new ventures, and operational excellence within our maritime, shipbuilding, and offshore verticals . Ideal candidates are independent thinkers and capable executors ready to step into leadership roles and deliver measurable results, with experience in building, transforming, or scaling maritime or industrial businesses strongly preferred.\n 2. Key Responsibilities \n Strategy & New Ventures: Work directly with the Founder on strategic priorities; identify new maritime and offshore business opportunities, conduct technical and commercial feasibility assessments, and build financial models and growth plans.\n End-to-End Execution: Lead high-impact projects and new initiatives from conceptualisation to rollout, stepping into leadership and general management roles across business units as required.\n Commercial & Partnerships: Establish strategic industry partnerships, manage key client and stakeholder relationships, and lead commercial discussions and negotiations.\n Operational Excellence & Tech: Diagnose operational and yard/vessel-level bottlenecks, build scalable systems and processes, mitigate business risks, and leverage AI, automation, and emerging maritime technologies to enhance performance.\n 3. Qualifications & Experience \n Experience & Education: 5–10 years of relevant corporate or industry experience with qualifications in Naval Architecture, Marine Engineering, Maritime Operations, or Business Management (MBA/Strategy).\n Proven Ownership: Demonstrated track record of independently managing projects, teams, technical operations, or P&Ls, with a strong grasp of commercial and financial fundamentals.\n Core Capabilities: Sharp research, analytical, and negotiation skills, paired with the executive presence to engage senior management, clients, classification societies, partners, and industry stakeholders.\n Mindset: Adaptable problem solver comfortable operating across technical and commercial disciplines, proficient in modern digital tools, and eager to adopt emerging technologies. (Prior entrepreneurial or leadership exposure is a strong advantage.)\nSeniority level Executive | Employment type Full-time | Industries Real Estate",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -315170,8 +315170,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -315181,15 +315181,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Founder's Office at Bennet and Bernard Custom Homes, but asks 5-10 yrs and maritime/MBA experience you lack.",
+    "fit_notes": "The posting asks for '5–10 years of relevant corporate or industry experience with qualifications in Naval Architecture, Marine Engineering, Maritime Operations, or Business Management (MBA/Strategy)' and 'experience in building, transforming, or scaling maritime or industrial businesses strongly preferred'. Shlok has ~1.3 years of experience, no MBA, no consulting/strategy background, and no maritime domain background.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "No company website, reviews, or culture data found in web search.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-01T08:27:47+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -315213,9 +315220,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-01T08:27:47+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The posting strictly requires 5-10 years of experience (he has 1.3 years) and an MBA/strategy background or specific maritime/naval qualifications which he lacks.)"
     }
    ],
-   "updated_at": "2026-12-01T05:58:16+05:30"
+   "updated_at": "2026-12-01T08:27:47+05:30",
+   "reject_reason": "The posting strictly requires 5-10 years of experience (he has 1.3 years) and an MBA/strategy background or specific maritime/naval qualifications which he lacks."
   },
   {
    "id": "L2320",

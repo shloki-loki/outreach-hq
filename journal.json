@@ -19943,6 +19943,15 @@
    "title": "Ran",
    "detail": "25 researched (4 qualified, 21 rejected), 2 closed postings binned, 9 left for a person, 4 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
    "ref": ""
+  },
+  {
+   "id": "J2217",
+   "at": "2026-12-02T04:59:53+05:30",
+   "by": "resume-tailor",
+   "kind": "issue",
+   "title": "could not tailor the resume for L0004",
+   "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-1\": \"Led strategic execution of the Minimum Stock Limit (MSL) initiative, shifting from make-to-order to stock-and-sell by building a **₹200 Cr inventory** buffer across variant",
+   "ref": "I0132"
   }
  ]
 }

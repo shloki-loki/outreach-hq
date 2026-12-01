@@ -1833,6 +1833,20 @@
    "count": 1,
    "remedy": "Cause: Gemini free tier allows 20 requests per model per day and all four configured models were used by 08:41. It resets daily. Fix: nothing needed if drafting by the Claude sessions continues; for more automated drafts add another model or a paid key. Not changed here.",
    "resolved_at": null
+  },
+  {
+   "id": "I0132",
+   "key": "resume-fail:L0004",
+   "agent": "resume-tailor",
+   "severity": "warn",
+   "title": "could not tailor the resume for L0004",
+   "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-1\": \"Led strategic execution of the Minimum Stock Limit (MSL) initiative, shifting from make-to-order to stock-and-sell by building a **₹200 Cr inventory** buffer across variant",
+   "status": "open",
+   "opened_at": "2026-12-02T04:59:53+05:30",
+   "last_seen": "2026-12-02T04:59:53+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

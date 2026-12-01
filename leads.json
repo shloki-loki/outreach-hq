@@ -14028,15 +14028,15 @@
    "key": "spotdraft|product manager ai|bengaluru",
    "type": "job",
    "company": "SpotDraft",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "spotdraft.com",
+   "company_url": "https://www.spotdraft.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Product Manager - AI",
    "tier": "2 - Product / Program / BD",
    "location": "SpotDraft HQ, Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "ashby",
    "source_id": "spotdraft:88fc1f00-e546-463a-8ba0-78bc89a95cc6",
    "source_url": "https://jobs.ashbyhq.com/spotdraft/88fc1f00-e546-463a-8ba0-78bc89a95cc6",
@@ -14052,7 +14052,7 @@
    "first_seen": "2026-11-12",
    "last_seen": "2026-12-01",
    "open": true,
-   "jd": "ABOUT SPOTDRAFT\n\nSpotDraft is an AI-native contract lifecycle management (CLM) platform built for in-house legal teams “Draft, review, sign & renew faster, with legal in charge” The platform spans the full contract lifecycle: workflow-driven creation, negotiation and collaboration (across Word, Slack, and SpotDraft), a centralised repository with search and access controls, analytics, and native e-signatures compliant with ESIGN and eIDAS.\n\nAI runs through the product, not beside it:\n\nDraftMate AI turns documents into templates by auto-detecting placeholders.\n\nSmart Data Capture extracts contract metadata so teams can search and report on any term.\n\nVerifAI speeds up contract review inside Microsoft Word with suggestions, redlines, and automated compliance checks.\n\nSidebar is a team of always-on AI legal assistants (agents) that handle contract review against your playbooks, regulatory monitoring, and legal research, connected to your contract repository.\n\nOn-device AI runs VerifAI (embeddings, clause extraction, risk scoring, edits) entirely on Snapdragon processors, backed by a January 2026 Qualcomm Ventures round.\n\nCustomers include Abnormal Security, IPSY, Guideline, and Chaberton Energy, with a typical go-live in weeks rather than months. SpotDraft is venture-backed (Series A and Series B, plus a\n\nJanuary 2026 Qualcomm Ventures extension) and runs across Bengaluru and New York.\n\n\n\nTop Outcomes:\n\nWhy this role exists\n\nOur product roadmap increasingly depends on AI doing real work inside the product: extracting structured data from documents, and running agents that take action on a user’s behalf. That only works if two things are true: the underlying extraction is accurate enough to trust, and every AI action is governed (auditable, explainable, escalated to a human when it should be, and safely isolated between customers).\n\nThis role owns that platform. You turn “the AI isn’t accurate enough yet” and “agents need guardrails” into a roadmap, a trust bar, and an interface that other product teams can build against without a standing dependency on one engineer.\n\n\n\n\nDay to Day:\nExtraction accuracy\n\n - Own the roadmap to improve document/data extraction accuracy against defined targets, including major build-vs-improve calls on the underlying approach, in partnership with ML/engineering.\n\n - Define what &quot;accurate enough to trust&quot; means for each use case, and track progress against it on a live, shared metric.\n\n\nAgent runtime & governance\n\n - Own product requirements for the runtime that lets AI agents take actions inside the product.\n\n - Own the governance layer: audit trail, explainability, human-in-the-loop escalation, policy enforcement, and tenant isolation. This is what makes an AI-driven action safe to ship, not just possible to build.\n\n - Define a policy-bounded interface for agent-triggered actions, so actions stay within defined guardrails without requiring engineering review per action.\n\n\nPlatform-as-a-service discipline\n\n -…",
+   "jd": "ABOUT SPOTDRAFT\nSpotDraft is an AI-native contract lifecycle management (CLM) platform built for in-house legal teams “Draft, review, sign & renew faster, with legal in charge” The platform spans the full contract lifecycle: workflow-driven creation, negotiation and collaboration (across Word, Slack, and SpotDraft), a centralised repository with search and access controls, analytics, and native e-signatures compliant with ESIGN and eIDAS.\nAI runs through the product, not beside it:\nDraftMate AI turns documents into templates by auto-detecting placeholders.\nSmart Data Capture extracts contract metadata so teams can search and report on any term.\nVerifAI speeds up contract review inside Microsoft Word with suggestions, redlines, and automated compliance checks.\nSidebar is a team of always-on AI legal assistants (agents) that handle contract review against your playbooks, regulatory monitoring, and legal research, connected to your contract repository.\nOn-device AI runs VerifAI (embeddings, clause extraction, risk scoring, edits) entirely on Snapdragon processors, backed by a January 2026 Qualcomm Ventures round.\nCustomers include Abnormal Security, IPSY, Guideline, and Chaberton Energy, with a typical go-live in weeks rather than months. SpotDraft is venture-backed (Series A and Series B, plus a\nJanuary 2026 Qualcomm Ventures extension) and runs across Bengaluru and New York.\nTop Outcomes:\nWhy this role exists\nOur product roadmap increasingly depends on AI doing real work inside the product: extracting structured data from documents, and running agents that take action on a user’s behalf. That only works if two things are true: the underlying extraction is accurate enough to trust, and every AI action is governed (auditable, explainable, escalated to a human when it should be, and safely isolated between customers).\nThis role owns that platform. You turn “the AI isn’t accurate enough yet” and “agents need guardrails” into a roadmap, a trust bar, and an interface that other product teams can build against without a standing dependency on one engineer.\nDay to Day:\nExtraction accuracy\n - Own the roadmap to improve document/data extraction accuracy against defined targets, including major build-vs-improve calls on the underlying approach, in partnership with ML/engineering.\n - Define what &quot;accurate enough to trust&quot; means for each use case, and track progress against it on a live, shared metric.\nAgent runtime & governance\n - Own product requirements for the runtime that lets AI agents take actions inside the product.\n - Own the governance layer: audit trail, explainability, human-in-the-loop escalation, policy enforcement, and tenant isolation. This is what makes an AI-driven action safe to ship, not just possible to build.\n - Define a policy-bounded interface for agent-triggered actions, so actions stay within defined guardrails without requiring engineering review per action.\nPlatform-as-a-service discipline\n - Define and maintain a self-serve interface so other product teams can build on this platform without filing a ticket to a single engineer for routine requests.\n - Partner with adjacent platform owners (e.g., core integrations/data) so teams building on top see one coherent surface, not competing conventions.\n - Push back on one-off requests that would turn the platform back into a bottleneck.\nWhat success looks like (first 2-3 quarters)\n - A clear, evidence-based call made on the extraction approach, with a dated accuracy trajectory behind it rather than opinion.\n - Defined accuracy targets met on priority use cases, tracked on a live dashboard.\n - At least one AI-driven agent live in production with the escalation/governance loop actually working, not just the underlying model.\n - At least one other product team consuming the platform self-serve, with no standing ticket queue for routine requests.\n - Usage and override rates on agent-triggered actions instrumented and reviewed.\n   \nRequirements:\n - 3+ years in product management, including a stretch owning a platform, API, or infrastructure-facing product used by other internal teams, not exclusively customer-facing feature work.\n - Direct experience shipping ML/AI-backed product where trust and accuracy were the product, not a feature bullet. You’ve defined a precision/recall bar and held engineering to it.\n - Working fluency in what “governance” means for an AI system in production: audit trails, explainability, human-in-the-loop design, policy enforcement, tenant/data isolation. You don’t need to have built all of these, but you’ve shipped alongside at least one and know why each exists.\n - Comfortable owning a roadmap with genuine capability uncertainty and communicating that uncertainty honestly to stakeholders instead of smoothing it over.\n - Platform-PM instincts: default to “how do I make this self-serve” over “how do I build this feature for one team” Says no to scope creep that would make you a bottleneck.\n - Senior-level autonomy: given a problem area rather than a spec, you set the why, frame the what and how, and are trusted with the area’s roadmap and prioritization end to end.\nNice to have\n - Prior experience in a regulated domain where explainability/audit was a hard requirement rather than a nice-to-have.\n - Exposure to agent-action protocols (e.g., MCP) or policy-engine design for agentic systems.\nBonus points\nNone of these are required, but they will set you apart:\n - CLM, legal-tech, or contracts domain experience.\n - Direct customer-facing experience in a Sales, Customer Success, Solutions, or pre-sales role or a track record of close partnership with those teams.\n - Experience shipping AI-native or AI-assisted products to production.\n - A background in a fast-scaling B2B SaaS environment.\nWhy SpotDraft?\n - Brilliant teammates—Work with some of the sharpest minds in legal tech.\n - Expand your network—Interact with top founders, investors, and industry leaders.\n - Real impact—Take ownership of projects and see your work in action.\n - Big goals, bold moves—We trust you to deliver, innovate, and push boundaries.\n \nOur Core Values\n - Our business is to delight Customers\n - Be Transparent. Be Direct\n - Be Audacious\n - Outcomes over everything else\n - Elevate each other\n - Be Passionate. Take Ownership.\n - Be 1% better every day\nAll candidates’ personal data shared during the recruitment process will be handled with utmost confidentiality and used solely for hiring purposes, in line with applicable data protection regulations.\n*SpotDraft is an equal-opportunity employer. Candidates will not be discriminated against based on race, ethnicity, color, religion, caste, sex, gender identity, sexual orientation, national origin, veteran, or disability status",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -14067,8 +14067,8 @@
    },
    "score": {
     "rules": 53,
-    "research": null,
-    "total": 53,
+    "research": 62,
+    "total": 58,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -14078,15 +14078,42 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Product Manager AI at SpotDraft in Bengaluru, asks 3+ yrs; your platform scale work maps to AI governance.",
+    "fit_notes": "The posting asks for \"3+ years in product management, including a stretch owning a platform, API, or infrastructure-facing product\" and experience with AI governance and trustworthiness. Shlok has 1.3 years of total experience, but per Shlok's rules (2026-11-29), never reject because his years are under a minimum of 3 or less; a posting asking 3 years minimum is a FIT. While he is not a dedicated PM, his work owning complex cross-functional platforms, APIs, and systems at Ola Electric (such as building a lotting algorithm [o2d] and implementing SAP MRP from scratch [mrp]) maps directly to platform and infrastructure ownership.",
+    "pay_notes": "Pay is not stated in the posting, and no specific salary evidence was found in the search results. Needs evaluation during screening against the Rs 24.5 LPA fixed target.",
+    "culture_notes": "Venture-backed Series A/B CLM platform with a January 2026 Qualcomm Ventures extension. Recently appointed Sajana Shankaran as VP, HR [S1]. Specific employee culture ratings and review counts were not found in the evidence.",
+    "hook": "SpotDraft recently appointed Sajana Shankaran as Vice President of Human Resources in November 2026 following expansion backed by Qualcomm Ventures.",
+    "hook_source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJraGpGTjA3cXk1RnJBY3l6dlUtZElQT3haVGhVdHdZM2NoZjFiQWhiWDIxeDdjbTl1Z1J2eHQtSVRYeVJCeW9GTFpWM1p2YXA2VlBLc2luYm1VeFBPMnJVOER5MzlqY0Zrbm1QQVhpR0VxTXhldXFBU011R1Z5eFEzcGZkX1BOZGViSEM1Y0U5WHhRWHN6UU56RVhyMlE2WDZ5S2ZGS3FtSG9pdU1OVm5hU3BhMHNzYTFfcQ?oc=5",
+    "researched_at": "2026-12-02T04:57:01+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "SpotDraft appoints Sajana Shankaran as Vice President, Human Resources - People Matters - HR News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRXJraGpGTjA3cXk1RnJBY3l6dlUtZElQT3haVGhVdHdZM2NoZjFiQWhiWDIxeDdjbTl1Z1J2eHQtSVRYeVJCeW9GTFpWM1p2YXA2VlBLc2luYm1VeFBPMnJVOER5MzlqY0Zrbm1QQVhpR0VxTXhldXFBU011R1Z5eFEzcGZkX1BOZGViSEM1Y0U5WHhRWHN6UU56RVhyMlE2WDZ5S2ZGS3FtSG9pdU1OVm5hU3BhMHNzYTFfcQ?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "SpotDraft Appoints Sajana Shankaran As VP, Human Resources - BW People",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2UzeHd5RW95V3JZZWM0bVRkV0NDN0w3Wi02cVZiakdhZHYwMEdONTg2NzdlUTE4M2VCVlRvQk9rLWNwVi11WU81aVVncEhNRUR4Q3RDME10NkstLXZMYk1kMWgxRnYzclNwMllYYnIxdE1ic2w3U2FWWDhKNWplTHN4TXRjRlBtYVhHRVlYaWtkdGpFc3BRSGxyRmM?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "SpotDraft appoints Sajana Shankaran as Vice President, Human Resources - MediaBrief",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzE3YnBVallkWTZHUVpwVnZkcEhPenJncjhfYXdGb1pHRGNkWF9yMU1NbElrNV9MY2xLWnBZQldNUmR2UGJVSDNhaTdSNU5OZWV2RnNfT0ZTVFZNOEJ3V0dtdkpxLWtRV2ZnV0FJaUg2QkcyaXVOVDdqakRLTnV6TDIxVWtJWFFZZ053M0NEcWh0bTlJSHYwSQ?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "o2d",
+     "mrp",
+     "sop"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -14110,9 +14137,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "ashby: rule score 53"
+    },
+    {
+     "at": "2026-12-02T04:57:01+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 58: rejected (score 58 is under 60)"
     }
    ],
-   "updated_at": "2026-11-12T21:02:04+05:30",
+   "updated_at": "2026-12-02T04:57:01+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",
@@ -14122,7 +14155,8 @@
     "at": "2026-12-01T08:33:21+05:30",
     "why": "model answer failed the checks: years_asked is 3, within the 3-year limit: that is a fit, not a reason to reject (2026-11-29, Shlok). Reject only for another reason, or qualify",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "score 58 is under 60"
   },
   {
    "id": "L0088",

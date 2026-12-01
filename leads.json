@@ -98004,9 +98004,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Rishabh Nagpal"
+    },
+    {
+     "at": "2026-12-01T08:13:43+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Vishva Sharma"
     }
    ],
-   "updated_at": "2026-12-01T08:11:43+05:30",
+   "updated_at": "2026-12-01T08:13:43+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

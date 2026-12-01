@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T13:05:17+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T13:05:26+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3611,6 +3598,19 @@
     "binned": 13,
     "unknown": 1779,
     "confirmed_on_careers_page": 1
+   }
+  },
+  {
+   "at": "2026-12-01T21:45:18+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 29 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 29
    }
   }
  ]

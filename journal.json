@@ -19565,6 +19565,15 @@
    "title": "Apify monthly spend $5.00 is over the $3.50 cap; people-finder and scout Apify paused",
    "detail": "At 08:40 1 Dec people-finder stopped: Apify spend this month is $5.00, and one more run (up to $0.06) would pass the $3.50 cap. 0 companies searched, 0 people added. lead-scout at 09:28 also skipped Apify for the same reason. Spend is already above the cap, so something spent past it (a run before the cap check, or the cap was lowered).",
    "ref": "I0130"
+  },
+  {
+   "id": "J2175",
+   "at": "2026-12-01T20:12:27+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Writer drafted nothing 1 Dec: Gemini free quota used up",
+   "detail": "At 08:41 1 Dec the writer stopped early with 0 cold emails, 0 follow-ups, 0 LinkedIn notes: free daily quota (20 requests per model) was used on gemini-3.8-flash, 3.7, 3.6 and 3.5. research-worker at 08:36 also hit a Gemini 503 (high demand) once and left 13 leads for a person. Drafts that did get made today came from send-track (6 cold, M1607-M1612) and follow-up (48, M1613-M1660) running in Claude sessions.",
+   "ref": "I0131"
   }
  ]
 }

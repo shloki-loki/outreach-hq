@@ -42656,7 +42656,12 @@
     "state": "live",
     "why": ""
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "research_attempt": {
+    "at": "2026-12-02T04:58:34+05:30",
+    "why": "model answer failed the checks: years_asked is 2, within the 3-year limit: that is a fit, not a reason to reject (2026-11-29, Shlok). Reject only for another reason, or qualify",
+    "by": "research-worker"
+   }
   },
   {
    "id": "L0286",

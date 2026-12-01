@@ -287840,7 +287840,7 @@
    "key": "prodigyfoods|executive assistant|india",
    "type": "job",
    "company": "Prodigy Foods",
-   "company_domain": "",
+   "company_domain": "prodigyfoods.in",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/prodigy-foods",
    "company_note": "",
@@ -287848,7 +287848,7 @@
    "tier": "1 - Strategy & Ops",
    "location": "Mani Majra, Chandigarh, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494907041",
    "source_url": "https://in.linkedin.com/jobs/view/executive-assistant-founder%E2%80%99s-office-at-prodigy-foods-4494907041",
@@ -287864,23 +287864,23 @@
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "open": true,
-   "jd": "",
+   "jd": "Executive Assistant (Founder’s Office) Company: Prodigy Foods\n Location: Industrial Area, Phase 1, Chandigarh\n Job Type: Full-Time | Work From Office\n Experience: 3-4 Years (Freshers with excellent communication and coordination skills may also apply)\n Salary: 40,000/- to 50,000/- Monthly ( As per experience and interview performance) \nAbout Prodigy Foods Prodigy Foods is a global supplier of protein and energy supplements, specializing in high-quality animal feed ingredients for livestock, poultry, and fish. Established in 2012, the company focuses on delivering reliable, cost-effective products while maintaining quality standards and timely deliveries.\nRole Overview We are looking for a proactive, organized, and detail-oriented Executive Assistant for the Founder’s Office to work closely with the Founder and support business operations, strategic initiatives, and day-to-day management activities. The candidate will be responsible for coordinating across departments, tracking important tasks, preparing reports, and ensuring timely execution of management decisions.\nKey Responsibilities Provide direct administrative and operational support to the Founder.\n Coordinate with internal departments and external stakeholders for business-related activities.\n Track daily tasks, action points, pending work, and management instructions.\n Prepare MIS reports, business presentations, Excel sheets, and management updates.\n Schedule meetings, maintain calendars, and coordinate business visits and appointments.\n Follow up with department heads and employees to ensure timely completion of assigned tasks.\n Conduct basic business research, data analysis, and prepare reports for decision-making.\n Draft professional emails, business communications, and official documents.\n Maintain confidential records, important documents, and management-related information.\n Monitor ongoing projects and ensure smooth coordination between departments.\n Handle other responsibilities and special assignments given by the Founder.\n Required Skills & Qualifications Excellent verbal and written communication skills.\n Strong command of MS Excel, Word, PowerPoint, and email handling.\n Good analytical, organizational, and multitasking abilities.\n Strong follow-up, coordination, and problem-solving skills.\n Ability to prepare reports, presentations, and professional correspondence.\n Smart, presentable, responsible, and detail-oriented.\n Ability to handle confidential information with professionalism.\n Bachelor's degree in Business Administration, Management, or a related field preferred.\n Preferred Candidate Profile Experience in Executive Assistance, Founder’s Office, Business Operations, or Administration.\n Candidates with experience in FMCG, manufacturing, trading, or agri-business will be preferred.\n Immediate joiners preferred.\n Work Schedule: Monday to Saturday\n Working Hours: 9:30 AM – 6:30 PM\n Apply Now: \n Email: hr@prodigyfoods.in\n Contact: 9056701308\nSeniority level Mid-Senior level | Employment type Full-time | Industries Wholesale Import and Export",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
    "stretch": false,
    "pay": {
-    "stated": null,
-    "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "stated": "40,000/- to 50,000/- Monthly",
+    "min_lpa": 0.48,
+    "max_lpa": 0.6,
+    "basis": "estimated",
+    "source": "https://in.linkedin.com/jobs/view/executive-assistant-founder%E2%80%99s-office-at-prodigy-foods-4494907041",
+    "fit": "Below range (estimate)"
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 15,
+    "total": 33,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -287890,15 +287890,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Executive Assistant at Prodigy Foods in Chandigarh, pays ~0.6 LPA; administrative role far below your pay and location requirements.",
+    "fit_notes": "The posting asks for '3-4 Years' of experience and an 'Executive Assistant for the Founder’s Office to work closely with the Founder and support business operations, strategic initiatives, and day-to-day management activities.' While it mentions basic business research and report preparation, the core of the role is heavy on administrative support, scheduling meetings, maintaining calendars, and follow-ups. Shlok's background is in high-level S&OP, inventory management, and direct strategy execution ([sop], [ceo-coo]), making this an administrative mismatch. Furthermore, no MBA or consulting is strictly required, but the pay and location are complete blockers.",
+    "pay_notes": "Stated as 40,000 to 50,000 monthly, which converts to roughly 0.48 to 0.6 LPA, well below Shlok's Rs 24.5 LPA requirement.",
+    "culture_notes": "No company ratings or culture reviews found for Prodigy Foods; industry is wholesale import and export of animal feed ingredients.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-01T08:26:00+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -287922,9 +287929,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-01T08:26:00+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 33: rejected (The stated pay (40,000 to 50,000 monthly, or ~0.48 to 0.6 LPA) falls drastically below Shlok's Rs 24.5 LPA minimum requirement, the location is Chandigarh (onsite), and the core of the job centers on administrative Executive Assistant duties.)"
     }
    ],
-   "updated_at": "2026-11-25T16:12:37+05:30",
+   "updated_at": "2026-12-01T08:26:00+05:30",
    "research_attempt": {
     "at": "2026-11-30T14:23:46+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -287934,7 +287947,8 @@
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The stated pay (40,000 to 50,000 monthly, or ~0.48 to 0.6 LPA) falls drastically below Shlok's Rs 24.5 LPA minimum requirement, the location is Chandigarh (onsite), and the core of the job centers on administrative Executive Assistant duties."
   },
   {
    "id": "L2101",

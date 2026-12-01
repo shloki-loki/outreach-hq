@@ -19304,6 +19304,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 34 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2146",
+   "at": "2026-12-01T11:47:53+05:30",
+   "by": "follow-up",
+   "kind": "note",
+   "title": "3 follow-ups skipped: first email may not have sent",
+   "detail": "L0629 HireQuotient, L0630 Clearfeed, L0632 Neural Defend show status sent but last_error says the send was interrupted / SMTP disconnected and not in Gmail Sent. Not drafted a follow-up; check whether the first email really went.",
+   "ref": ""
   }
  ]
 }

@@ -19952,6 +19952,15 @@
    "title": "could not tailor the resume for L0004",
    "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-1\": \"Led strategic execution of the Minimum Stock Limit (MSL) initiative, shifting from make-to-order to stock-and-sell by building a **₹200 Cr inventory** buffer across variant",
    "ref": "I0132"
+  },
+  {
+   "id": "J2218",
+   "at": "2026-12-02T05:05:13+05:30",
+   "by": "resume-tailor",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "tailored 13 resumes; 1 without a readable posting; 1 failed",
+   "ref": ""
   }
  ]
 }

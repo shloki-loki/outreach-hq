@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T16:25:22+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T16:34:28+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3582,6 +3572,18 @@
       "groq:openai/gpt-oss-120b"
      ]
     }
+   }
+  },
+  {
+   "at": "2026-12-02T05:05:13+05:30",
+   "agent": "resume-tailor",
+   "ok": false,
+   "summary": "tailored 13 resumes; 1 without a readable posting; 1 failed",
+   "stats": {
+    "tailored": 13,
+    "no_posting": 1,
+    "failed": 1,
+    "out_of_quota": 0
    }
   }
  ]

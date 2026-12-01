@@ -98905,7 +98905,7 @@
     "answers": {}
    },
    "first_contacted_at": "2026-11-24T14:16:56+05:30",
-   "replied_at": null,
+   "replied_at": "2026-12-01T10:25:28+05:30",
    "contacts": [
     {
      "id": "C1",
@@ -99013,9 +99013,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Sanjay Dwarika Kedia"
+    },
+    {
+     "at": "2026-12-01T10:25:28+05:30",
+     "actor": "follow-up",
+     "event": "replied",
+     "detail": "sanjay@gozocabs.com: I really value your work, and I'm afraid that you'd be very expensive. Thanks, Sanjay Dwarika Kedia, Co-founder, Director GozoCabs.com _________________________"
     }
    ],
-   "updated_at": "2026-11-30T19:25:29+05:30",
+   "updated_at": "2026-12-01T10:25:28+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -115965,7 +115971,7 @@
      "role_type": "founder",
      "linkedin_url": "",
      "email": "suraj@swishclub.in",
-     "email_status": "verified",
+     "email_status": "bounced",
      "email_source": "Other Funded startup row 161 | Prior address check confirmed by Shlok (2026-11-15); method and check date unspecified.",
      "confidence": 0,
      "why": "",
@@ -116053,9 +116059,15 @@
      "actor": "follow-up",
      "event": "bounced",
      "detail": "dushyant@swishclub.in does not exist; needs a new address"
+    },
+    {
+     "at": "2026-12-01T10:25:28+05:30",
+     "actor": "follow-up",
+     "event": "bounced",
+     "detail": "suraj@swishclub.in does not exist; needs a new address"
     }
    ],
-   "updated_at": "2026-11-30T12:25:32+05:30",
+   "updated_at": "2026-12-01T10:25:28+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

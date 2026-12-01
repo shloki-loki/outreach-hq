@@ -317882,15 +317882,15 @@
    "key": "amazon|business analyst innovation lab|bengaluru",
    "type": "job",
    "company": "Amazon",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "amazon.com",
+   "company_url": "https://www.amazon.jobs",
    "company_linkedin": "",
    "company_note": "",
    "title": "Business Analyst, Innovation lab",
    "tier": "3 - APM / Analyst",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4480525728",
    "source_url": "https://www.linkedin.com/jobs/view/4480525728/",
@@ -317916,13 +317916,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "No pay data in posting or evidence",
     "fit": "Unknown"
    },
    "score": {
     "rules": 64,
-    "research": null,
-    "total": 64,
+    "research": 55,
+    "total": 59,
     "reasons": [
      "3 - APM / Analyst role (+18)",
      "Bengaluru (+20)",
@@ -317932,15 +317932,59 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Business Analyst at Amazon's BLR8 Innovation Lab, asks 1+ yrs in ops planning and SQL; your Ola S&OP planning and lotting algorithms map directly.",
+    "fit_notes": "The posting asks for '1+ years of data analytics or automation experience', '1+ years of capacity planning, operations planning, business analysis or similar experience', and 'Knowledge of data pipelining and extraction using SQL'. Shlok meets this with 1.3 years of experience, SQL proficiency, and hands-on fulfilment planning: [sop] for production planning and inventory control, [o2d] for algorithmic dispatch optimization, and [ceo-coo] for end-to-end fulfilment operations. No MBA or consulting is required.",
+    "pay_notes": "Pay is not stated. Amazon L4 Business Analyst roles in India generally pay below Rs 24.5 LPA fixed, but no verified data was found in evidence.",
+    "culture_notes": "Culture flag: Amazon is shutting down its Kindle e-book store in India as of December 2026. No Glassdoor or AmbitionBox ratings were found in evidence.",
+    "hook": "Amazon's Innovation Lab at BLR8 is piloting automation solutions like Autonomous Mobile Robots (AMRs) and automated packing equipment before scaling across its Indian fulfilment network.",
+    "hook_source": "https://www.linkedin.com/jobs/view/4480525728/",
+    "researched_at": "2026-12-02T04:35:29+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQVVWR2dJMXQ5N3plYkRnb1ZMdmVTWlNXS2JseFRMaTV5WmdZVkp3MVhyVk1FQ09XcFQzN3N3Rko3Vl9mTnF3dndiVVVaVU1Rem5Qdk1FU2VzcDJXZjhBeXhURUtRSFNIR3dOc0VadE14ZHQteGltSkd3VzhMbzNEcmhva2xteWVJM1N6T3J4eXc2VUU0VTE1LVhSNzFnRVRnMS12UDJoSFV3QXE5Mnl4VVVHcThUMmdvZEtvMmZ6RjBtVHo0RjdfNkg0UWlEaGN3Smc?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "YouTube Shopping Creators can now tag Amazon products - blog.youtube",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOThsdTdVT1hwNy1HSXliRXZoWmdWdWoxMElBUjE4TXZ6WnAyQktvRjhtZ3U4ekxlcWJwWnNwcE9WZi0yX2paMGtpRmJhaFZnZGd3LUdyUGVRa3AxcHlUcG1VbE1QUkRpSU5OWEpXSUdjS3dKclpPVU5WY0IycDQzeWc5allIR1E?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Amazon points to water conservation steps in India amid data centre scrutiny - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORXIyRTE5NU9hVTA0ZXhQQ0tsQUF5bjdRUkZYUjg2OE9lbzMtdGJ2d3Vfa3lnMkZaamg3Q3FXdnpiTUk4Nm1YLUdWdTdSaFdiTDVSNHZpcVplQ3p2WDdFV2FoOW5hOFBnYk5ZQUFKUU9KQ0ViekFOcEcwQVUtRnhGLVo4cjdZU2pFVzZOMkVVWWdmZms3TGw3c1kwR0drd0xuUzFPYjNMYmpxV0ctRm1TS2cxMEFXMG9MUmc?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Amazon is shutting down its Kindle e-book store in India - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWJzOHBwMlc3MG0zVkpyazNyMkJXV3BJbjJTUFExNW1UeVd3cEVtNG0zMzNZMF9GV013aXN3blQ1dmFIVHJrVzJFUEFHR3BKSEdrcFplOXhPMWg0cE4tMERmYV9lNTJEVHNBWmlGMzZLanA3c0Y4N252Ty01a09MLWhWOHI5V2EwcDEzX3JaX3NUVlhlTUE?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "MCP Auto-Execution: From Git Clone to Cloud Compromise in Amazon Q VS Code Extension - wiz.io",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMnY3X1VtaTFaZ3ZJQzdnaHU1ejN5TVUzTy1Ya0RlN25vVmJERUppa2Z3bzdXbEZuSVg3VkRMcFdxdVhVZk5wYk8zSlNkZEd4LS1oeGw0dFRXZw?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Inside Amazon's approach to data center sustainability: a conversation with Brandon Oyer - Amazon Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2dmWWNHY212R0dzVEtEY2lQUVdGeEFYbGtoQTJyeGc5MzFXRlc5c2RFTG1Xb3dXT0pWb0J0LXlYMURJVlJybDc1d1hja0RnUHphZWZOLUFkMWpDTWpHdlJfZFpuUmdfU3p2TVNrM1pKUlE4N2k2c0R3MU44TUFGMnhzdl9wNWw3ZExBSFctR2VkeGhCam9odklxQ25XS291UGc?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "o2d",
+     "ceo-coo",
+     "msl",
+     "cell"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -317964,9 +318008,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 64"
+    },
+    {
+     "at": "2026-12-02T04:35:29+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 59: rejected (score 59 is under 60)"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30"
+   "updated_at": "2026-12-02T04:35:29+05:30",
+   "reject_reason": "score 59 is under 60"
   },
   {
    "id": "L2323",

@@ -256435,9 +256435,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 73 -> 80"
+    },
+    {
+     "at": "2026-12-01T08:37:34+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 73 -> 77"
     }
    ],
-   "updated_at": "2026-11-30T06:49:54+05:30",
+   "updated_at": "2026-12-01T08:37:34+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -256459,13 +256465,14 @@
     "at": "2026-11-30T06:38:03+05:30"
    },
    "resume": {
-    "made_at": "2026-11-30T06:49:54+05:30",
+    "made_at": "2026-12-01T08:37:34+05:30",
     "by": "resume-tailor (gemini-3.5-flash-lite)",
-    "base": "5d52b7de03",
-    "score": 80,
+    "base": "26882879e2",
+    "score": 77,
     "base_score": 73,
     "missing": [
      "project management",
+     "process improvement",
      "communication",
      "analytical",
      "specialist medicines",
@@ -256473,23 +256480,20 @@
      "senior leadership",
      "drive",
      "pharmacy",
-     "brand",
-     "initiatives"
+     "brand"
     ],
     "changes": 1,
     "change_list": [
-     "Headline added under your name: \"Program Management | Stakeholder Management | Process Improvement\"",
-     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", now says collaboration",
-     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
-     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Process Improvement; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
-     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba, Notion",
-     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Experimentation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
-     "Keywords the ATS now finds: program management, process improvement"
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says collaboration",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP Ariba, Google Sheets, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation, Generative AI; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management"
     ],
     "pages": 1,
     "pdf": "resumes/L1847.pdf",
     "notes": [],
-    "headline": "Program Management | Stakeholder Management | Process Improvement"
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

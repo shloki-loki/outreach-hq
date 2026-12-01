@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T15:25:25+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T15:45:14+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3562,6 +3552,19 @@
    "ok": true,
    "summary": "Outreach HQ 02 Dec: 2 replies, 20 to approve, 32 follow-ups due",
    "stats": {}
+  },
+  {
+   "at": "2026-12-02T02:13:38+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 32 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 32
+   }
   }
  ]
 }

@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T08:25:25+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T08:42:03+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3559,6 +3546,19 @@
   },
   {
    "at": "2026-12-01T12:05:22+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 29 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 29
+   }
+  },
+  {
+   "at": "2026-12-01T12:25:19+05:30",
    "agent": "follow-up/track",
    "ok": true,
    "summary": "0 replies, 0 bounces, 29 follow-ups due",

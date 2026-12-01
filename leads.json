@@ -306479,9 +306479,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 66: qualified"
+    },
+    {
+     "at": "2026-12-02T05:04:48+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 52 -> 65"
     }
    ],
-   "updated_at": "2026-12-02T04:57:16+05:30",
+   "updated_at": "2026-12-02T05:04:48+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -306492,7 +306498,39 @@
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "resume": {
+    "made_at": "2026-12-02T05:04:48+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 65,
+    "base_score": 52,
+    "missing": [
+     "business analysis",
+     "communication",
+     "analytical",
+     "attention to detail",
+     "sales performance",
+     "automated dashboards",
+     "senior management",
+     "scheme qualification",
+     "performance analysis",
+     "retailer-level scheme"
+    ],
+    "changes": 1,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says offline channels",
+     "Skills, Strategy and Operations: added Process Improvement, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Power BI, Dashboards, Data Visualisation; left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Google Sheets, Notion",
+     "New skill you confirmed: Power BI (the JD asks for it)",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: process improvement, automation, power bi, offline channels"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2227.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
+   }
   },
   {
    "id": "L2228",

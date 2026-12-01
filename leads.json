@@ -318414,15 +318414,15 @@
    "key": "collegedunia|entrepreneur in residence|india",
    "type": "job",
    "company": "Collegedunia",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "collegedunia.com",
+   "company_url": "https://collegedunia.com",
    "company_linkedin": "",
    "company_note": "",
    "title": "Entrepreneur In Residence (Graduate From Abroad)",
    "tier": "1 - Strategy & Ops",
    "location": "Gurugram, Haryana, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4494842314",
    "source_url": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-graduate-from-abroad-at-collegedunia-4494842314",
@@ -318438,7 +318438,7 @@
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-01",
    "open": true,
-   "jd": "",
+   "jd": "About Collegedunia \n Collegedunia is one of India’s leading education platforms, helping students discover the best colleges in India and abroad. From college research and exam prep to applications and campus insights, we simplify the entire student journey.\n Founded in 2014, Collegedunia is consistently ranked among the top education portals by SimilarWeb and recognized as “Best Educational Portal” by IAMAI . It has also been featured among Top 100 Startups in Asia by Tech in Asia. \n Backed by a team of 1000+ young and driven professionals, Collegedunia continues to scale rapidly, with strong growth and industry recognition.\n Backed by strong fundamentals, Collegedunia has crossed ₹200 Cr in revenue and turned profitable , with ambitions to scale 3X and go public — read the full story\n About your new role \n AI Strategy & Business Growth: Identify and execute high-impact business opportunities using Generative AI, LLMs, AI agents, and predictive analytics to drive revenue growth and competitive advantage.\n AI Product Development: Lead the end-to-end development of AI-powered products from ideation and market validation to prototyping, launch, and scaling.\n AI-Driven Business Operations: Build and deploy intelligent workflows, AI agents, and automation systems across product, operations, partnerships, and investor relations to improve productivity and operational efficiency.\n Strategic AI Initiatives: Independently lead cross-functional AI programs, translating complex business challenges into scalable, technology-driven solutions with measurable business impact.\n AI Governance & Compliance: Establish AI governance frameworks covering data privacy, model risk, regulatory compliance, responsible AI, and secure deployment of AI-powered products.\n LLM & Agentic Workflow Implementation: Identify opportunities to leverage LLMs, Retrieval-Augmented Generation (RAG), multi-agent systems, and intelligent decision-making frameworks to solve complex business problems.\n AI-Powered Business Intelligence: Leverage advanced analytics, predictive modelling, and AI-driven insights to support strategic planning, market intelligence, investment analysis, and data-backed decision-making.\n Strategic Partnerships & AI Ecosystem: Evaluate and develop partnerships with AI technology providers, startups, and enterprise platforms to accelerate product innovation and business expansion.\n Cross-Functional AI Leadership: Act as the central bridge between Business Development, Product, Engineering, Operations, and Leadership teams to align AI initiatives with organizational priorities.\n AI ROI & Performance Optimization: Define success metrics, evaluate AI adoption, track return on investment, and continuously optimize AI solutions for scalability, cost efficiency, and measurable business outcomes.\n What Makes You A Great Fit: \n ● Startup Experience (running/ non running) is an added advantage.\n ● Flexibility, as Rigidity wont work in a profile like this.\n ● Candidates with Entrepreneurial , leadership and Management Skills\n Eligibility Criteria – EIR Position \n Candidates must have completed their Master’s or Undergraduate degree from a university outside India .\n Candidates must possess a valid U.S. work visa or legal authorization to work in the United States .\n Location: \n Onsite, Gurgaon\nSeniority level Associate | Employment type Full-time | Industries IT Services and IT Consulting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -318453,8 +318453,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 15,
+    "total": 33,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "India, outside Bengaluru (+8)",
@@ -318464,15 +318464,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "EIR at Collegedunia requires a degree from a university outside India and a US work visa, which blocks you.",
+    "fit_notes": "The role requires candidates to have 'completed their Master’s or Undergraduate degree from a university outside India' and possess 'a valid U.S. work visa or legal authorization to work in the United States'. Shlok has a B.Tech from IIT Guwahati (India) and lacks U.S. work authorization, making him ineligible.",
+    "pay_notes": "Pay is not stated in the posting or search evidence.",
+    "culture_notes": "No culture ratings or review counts provided in evidence.",
+    "hook": "Collegedunia has crossed ₹200 Cr in revenue and turned profitable, with ambitions to scale 3X and go public.",
+    "hook_source": "https://in.linkedin.com/jobs/view/entrepreneur-in-residence-graduate-from-abroad-at-collegedunia-4494842314",
+    "researched_at": "2026-12-02T04:41:40+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -318496,9 +318503,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-02T04:41:40+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 33: rejected (Fails hard eligibility criteria: posting requires an undergraduate/master's degree from a university outside India and U.S. work authorization.)"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30"
+   "updated_at": "2026-12-02T04:41:40+05:30",
+   "reject_reason": "Fails hard eligibility criteria: posting requires an undergraduate/master's degree from a university outside India and U.S. work authorization."
   },
   {
    "id": "L2327",

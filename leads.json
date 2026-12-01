@@ -217280,7 +217280,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Jaipur, Rajasthan, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4489448954",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-bdm-at-aadvik-tech-services-4489448954",
@@ -217296,7 +217296,7 @@
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-16",
    "open": true,
-   "jd": "",
+   "jd": "By ashish / May 17, 2025\n About The Role\n We are seeking a strategic, results-driven Business Development Manager (BDM) to lead our growth initiatives. As a BDM , you will be responsible for developing new business opportunities, managing key client relationships, and driving revenue through innovative sales strategies.\n Key Responsibilities\n Identify, qualify, and secure business opportunities through a mix of cold calling, networking, and lead generation.\n Develop customized business development strategies to acquire new clients and expand market presence.\n Build and manage strong, long-term client relationships, acting as a trusted advisor.\n Lead client meetings, negotiations, and proposal presentations.\n Collaborate with internal teams (marketing, operations, technical) to align solutions with client needs.\n Analyze market trends, customer needs, and competitor activities to refine strategy.\n Track and report on performance metrics, KPIs, and pipeline progress.\n Mentor and guide junior sales team members (BDEs, interns) when required.\n Requirements\n Bachelor’s or Master’s degree in Business, Marketing, or a related field.\n 3–5 years of proven experience in business development, sales, or a similar leadership role.\n Excellent communication, presentation, and negotiation skills.\n Strong analytical thinking and problem-solving ability.\n Ability to manage multiple accounts and handle high-level client interactions.\n Proficiency in CRM tools and MS Office Suite.\n What We Offer\n Competitive fixed salary + attractive performance-based incentives.\n Leadership opportunity with real decision-making authority.\n Dynamic work culture focused on growth, innovation, and learning.\n Fast-track career progression based on performance.\n Job Category: Business Development Executive business development manager\n Job Type: Full Time\n Job Location: jaipur\nApply for this position\nFull Name *\nEmail *\nPhone *\nCover Letter *\nUpload CV/Resume *Allowed Type(s): .pdf, .doc, .docx\nBy using this form you agree with the storage and handling of your data by this website. *\nPrevious\nGolang Lead\nNext\nIT Sales Executive / IT Sales Manager\nSeniority level Not Applicable | Employment type Full-time | Industries Technology, Information and Internet",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -217311,8 +217311,8 @@
    },
    "score": {
     "rules": 54,
-    "research": null,
-    "total": 54,
+    "research": 10,
+    "total": 28,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -217322,15 +217322,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Aadvik Tech Services in Jaipur, asks 3-5 yrs; location and years out of scope.",
+    "fit_notes": "The posting asks for a 'Bachelor’s or Master’s degree in Business, Marketing, or a related field' and '3–5 years of proven experience in business development, sales, or a similar leadership role.' Shlok has 1.3 years of experience and a B.Tech in Electrical and Electronics Engineering from IIT Guwahati. While the role is in BD, the location is Jaipur and the experience requirement (3-5 years) exceeds his 1.3 years.",
+    "pay_notes": "The posting states 'Competitive fixed salary + attractive performance-based incentives' but specifies no exact numbers.",
+    "culture_notes": "No company website, reviews, or culture metrics found in web search.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-01T08:28:52+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -217354,9 +217361,15 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 54"
+    },
+    {
+     "at": "2026-12-01T08:28:52+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 28: rejected (The posting asks for 3-5 years of experience and is located in Jaipur, whereas Shlok requires Bengaluru or remote-first and has 1.3 years of experience. Furthermore, pay is unknown and location is outside Bengaluru.)"
     }
    ],
-   "updated_at": "2026-11-16T14:12:14+05:30",
+   "updated_at": "2026-12-01T08:28:52+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",
@@ -217366,7 +217379,8 @@
     "at": "2026-11-30T14:30:02+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "The posting asks for 3-5 years of experience and is located in Jaipur, whereas Shlok requires Bengaluru or remote-first and has 1.3 years of experience. Furthermore, pay is unknown and location is outside Bengaluru."
   },
   {
    "id": "L1545",

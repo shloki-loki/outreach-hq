@@ -102903,9 +102903,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Anand Yadav queued (template)"
+    },
+    {
+     "at": "2026-12-01T09:00:33+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Gaurang Kuchhal"
     }
    ],
-   "updated_at": "2026-12-01T00:05:36+05:30",
+   "updated_at": "2026-12-01T09:00:33+05:30",
    "live_check": {
     "at": "2026-11-30T13:38:43+05:30",
     "state": "unknown",

@@ -13766,7 +13766,7 @@
     "headline": "CEO's Office at Sarvam, a top Indian AI lab; asks 2+ yrs (you have 1.3) and the CEO's address is on your do-not-email list, so apply by form."
    },
    "stage": "qualified",
-   "outcome": null,
+   "outcome": "rejected",
    "applied_at": "2026-11-19T21:42:39+05:30",
    "apply": {
     "status": "applied",
@@ -13908,9 +13908,15 @@
      "actor": "lead-scout",
      "event": "posting_closed",
      "detail": "no longer on the company's job board"
+    },
+    {
+     "at": "2026-12-02T08:50:15+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "rejected"
     }
    ],
-   "updated_at": "2026-11-24T04:46:08+05:30",
+   "updated_at": "2026-12-02T08:50:15+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-11-23T13:05:24+05:30",
@@ -13924,7 +13930,8 @@
     "job_url": "https://jobs.ashbyhq.com/sarvam/786e9a1b-e52d-4075-932d-66e4ad8e06c2",
     "template": "inmail-v1",
     "at": "2026-11-23T20:23:11+05:30"
-   }
+   },
+   "outcome_at": "2026-12-02T08:50:15+05:30"
   },
   {
    "id": "L0086",

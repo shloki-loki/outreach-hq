@@ -20456,6 +20456,15 @@
    "title": "Daily review 2026-12-02",
    "detail": "RAN: research-worker 04:59 (25 researched, 4 qualified, 4 errors), resume-tailor 05:05 (13 tailored, 1 failed), people-finder 05:05 (stopped, Apify), writer 05:05 (0 drafted, Gemini quota), send-track/send (70 follow-ups sent 08:21-10:23, 0 failed), lead-scout 09:38 (7 researched, 0 qualified), send-track 10:53 (5 cold drafts), follow-up 11:47 (30 drafts), follow-up/digest 01:44, supervisor/check 12:29 (failed: stale scrape, M1438, M1448). STALE OR MISSED: lead-scout/scrape last 1 Dec 23:45; follow-up/track last success 15:45, then failures 18:49, 19:20, 20:22; GitHub Track and send and Lead scout had no scheduled run during today. PROBLEMS: I0136 new, follow-ups send unread and Skip does not stop them (open, needs Shlok); I0106 inbox scan, Mac asleep on battery (diagnosed); I0005 GitHub dropped schedules (diagnosed); I0127/I0128 two failed follow-ups (open, Retry); I0133 lead list crash from website add-job (diagnosed, needs code fix); I0132 L0004 resume (diagnosed); I0134 scout (partly explained); I0135 12 leads without safe address (diagnosed); I0130 Apify and I0131 Gemini quota (still happening). I0126 resolved. Other older issues remain open, not rechecked. CHANGES: no code, config or message changes. FUNNEL: 2346 found, 125 qualified, 648 cold emails and 33 applications, 22 people replied, 2 interviews, 0 offers; 1285 emails sent in all. Reply rate 3.4%, bounce rate 4.4% (56). CONVERSION (leads cold-emailed that replied): founder list 17 of 334, LinkedIn posts 3 of 17, LinkedIn 1 of 4, Hiring Cafe 1 of 1; nearly all are tier 1. Hooks and subjects not compared this run. VERIFIER: Reoon 15 of 18 counted today. WEBSITE: login answers; numbers read from the same data branch. NOT CHECKED: Gmail Sent folder. NEEDS SHLOK: decide on followup-v1 before midnight; press Retry on M1438 and M1448; review the 11 cold drafts and skip M0681, M0682, M0867, M1014, M1645; keep the Mac plugged in and awake.",
    "ref": ""
+  },
+  {
+   "id": "J2274",
+   "at": "2026-12-02T20:32:17+05:30",
+   "by": "supervisor",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "54 open issues (1 new, 10 diagnosed or updated), 1 resolved, reply rate 3.4%, bounce rate 4.4%",
+   "ref": ""
   }
  ]
 }

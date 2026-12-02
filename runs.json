@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T21:05:26+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 52 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-29T21:25:16+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3558,6 +3551,13 @@
    "agent": "follow-up/track",
    "ok": false,
    "summary": "inbox scan failed: TimeoutError: The read operation timed out",
+   "stats": {}
+  },
+  {
+   "at": "2026-12-02T20:32:17+05:30",
+   "agent": "supervisor",
+   "ok": true,
+   "summary": "54 open issues (1 new, 10 diagnosed or updated), 1 resolved, reply rate 3.4%, bounce rate 4.4%",
    "stats": {}
   }
  ]

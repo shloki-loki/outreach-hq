@@ -246589,15 +246589,15 @@
    "key": "hsbc|senior business analyst securities services|bengaluru",
    "type": "job",
    "company": "HSBC",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "hsbc.com",
+   "company_url": "https://www.hsbc.com",
    "company_linkedin": "https://uk.linkedin.com/company/hsbc",
    "company_note": "",
    "title": "Senior Business Analyst - Securities Services",
    "tier": "3 - APM / Analyst",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4492077754",
    "source_url": "https://in.linkedin.com/jobs/view/senior-business-analyst-securities-services-at-hsbc-4492077754",
@@ -246613,7 +246613,7 @@
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-23",
    "open": true,
-   "jd": "",
+   "jd": "Some Careers Shine Brighter Than Others.\n If you’re looking for a career that will help you stand out, join HSBC and fulfil your potential. Whether you want a career that could take you to the top, or simply take you in an exciting new direction, HSBC offers opportunities, support and rewards that will take you further.\nHSBC is one of the largest banking and financial services organisations in the world, with operations in 64 countries and territories. We aim to be where the growth is, enabling businesses to thrive and economies to prosper, and, ultimately, helping people to fulfil their hopes and realise their ambitions.\nWe are currently seeking an experienced professional to join our team in the role of Senior Business Analyst - Securities Services\n In This Role, You Will\n The Product Solutions Team is a global function (~200+ FTE) supporting all Securities Services (SSv) products, accountable for product/service programme governance, design, delivery and operating model oversight aligned to strategy and targets. \n The Senior Business Analyst focuses on evaluating and optimising processes to improve efficiency, client outcomes and deliver strategic, scalable, reusable solutions. \n Works closely with Operations, Product and Technology to identify improvement opportunities, document requirements, mitigate risks, and validate/realise benefits. \n Owns the Business Analysis component of Product Solutions projects from initiation to delivery, partnering with Project/Programme Managers, workstream leads and other BAs. \n Leads change management activities end-to-end: change planning, stakeholder/audience analysis, communications, training/support, organisation alignment, and tracking readiness/adoption/feedback. \n Responsible for implementation management, including planning, controlling and reporting deployment activities to accelerate benefits and minimise risk; manages implementation readiness. \n May also deliver project management for smaller change initiatives or a workstream within a larger programme, alongside BA responsibilities. \n Core BA duties include requirements elicitation (interviews, workshops, surveys, process analysis, use cases), reconciling conflicting inputs, translating needs into operational requirements, and challenging assumptions. \n Produce required governance artefacts and supports architectural standards, best practices and documentation; identifies process gaps, performance bottlenecks and sustainability risks; participates in enterprise risk assessments and compliance monitoring. \n To Be Successful, You Will\n Demonstrate experience in business analysis roles or equivalent experience in large scale operational change. Excellent analytical skills and strategic business insight to understand complex challenges and facilitate workable solutions. \n Proven ability to influence, negotiate and build relationships with stakeholders at all levels across cross-geographical teams. \n Competent in Operating Model Design, Data Analysis, User Documentation, Solution Design, Solution Validation and Root Cause Analysis. \n Proficient in Impact Assessment/Gap Analysis, Business Requirements gathering, Process Mapping and Process Design \n Excellent oral and written communication skills and experience interfacing with both business and IT stakeholders at all levels. \n Ability to demonstrate what is important in ensuring successful delivery of projects across various phases and the ability to flex your approach to the different challenges faced. \n Exposure to different project/portfolio types/clients – ideally with experience of complex business and IT transformation. \n Sufficient level of technical background to provide high credibility of knowledge to teams and to be able to evaluate complex project / portfolio risks and issues accurately and objectively. \n Hands on knowledge of using project management tools (e.g – Visio, Project Planner, JIRA, Confluence, etc). Utilise experience in using enterprise-wide requirements definition and management systems and methodologies required. \n You’ll achieve more at HSBC\n www.hsbc.com/careers\nHSBC is an equal opportunity employer committed to building a culture where all employees are valued, respected and opinions count. We take pride in providing a workplace that fosters continuous professional development, flexible working and, opportunities to grow within an inclusive and diverse environment. We encourage applications from all suitably qualified persons irrespective of, but not limited to, their gender or genetic information, sexual orientation, ethnicity, religion, social status, medical care leave requirements, political affiliation, people with disabilities, color, national origin, veteran status, etc., We consider all applications based on merit and suitability to the role.”\nPersonal data held by the Bank relating to employment applications will be used in accordance with our Privacy Statement, which is available on our website.\n Issued By HSBC Electronic Data Processing (India) Private LTD***\nSeniority level Not Applicable | Employment type Full-time | Industries Financial Services",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -246628,8 +246628,8 @@
    },
    "score": {
     "rules": 50,
-    "research": null,
-    "total": 50,
+    "research": 45,
+    "total": 47,
     "reasons": [
      "3 - APM / Analyst role (+18)",
      "Bengaluru (+20)",
@@ -246640,15 +246640,53 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Senior Business Analyst at HSBC Securities Services in Bengaluru, asks 0 yrs stated; your operations work does not map to banking transformation.",
+    "fit_notes": "The posting asks for an experienced professional to 'own the Business Analysis component of Product Solutions projects' and 'demonstrate experience in business analysis roles or equivalent experience in large scale operational change.' Shlok has strong operational background in inventory and production planning at Ola (facts [sop], [ceo-coo], [mrp]), but lacks specific banking/securities services background, formal business analysis change management methodologies, and an MBA. No years of experience are explicitly required in the posting.",
+    "pay_notes": "Pay is not stated in the posting. For HSBC analyst roles in India with ~1.3 years of experience, fixed compensation is generally well below Shlok's Rs 24.5 LPA minimum requirement.",
+    "culture_notes": "Ratings not found in evidence. Culture flags include 'HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push' via Yahoo Finance [S4].",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T03:49:37+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "HSBC rolls out Apple Pay for credit card customers in India - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYks4WXdvdUpEbGpKcl82TjVmU1JHaGJNanAzMmpKUkhXZFBNUEZDSWxCd3hjWkMwb0JwMXA2STlpZVVfY2hILVJibkYzWUh6bHZvUm5ScjlGZ3lpcWVrNDNZUlozR25aaERINmxXSFVySVNjNS1rRDl1cE55bGpOWmY4WktTWlBHUjRzS3RkQjliTFQ2U0JONEdzWS1DNExHV1E?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "Standard Chartered and HSBC execute first live tokenised deposit transaction on Swift’s blockchain-based ledger - www.sc.com",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWXJzdnRuSnZTMDJuOXFQNmN6enFhanM5QW9KZjBPNTRweDhQSjhXR2FzWmZ3ZXp4MlNrX0Z1SzFVU3RrRnV0WGpBdmh3RjBQWVRmTXUwYnJsYS1IazlhUklVNHFJcTRQZWpGWkJoZ180aC1Dd3lOT2R4UkxDQ1kzQVFUZ3J3UUxqNG0yNDFjNnQ2LWVaUlhKc2hIOUFwRnB4c0ZScVlVcmlQSUVkU1lQaW9rQzV2WVJ1ZV9OMmJXamRWOGZWTVh4LUo2aHZjYmhjWmgyZDV1YVlXeGxyeHl0dw?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Allianz to acquire HSBC Life Singapore and enter a new long-term distribution partnership with HSBC Singapore - Allianz.com",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOa1NWVENITGVCUzZXdE1GTS16cG5xaEd6WDF1dXk4a1RCMUdUSzdNU29MMm5HbnhlNmR3SHdGNlVEbzNwclBadzlrZFB1LV9GRnd3blc3dnRlVUZRNzlYa2dDeEN5bGFWamZ3eUhIanBKSEh0dGRKWjZWU2s2Q19sSmRORThoRFMtNFRQTnNzWENlNFB6VTczNDZGYW1DZkI4Sm91ZUVySDdHMFBoQWRUYmY4ay1LdDg1VURxYzFXcDB3eHNEcFRjNGo4eFhoZHpVMTlvRUt0M3YzQ2lCcUl2Tk5pQWdha0luUTF0REZ2M0l2NFhJOXFLTFZHQ0FJLVRkNW9jSXVDSDdaXzZpSlZFZEtxZmF2bVFDc3Zz?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "HSBC's India Restructuring Gains Pace Amid Cost-Cutting Push - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkQycEF5NUY5WVNYV2JZLWVJNFQzellIR3NmaGlJRDVQWWFXRDdwNF9xNHNRbFpVMDlscDJSMmx6U21jWk9GRXVKa3NZVjllUTlhR0o3cTFwY28wbUppZnhWdkxRUlJiRlhzUFlOZTBwZzRnRGYtQlJWcFEwVjV4RW9vSnQ1ekxydldzNE9qbkEtSXljWlJkeV9mMWRnQ1MwNTBJ?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "HSBC is first company to get Bank of England regulatory approval to go live in the Digital Securities Sandbox - HSBC Corporate and Institutional Banking",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa2pRN1BxM1B3VHpnNXk0c2hJRVY2Y3RoNUdvRDZ5dmJZRTNFMXFrUkdUWmtXX2lIRng4MWtaQUVPeS14V2t2OFVENEVvWm1Cb3FsTGw3TTRjTE8xN3NjUURteUtDRTQ0Q1pneXJJRHRPRGljSVNXZjl4YzhlNnl2M1ZrMHpUcGM1ZktOX1pUTlV0QVU?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "HSBC CEO warns the AI boom won’t make every data center a good bet - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WVFZUT1JBSl9ZUGVucXdIVHA3NGRYUVZ0QlFWT2VXVkZoNmlFXzNaTlc5bWNDbExRRUFCTEN2ZVlOQmdOWTctbnIxVTA3SDJFZUpaMnZGQXJiRkd6ci1OSnZ3eHd6VDRUUUIxMFo0cmxJQ2FlNTFucmMtONIBgAFBVV95cUxPaXV2UjhlSzliQzZwWjJlNDNiWktXSTdHRlowSFVra085eDhhSHhTUmRhbTlrdjQ3UVB5N0ZEOHRNRGlETXJrOHp5UTNVb0xEdnh2R3Fray00dzBBVktIcl9UUGF4bUoyMXpwOFgxcTFYc0Z0aHYtZFBTd2hBYmswYg?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -246672,14 +246710,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 50"
+    },
+    {
+     "at": "2026-12-03T03:49:37+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 47: rejected (Senior-sounding title with unstated experience at a large traditional bank where fixed pay for analysts typically falls short of the Rs 24.5 LPA threshold, and the role requires deep business analysis and financial services change management experience rather than generalist operations.)"
     }
    ],
-   "updated_at": "2026-11-19T01:14:59+05:30",
+   "updated_at": "2026-12-03T03:49:37+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "Senior-sounding title with unstated experience at a large traditional bank where fixed pay for analysts typically falls short of the Rs 24.5 LPA threshold, and the role requires deep business analysis and financial services change management experience rather than generalist operations."
   },
   {
    "id": "L1745",

@@ -20384,6 +20384,15 @@
    "title": "Diagnosis: could not tailor the resume for L0004",
    "detail": "Cause: Gemini returned a cut-off JSON reply for L0004 at 04:59 on 2 Dec; 13 other resumes in the same run worked. No L0004 PDF exists yet. Re-run resume-tailor for L0004; if it repeats, raise the reply length limit or retry on unparseable JSON.",
    "ref": "I0132"
+  },
+  {
+   "id": "J2266",
+   "at": "2026-12-02T20:31:25+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Scout 2 Dec: 0 qualified of 7, scout command silent",
+   "detail": "0 of 7 qualified is explained by the postings read (Naukri and Instahyre 403, Workday 429, rest rejected on fit or pay). The silent scout command is not confirmed: likely it was run on the Mac with a short tool timeout while a full scrape takes about 10 minutes on GitHub. The scrape stamp is stale mainly because GitHub dropped its scheduled slots (I0005).",
+   "ref": "I0134"
   }
  ]
 }

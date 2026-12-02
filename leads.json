@@ -14566,7 +14566,7 @@
     "researched_at": "2026-11-13T16:53:13+05:30"
    },
    "stage": "rejected",
-   "outcome": null,
+   "outcome": "interview",
    "applied_at": null,
    "apply": {
     "status": "not_started",
@@ -14657,9 +14657,15 @@
      "actor": "follow-up",
      "event": "replied",
      "detail": "satish.sj@aihighway.org: Hi Shlok,&nbsp; Let's connect on WhatsApp - +91 94804 90148 / text me to coordinate.&nbsp; Regards,&nbsp;Satish Dr (Maj) Satish S Jeevannavar Founder/CEO&nbsp; "
+    },
+    {
+     "at": "2026-12-02T08:47:23+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "interview"
     }
    ],
-   "updated_at": "2026-11-28T13:25:13+05:30",
+   "updated_at": "2026-12-02T08:47:23+05:30",
    "reject_reason": "senior title and no stated experience",
    "live_check": {
     "at": "2026-11-28T13:12:52+05:30",
@@ -14672,7 +14678,8 @@
     "at": "2026-11-23T18:09:15+05:30",
     "result": "reject",
     "reason": "senior title and no stated experience"
-   }
+   },
+   "outcome_at": "2026-12-02T08:47:23+05:30"
   },
   {
    "id": "L0091",
@@ -316435,7 +316442,7 @@
    "last_seen": "2026-11-30",
    "open": true,
    "jd": "Material Depot is reimagining home interiors for the next generation of Indian homeowners. We bring design-forward materials: tiles, laminates, wall panels & more - straight from manufacturers to customers, cutting out the old, broken supply chain. Our online engagement fuels real-time trend insights, enabling us to launch new designs faster, in smaller batches, and at unbeatable prices. The result: beautiful homes built smarter, quicker, and more affordably. With over 10,000 homes served and a rapidly growing digital-first ecosystem, Material Depot isn’t just selling materials—we’re building the future of how India designs and lives.",
-   "exp_min": 1.0,
+   "exp_min": 1,
    "exp_max": null,
    "exp_text": "1+ years experience",
    "stretch": false,
@@ -317063,7 +317070,7 @@
    "pay": {
     "stated": "₹4.5–7 LPA",
     "min_lpa": 4.5,
-    "max_lpa": 7.0,
+    "max_lpa": 7,
     "basis": "stated",
     "source": "https://in.linkedin.com/jobs/view/founder-s-office-associate-at-draperu-india-4494511290",
     "fit": "Below range (stated)"
@@ -317658,8 +317665,8 @@
    "last_seen": "2026-12-01",
    "open": true,
    "jd": "Glance \n Glance is an intelligent shopping agent, redefining the commerce experience. Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and TV — shaping the new era of shopping. Glance is operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of global technology leader InMobi, and is backed by Mithril Capital, Google and Jio Platforms. To learn more, visit glance.com.\n InMobi \n InMobi Group is a global technology company shaping the future of agentic commerce and advertising. Through its ecosystem of businesses — including InMobi Advertising and flagship consumer platform Glance — InMobi leverages data, machine learning, and generative AI to help brands reach audiences more precisely and consumers discover products more intuitively. Glance, which is pioneering new models of agentic commerce, is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd.\n InMobi Advertising \n InMobi Advertising, part of global technology company InMobi, is an agentic advertising platform helping brands and merchants achieve their business outcomes. Through its proprietary intelligence, AI-led solutions, and vast consumer reach — including flagship consumer platform Glance — InMobi Advertising delivers the omnichannel performance defining what's next in advertising and commerce. Glance is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd. To learn more, visit advertising.inmobi.com.\n Summary: \n Join the Glance AI product team as an Associate Product Manager, where you will develop consumer experiences used by millions. You will be responsible for owning a segment of the product, focusing on features that enhance user engagement and retention. This role requires strong product thinking, a keen design sense, and the ability to translate user behavior into simple, intuitive product experiences.\n Responsibilities: \n Own features end-to-end, from problem identification to launch and iteration.\n Develop new experiences and enhance existing ones to boost engagement and retention.\n Collaborate with design teams on user journeys, flows, and interactions.\n Utilise data and experiments to assess performance and highlight areas for improvement.\n Work closely with engineering to deliver products, making informed product and technical trade-offs.\n Partner with ML and analytics teams to create more intelligent and personalized experiences.\n Analyze user interactions to determine future development priorities.\n Qualifications: \n 1 to 3 years of Product Management experience, preferably with B2C mobile products.\n Strong understanding of consumer product thinking and user behavior.\n Good design and UX sense, with attention to user flows, interactions, and details.\n Experience launching consumer-facing products and refining them based on data and user feedback.\n Ability to work effectively with designers and engineers.\n Strong analytical skills and the ability to define and manage product metrics.\n Preferred Qualifications: \n Experience managing engagement or retention metrics.\n Background in developing high-frequency consumer mobile products.\n Exposure to AI or ML-powered consumer experiences.\n Experience conducting large-scale product experiments.\n Since 2019, Glance has built the extraordinary. Beyond just technology. It has built a way of working.\n Across 5 offices in around 3 countries, through every pivot and breakthrough, one thing has remained constant: we are builders, dreamers, doers. We are fluid enough to move fast, grounded enough to own outcomes, and human enough to care deeply about the work and about one another.\n Culture is at the core of that ethos. It has been co-created by the people who built this company and by those continuing to shape it every day. It lives in how we work, how decisions are made, how teams show up for one another, and how seriously we take the responsibility to build the best.\n This is a place where ambition and belonging occupy the same space. Where the bar is high and the support is real. Where freedom comes with trust, and trust comes with accountability. Where you are valued not only for what you do, but for the perspective, judgment and humanity you bring to the work. Where you will be challenged by the work and supported by the communities, passions and experiences that shape who you are beyond your role.\n If this sounds like the place you have been looking for, join us.",
-   "exp_min": 1.0,
-   "exp_max": 3.0,
+   "exp_min": 1,
+   "exp_max": 3,
    "exp_text": "",
    "stretch": true,
    "pay": {
@@ -317804,14 +317811,14 @@
    "last_seen": "2026-12-01",
    "open": true,
    "jd": "Otavo.ai is the hiring agency and is hiring on behalf of their client\n Title: Category Manager / Entrepreneur-in-Residence (EIR)\n Location: Bangalore\n Compensation: ₹25–36L CTC\n Experience Required: 3–7 years\n About the Hiring Company – Name will be revealed to shortlisted candidates only after evaluating fit\n A leading global employee engagement platform that helps companies build purpose-driven workplace experiences through employee volunteering. It partners with 500+ enterprises, including 75 Fortune 500 companies, and operates across 100+ countries and 30+ languages through a network of 2,500+ hosts. In 2025 it delivered 10,000+ experiences to more than 500,000 employees.\n The Role \n We are looking for someone to build and own the company's volunteering formats and offerings — what each format is, who it is for, how it is experienced, packaged, positioned and sold.\n This is a founder-style role with P&L ownership. You will take some offerings from concept to launch and scale others into a repeatable product line, working closely with Experience Design, Logistics, Product and GTM.\n Key Responsibilities: \n Write the offering definition for each format — why it exists, its USP and who it is for — and identify the client segments, personas and use cases each format wins.\n Select and prioritise blockbuster activities with the Activity and Experience Designers, size the opportunity, and track competitors and substitutes.\n Shape the volunteer and champion journey with Experience Design, including instructions, in-event impact storytelling, champion guides and host/champion training needs.\n Lead form factor, materials and packaging decisions with vendors and Logistics, balancing unit cost, shipping, sustainability and the unboxing experience, and sign off production samples.\n Own positioning and messaging for each format, brief content and design on launch assets, and partner with Sales and Account Management to build pipeline within 60 days of launch.\n Gather feedback with Execution and CSM teams, turn recurring issues into fixes with clear owners, and run a regular iteration cycle for each format.\n Own revenue, cost per volunteer and repeat purchase rate; define pricing tiers, bundles and volume discounts; and run a monthly margin review to standardise, reprice or retire each SKU.\n What We're Looking For \n Experience in category management, product management, or a founder / early-team role in CPG, D2C, gifting, kits or physical-product businesses.\n Has taken a physical product from concept to market, including vendors, packaging and costing.\n Comfortable owning a P&L and making pricing and margin calls with incomplete data.\n Hands-on: comfortable working with a vendor on a sample one day and with a sales lead on a pitch the next.\n Strong product sense for what makes a self-led experience intuitive and delightful.\n Good-to Have: \n Experience with games, toys or activity kits (e.g., PlayShifu-type products).\n Why This Opportunity? \n This is a founder-style opportunity to build and own a product line end-to-end — from concept and packaging to positioning, pricing and P&L — at a profitable, fast-growing global company whose offerings combine employee engagement with real social impact.\n About the Hiring Agency \n Otavo.ai is a global AI-driven platform focused on senior recruitment for roles ranging from 40L to 2 Cr in compensation. Founded by serial entrepreneur Mahak Garg, a Stanford MBA and Forbes Under 30 honoree, the company builds on her prior experience scaling Udayy with leading global investors. Otavo.ai currently partners with 30+ fast-growing companies worldwide to address their senior talent hiring needs. The platform maintains a curated network of 10,000+ high-performing candidates with 5–20 years of experience, including alumni from top global schools and leaders across marketing, product, and strategy in major firms and startups. For each open role, Otavo.ai provides a small set of pre-vetted, well-matched candidates rather than long lists of low-fit profiles, enhancing hiring efficiency and quality.",
-   "exp_min": 3.0,
-   "exp_max": 7.0,
+   "exp_min": 3,
+   "exp_max": 7,
    "exp_text": "Seniority level Mid-Senior level Employment type Full-time Industries Staffing and Recruiting",
    "stretch": true,
    "pay": {
     "stated": "₹25–36L CTC",
-    "min_lpa": 25.0,
-    "max_lpa": 36.0,
+    "min_lpa": 25,
+    "max_lpa": 36,
     "basis": "stated",
     "source": "posting",
     "fit": "In range (stated)"
@@ -318787,7 +318794,7 @@
    "last_seen": "2026-12-01",
    "open": true,
    "jd": "Description\n Amazon's operations network (Fulfilment Centres, Sort Centres, IXDs, Return Centres, Last Mile Stations, Quick Commerce hubs and Micro Fulfilment Centres) is the physical engine at the heart of Amazon. It moves billions of units of inventory, employs tens of thousands of people, and makes sure customers get what they want when promised. The Innovation Lab at BLR8 pilots and proves new automation solutions, such as Autonomous Mobile Robots (AMRs), automated packing equipment and internally developed tools, before they scale across this network.\nThe Innovation Lab is looking for a passionate, results-oriented Business Analyst who thrives in a fast-paced, data-driven environment. The selected candidate will build and maintain the data platform, tools and reporting that tell us whether each pilot is working. They will also dig into the data to find the root cause of defects and give the team the evidence it needs to decide which solutions scale. The BA will also support hands-on pilot execution on the floor when required.\nKey job responsibilities\n Build the data foundation for every trial: write the SQL queries and extracts that pull pilot data from operational systems\n Design and maintain dashboards that show each trial's progress against its success criteria\n Set up alerts and exception reports that flag when a trial metric moves off target, so the team can act the same day\n Monitor the health of DWP jobs, dashboards and data sources, and keep them reliable (target: 100% availability)\n Find and fix the root cause of data issues and trouble tickets (failed jobs, missing or mismatched data)\n Define the data plan for each pilot (metrics, baseline, collection method) before the trial starts\n Own the lab scorecard and daily pilot report, and prepare the data for weekly business reviews and leadership updates\n Analyse dashboard and alert trends to find the root cause of defects and underperformance, and propose specific actions\n Support site-readiness analysis when a solution moves to a new site\n Run pilots on the floor to the agreed test plan\n Collect physical data (time studies, downtime and fault logs) and keep the issue log up to date\n Follow and enforce pilot-area safety controls, including pre-trial checks for automation zones\n Basic Qualifications\n 1+ years of data analytics or automation experience\n 1+ years of capacity planning, operations planning, business analysis or similar experience\n Bachelor's degree\n Knowledge of data pipelining and extraction using SQL\n Knowledge of SQL and Excel at a moderate or advanced level\n Experience with data mining tools like SQL, SAS, SPSS, or similar\n Preferred Qualifications\n Knowledge of SQL/Python/R, scripting, MS Excel, table joins, and aggregate analytical functions\n Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n Company - ASSPL - Karnataka\nJob ID: A10581406",
-   "exp_min": 1.0,
+   "exp_min": 1,
    "exp_max": null,
    "exp_text": "Seniority level Not Applicable Employment type Full-time Industries Software Development",
    "stretch": false,
@@ -319028,8 +319035,8 @@
    "last_seen": "2026-12-01",
    "open": true,
    "jd": "👩‍💻THE ROLE\n\nThe Growth Team at Headout is responsible for launching and growing Headout’s business in some of our key markets around the world. You will be working with the team directly responsible for growing Headout’s GMV & Revenue in one or more regions.\n\nThe role is based in Bengaluru, so we are only seeking candidates who are either local or open to relocating to the city. \n\n\n\n🤩WHAT MAKES THIS ROLE SPECIAL?\n\n - Analyze: You will use data to understand various components and drivers of business growth, both organic and inorganic, and identify growth opportunities.\n\n - Problem solve: You will think outside the box and come up with innovative solutions to drive growth. user journeys to provide actionable insights and recommendations followed by quick experimentation via A|B testing on traffic/funnel enhancement to drive impact.\n\n - Business acumen: You will build solid understanding of the supply landscape and competition, and work with regional BD teams to build and grow strategic partnerships with supply partners.\n\n - Consumer focus: You will undertake consumer research to identify needs and pain points, and come up with consumer understanding-backed ideas to unlock new avenues of growth.\n\n - Ownership: You will own zero-to-one projects and new initiatives related to growth, (e.g., external marketplace partnerships, booking conversion improvements, etc.); from research & validation to transitioning to functional ownership & scale-up. You should be able to define metrics, create systems, and build dashboards to track progress towards growth goals.\n\n\n💝WHAT SKILLS & EXPERIENCE DO YOU NEED?\n\n - 3-5 years of work experience, preferably in growth or category management roles in high-growth B2C companies in e-commerce, hyperlocal commerce, or similar\n\n - Extremely proficient in working with data analysis and visualization and proven ability to use insights and information clearly to drive business decisions\n\n - A self-starter and owner mentality - you can leverage the first principle thinking and lead \"first-time\" assignments with no playbook from initial problem framing to solution rollout",
-   "exp_min": 3.0,
-   "exp_max": 5.0,
+   "exp_min": 3,
+   "exp_max": 5,
    "exp_text": "",
    "stretch": true,
    "pay": {

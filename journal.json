@@ -20078,6 +20078,15 @@
    "title": "lead list crashes: L2345/L2346 have empty pay",
    "detail": "python3 -m outreach lead list raises KeyError 'fit' (cli.py line 58) because manual leads L2345 (Cashfree TPM) and L2346 have pay={} created 2026-12-02 08:48. Blocks the documented unresearched-list command. Not edited by hand.",
    "ref": "I0133"
+  },
+  {
+   "id": "J2232",
+   "at": "2026-12-02T09:38:24+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "Scout 2 Dec: 0 qualified of 7, scout command silent",
+   "detail": "Rejected Indegene, SAS Sales, InMobi, Headout, SuperKalam (12-16 LPA stated), GoSats, Amazon Easyship. Naukri/Instahyre 403, Workday 429. scout refresh gave no output and did not update the scrape run stamp.",
+   "ref": "I0134"
   }
  ]
 }

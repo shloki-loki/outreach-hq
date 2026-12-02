@@ -1861,6 +1861,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0134",
+   "key": "lead-scout:Scout 2 Dec: 0 qualified of 7, scout command silent",
+   "agent": "lead-scout",
+   "severity": "warn",
+   "title": "Scout 2 Dec: 0 qualified of 7, scout command silent",
+   "detail": "Rejected Indegene, SAS Sales, InMobi, Headout, SuperKalam (12-16 LPA stated), GoSats, Amazon Easyship. Naukri/Instahyre 403, Workday 429. scout refresh gave no output and did not update the scrape run stamp.",
+   "status": "open",
+   "opened_at": "2026-12-02T09:38:24+05:30",
+   "last_seen": "2026-12-02T09:38:24+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

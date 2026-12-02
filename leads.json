@@ -113369,10 +113369,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C2",
-    "since": "2026-12-02T10:07:13+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -113465,9 +113464,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-02T10:11:56+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Alie Tan"
     }
    ],
-   "updated_at": "2026-12-02T10:07:13+05:30",
+   "updated_at": "2026-12-02T10:11:56+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

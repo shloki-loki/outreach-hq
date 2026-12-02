@@ -20465,6 +20465,15 @@
    "title": "Ran",
    "detail": "54 open issues (1 new, 10 diagnosed or updated), 1 resolved, reply rate 3.4%, bounce rate 4.4%",
    "ref": ""
+  },
+  {
+   "id": "J2275",
+   "at": "2026-12-02T20:32:29+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Correction to the 2 Dec supervisor run summary",
+   "detail": "The run summary says 10 issues diagnosed or updated. The correct count is 9 remedies written (I0005, I0106, I0130, I0131, I0132, I0133, I0134, I0135, I0136) plus 1 resolved (I0126).",
+   "ref": "I0136"
   }
  ]
 }

@@ -2304,7 +2304,7 @@
     "researched_at": null
    },
    "stage": "qualified",
-   "outcome": null,
+   "outcome": "rejected",
    "applied_at": "2026-11-24T17:33:08+05:30",
    "apply": {
     "status": "applied",
@@ -2451,9 +2451,15 @@
      "actor": "shlok",
      "event": "applied",
      "detail": "application submitted"
+    },
+    {
+     "at": "2026-12-02T08:49:08+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "rejected"
     }
    ],
-   "updated_at": "2026-11-30T11:52:28+05:30",
+   "updated_at": "2026-12-02T08:49:08+05:30",
    "live_check": {
     "at": "2026-11-19T12:52:25+05:30",
     "state": "unknown",
@@ -2465,7 +2471,8 @@
     "job_url": "https://www.linkedin.com/posts/samiksha-mishra-a0b520194_were-hiring-at-helium-air-founders-activity-7515660429004541952-77fK",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
-   }
+   },
+   "outcome_at": "2026-12-02T08:49:08+05:30"
   },
   {
    "id": "L0015",

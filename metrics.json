@@ -972,14 +972,14 @@
     "applied": 27,
     "closed": 5,
     "new": 1002,
-    "contacted": 281,
+    "contacted": 287,
     "rejected": 875,
     "replied": 19,
     "skipped": 4,
     "qualified": 76,
     "interview": 2,
-    "to_approve": 23,
-    "followup_due": 32
+    "to_approve": 18,
+    "followup_due": 31
    },
    "by_source": {
     "linkedin_post": 58,
@@ -1004,8 +1004,8 @@
    "qualified_total": 125,
    "researched_total": 1041,
    "with_email_total": 1046,
-   "emails_sent_total": 1265,
-   "emails_sent_today": 50,
+   "emails_sent_total": 1275,
+   "emails_sent_today": 60,
    "cold_sent_total": 648,
    "people_replied": 22,
    "bounces_total": 56,
@@ -1016,7 +1016,7 @@
    "interviews": 2,
    "offers": 0,
    "to_approve": 20,
-   "followups_due": 32,
+   "followups_due": 31,
    "new_leads_7d": 285
   }
  }

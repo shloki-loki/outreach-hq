@@ -20375,6 +20375,15 @@
    "title": "Diagnosis: lead list crashes: L2345/L2346 have empty pay",
    "detail": "Cause found: the website's add-a-job action (web/app/actions.js line 228, addManualJob) saves pay as {}, and cli.py line 58 reads lead['pay']['fit']. Still crashing at 20:2x on 2 Dec (L2345 Cashfree, L2346 River). Fix: use lead.get('pay', {}).get('fit', '') in cli.py and have the website write a full pay object; needs a branch and pull request.",
    "ref": "I0133"
+  },
+  {
+   "id": "J2265",
+   "at": "2026-12-02T20:31:21+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: could not tailor the resume for L0004",
+   "detail": "Cause: Gemini returned a cut-off JSON reply for L0004 at 04:59 on 2 Dec; 13 other resumes in the same run worked. No L0004 PDF exists yet. Re-run resume-tailor for L0004; if it repeats, raise the reply length limit or retry on unparseable JSON.",
+   "ref": "I0132"
   }
  ]
 }

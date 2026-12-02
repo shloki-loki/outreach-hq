@@ -319731,8 +319731,8 @@
    },
    "score": {
     "rules": 71,
-    "research": null,
-    "total": 71,
+    "research": 10,
+    "total": 34,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -319742,15 +319742,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Transform AI Strategy Lead at Indegene asks 5-10 yrs in PMO and consulting; far above your 1.3 yrs.",
+    "fit_notes": "Posting asks 5-10 years Strategic PMO, Enterprise Transformation, Management Consulting. Shlok has no consulting and 1.3 yrs.",
+    "pay_notes": "No pay stated in the posting.",
+    "culture_notes": "Not checked.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-02T09:37:00+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -319774,14 +319776,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 71"
+    },
+    {
+     "at": "2026-12-02T09:37:00+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 34: rejected (LinkedIn posting (opened 2026-12-02) asks for 5-10 years in strategic PMO / transformation / consulting; far above the 3-year ceiling, no matching fact.)"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30",
+   "updated_at": "2026-12-02T09:37:00+05:30",
    "research_attempt": {
     "at": "2026-12-02T04:29:40+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "LinkedIn posting (opened 2026-12-02) asks for 5-10 years in strategic PMO / transformation / consulting; far above the 3-year ceiling, no matching fact."
   },
   {
    "id": "L2329",

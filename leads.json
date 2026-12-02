@@ -221193,9 +221193,27 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 85 -> 85"
+    },
+    {
+     "at": "2026-12-02T10:44:13+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Gaurav Agarwal: gaurav@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-02T10:44:13+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Kriti Panwar: kriti.panwar@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-02T10:44:13+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Ankita Ghosh: ankita.ghosh@nathabit.in (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-01T08:38:38+05:30",
+   "updated_at": "2026-12-02T10:44:13+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",

@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T19:45:26+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T20:05:17+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3605,6 +3595,13 @@
     "settled": 0,
     "followups_due": 23
    }
+  },
+  {
+   "at": "2026-12-02T11:47:39+05:30",
+   "agent": "follow-up",
+   "ok": true,
+   "summary": "30 follow-ups drafted (M1736-M1765), 0 new replies (19 replied leads already carry notes), 0 bounces; skipped L0692 BharatPe and L0693 FunctionUp (contact appears to have moved on)",
+   "stats": {}
   }
  ]
 }

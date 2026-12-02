@@ -20213,6 +20213,15 @@
    "title": "Agent follow-ups are replaced by the auto-sent generic template",
    "detail": "followup-v1 (approved in chat 19 Nov) replaces unedited agent drafts and sends without a per-email click, including on 2 Dec, after Shlok's 30 Nov rule that he checks every text first. Its wording ('Just bringing this back...', 15-minute call) breaks voice.md. Needs Shlok's decision; nothing changed.",
    "ref": ""
+  },
+  {
+   "id": "J2247",
+   "at": "2026-12-02T11:47:39+05:30",
+   "by": "follow-up",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "30 follow-ups drafted (M1736-M1765), 0 new replies (19 replied leads already carry notes), 0 bounces; skipped L0692 BharatPe and L0693 FunctionUp (contact appears to have moved on)",
+   "ref": ""
   }
  ]
 }

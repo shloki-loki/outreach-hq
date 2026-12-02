@@ -219033,7 +219033,7 @@
    "key": "stackfusion|business development manager|india",
    "type": "job",
    "company": "Stackfusion Private Limited",
-   "company_domain": "",
+   "company_domain": "stackfusion.io",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/stackfusion-pvt-ltd",
    "company_note": "",
@@ -219041,7 +219041,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Chennai, Tamil Nadu, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4488351993",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-stackfusion-private-limited-4488351993",
@@ -219072,8 +219072,8 @@
    },
    "score": {
     "rules": 51,
-    "research": null,
-    "total": 51,
+    "research": 45,
+    "total": 47,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -219083,15 +219083,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Stackfusion, asks 3-5 yrs sales/BD; core is a sales profession with field travel and unstated pay.",
+    "fit_notes": "The posting asks for '3-5 years of experience in Sales/Business Development that has required carrying targets travel to field locations, cost estimation, sales closure and repeat sales.' It requires sales experience, tender preparation, cold calling, and contract negotiation. While Shlok has operations and planning experience like [sop] and [ceo-coo], the core of this job is a sales quota and field BD profession, which is outside his target role profile and core skills.",
+    "pay_notes": "Pay is not stated in the posting.",
+    "culture_notes": "No company website, reviews, or culture data found in the search evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T03:42:58+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -219115,14 +219122,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 51"
+    },
+    {
+     "at": "2026-12-03T03:42:58+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 47: rejected (The core of the job is a sales/BD profession requiring 3-5 years of direct sales closure, quota-carrying, field travel, and tender submission, and pay is completely unstated.)"
     }
    ],
-   "updated_at": "2026-11-16T10:01:49+05:30",
+   "updated_at": "2026-12-03T03:42:58+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The core of the job is a sales/BD profession requiring 3-5 years of direct sales closure, quota-carrying, field travel, and tender submission, and pay is completely unstated."
   },
   {
    "id": "L1534",

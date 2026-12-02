@@ -978,7 +978,7 @@
     "researched_at": null
    },
    "stage": "qualified",
-   "outcome": null,
+   "outcome": "closed",
    "applied_at": "2026-11-15T01:44:37+05:30",
    "apply": {
     "status": "applied",
@@ -1038,9 +1038,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Swaroop V Saju: swaroop.saju@mensabrands.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-02T08:50:08+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "closed"
     }
    ],
-   "updated_at": "2026-11-15T01:51:54+05:30",
+   "updated_at": "2026-12-02T08:50:08+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",
@@ -1053,7 +1059,8 @@
     "job_url": "https://www.linkedin.com/posts/iamsvs_demand-planning-activity-7521161210189500416-KJzy",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
-   }
+   },
+   "outcome_at": "2026-12-02T08:50:08+05:30"
   },
   {
    "id": "L0006",

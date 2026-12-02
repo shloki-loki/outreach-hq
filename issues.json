@@ -1481,7 +1481,7 @@
    "opened_at": "2026-11-25T05:03:00+05:30",
    "last_seen": "2026-12-02T20:29:59+05:30",
    "count": 11,
-   "remedy": "Cause: a transient SSL socket error on the Gmail IMAP connection at ~05:03 on 25 Nov. Later follow-up/track runs (every 20 min since 15:25) all succeeded and found replies, so inbox scanning works again. Remedy: none needed; resolve after a day with no repeat.",
+   "remedy": "Cause for the 2 Dec failures: the Mac was on battery and asleep. pmset shows dark wakes of a few seconds at 18:49:13-18:49:32, 19:20:47-19:20:49 and wake/sleep around 20:22, matching the failures at 18:49, 19:20 and 20:22; the 14:33 timeout came 30 seconds after a lid wake that followed a run suspended in sleep. The 18:49 traceback in outreach-hq-sender.log is a socket EOF during IMAP FETCH, then a second error from logout. No successful follow-up/track after 15:45 as of 20:30. Clears when the Mac stays awake; keep it plugged in and open, or let GitHub run tracking (see I0005). Code fix worth making: retry the scan once and ignore errors from IMAP logout.",
    "resolved_at": null
   },
   {

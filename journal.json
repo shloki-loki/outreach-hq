@@ -20348,6 +20348,15 @@
    "title": "Diagnosis: Follow-ups send without Shlok reading them, and Skip does not stop them",
    "detail": "Cause: followup-v1 is active with a standing approval from 19 Nov, and queue_followups ignores skipped messages. Shlok decides before midnight 2 Dec: either set active = false in config/templates/followup-v1.toml (merged to main) so nothing follows up without his click, or keep it. To protect one draft, edit and save it on Approvals; to stop one company, mark the lead 'not interested' (Skip on the message is not enough). Code fix if he keeps the template: a follow-up he skipped should block a new one for that thread. Not changed in this run.",
    "ref": "I0136"
+  },
+  {
+   "id": "J2262",
+   "at": "2026-12-02T20:31:03+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Inbox scan failed",
+   "detail": "Cause for the 2 Dec failures: the Mac was on battery and asleep. pmset shows dark wakes of a few seconds at 18:49:13-18:49:32, 19:20:47-19:20:49 and wake/sleep around 20:22, matching the failures at 18:49, 19:20 and 20:22; the 14:33 timeout came 30 seconds after a lid wake that followed a run suspended in sleep. The 18:49 traceback in outreach-hq-sender.log is a socket EOF during IMAP FETCH, then a second error from logout. No successful follow-up/track after 15:45 as of 20:30. Clears when the Mac stays awake; keep it plugged in and open, or let GitHub run tracking (see I0005). Code fix worth making: retry the scan once and ignore errors from IMAP logout.",
+   "ref": "I0106"
   }
  ]
 }

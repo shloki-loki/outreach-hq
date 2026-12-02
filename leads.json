@@ -309443,9 +309443,15 @@
      "actor": "shlok",
      "event": "outcome",
      "detail": "rejected"
+    },
+    {
+     "at": "2026-12-03T04:03:29+05:30",
+     "actor": "people-finder",
+     "event": "people",
+     "detail": "0 people found on LinkedIn"
     }
    ],
-   "updated_at": "2026-12-02T08:49:23+05:30",
+   "updated_at": "2026-12-03T04:03:29+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
@@ -309460,7 +309466,8 @@
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
    },
-   "outcome_at": "2026-12-02T08:49:23+05:30"
+   "outcome_at": "2026-12-02T08:49:23+05:30",
+   "people_searched_at": "2026-12-03T04:03:29+05:30"
   },
   {
    "id": "L2230",

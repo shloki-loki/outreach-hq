@@ -8624,9 +8624,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Sajan Pandya (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-12-03T04:02:04+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 63 -> 76"
     }
    ],
-   "updated_at": "2026-12-02T10:52:57+05:30",
+   "updated_at": "2026-12-03T04:02:04+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -8643,6 +8649,31 @@
     "job_url": "https://www.linkedin.com/posts/anjali-mishra-612a4419b_a-new-category-doesnt-build-itself-neither-activity-7523309540537233409-K8ZU",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-03T04:02:03+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 76,
+    "base_score": 63,
+    "missing": [
+     "market research",
+     "ambiguity",
+     "user research"
+    ],
+    "changes": 2,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says program management",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", now says process improvement",
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Process Improvement; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba",
+     "Skills, Tech and AI: added Generative AI, AI Agents, Data Analysis, Experimentation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, process improvement"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0053.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

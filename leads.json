@@ -320286,17 +320286,17 @@
    "exp_text": "",
    "stretch": false,
    "pay": {
-    "stated": null,
-    "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "stated": "Base pay range Rs 450,000-600,000/yr",
+    "min_lpa": 4.5,
+    "max_lpa": 6,
+    "basis": "stated",
+    "source": "LinkedIn job posting, provided by SAS Sales Group, read 2026-12-02",
+    "fit": "Below range (stated)"
    },
    "score": {
     "rules": 71,
-    "research": null,
-    "total": 71,
+    "research": 8,
+    "total": 33,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -320306,15 +320306,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Operations Associate at SAS Sales Group, base pay Rs 4.5-6 LPA stated; far below your floor.",
+    "fit_notes": "Entry-level branch operations role; freshers welcome.",
+    "pay_notes": "Stated on the posting.",
+    "culture_notes": "Not checked.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-02T09:37:05+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -320338,14 +320340,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 71"
+    },
+    {
+     "at": "2026-12-02T09:37:05+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 33: rejected (LinkedIn posting states base pay Rs 4.5-6 LPA, far below the 24.5 LPA floor; branch-manager career path, freshers welcome.)"
     }
    ],
-   "updated_at": "2026-12-01T23:45:51+05:30",
+   "updated_at": "2026-12-02T09:37:05+05:30",
    "research_attempt": {
     "at": "2026-12-02T04:30:51+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "by": "research-worker"
-   }
+   },
+   "reject_reason": "LinkedIn posting states base pay Rs 4.5-6 LPA, far below the 24.5 LPA floor; branch-manager career path, freshers welcome."
   },
   {
    "id": "L2334",

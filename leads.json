@@ -12315,9 +12315,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Charvi M."
+    },
+    {
+     "at": "2026-12-03T04:02:15+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 68 -> 75"
     }
    ],
-   "updated_at": "2026-11-29T11:14:17+05:30",
+   "updated_at": "2026-12-03T04:02:15+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "live",
@@ -12336,6 +12342,37 @@
     "job_url": "https://jobs.ashbyhq.com/atlys/baa86af7-96de-415d-8fef-226f4fdfaa1d",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-03T04:02:14+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 75,
+    "base_score": 68,
+    "missing": [
+     "sql",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "ambiguity",
+     "attention to detail",
+     "solve operational",
+     "operational challenges",
+     "streamline workflows",
+     "problem-solving skills"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Process Improvement, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, SQL, Tableau, PowerPoint",
+     "Skills, Tech and AI: added Workflow Automation, AI Agents, Data Analysis; left out Python, TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, process improvement, automation"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0075.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

@@ -1931,6 +1931,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0139",
+   "key": "resume-fail:L0364",
+   "agent": "resume-tailor",
+   "severity": "warn",
+   "title": "could not tailor the resume for L0364",
+   "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-5\": \"Worked directly with CEO and COO on Fulfilment Operations, owning finished goods inventory end-to-end and devising milk run routes for First Mile, increasing FM truck utili",
+   "status": "open",
+   "opened_at": "2026-12-03T03:58:59+05:30",
+   "last_seen": "2026-12-03T03:58:59+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

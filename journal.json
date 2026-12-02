@@ -20681,6 +20681,15 @@
    "title": "could not tailor the resume for L0109",
    "detail": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}",
    "ref": "I0138"
+  },
+  {
+   "id": "J2299",
+   "at": "2026-12-03T03:58:59+05:30",
+   "by": "resume-tailor",
+   "kind": "issue",
+   "title": "could not tailor the resume for L0364",
+   "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-5\": \"Worked directly with CEO and COO on Fulfilment Operations, owning finished goods inventory end-to-end and devising milk run routes for First Mile, increasing FM truck utili",
+   "ref": "I0139"
   }
  ]
 }

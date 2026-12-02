@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T22:49:32+05:30",
-   "agent": "research-worker",
-   "ok": true,
-   "summary": "31 researched (5 qualified, 26 rejected), 0 closed postings binned, 9 left for a person",
-   "stats": {
-    "researched": 31,
-    "qualified": 5,
-    "rejected": 26,
-    "binned": 0,
-    "left_for_a_person": 9,
-    "errors": 0,
-    "models": {
-     "research": [
-      "gemini-2.5-flash",
-      "gemini-3.8-flash"
-     ],
-     "judge": [
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "gemini-3.5-flash-lite",
-      "groq:openai/gpt-oss-120b"
-     ],
-     "reader": [
-      "gemini-3.5-flash-lite",
-      "gemini-3.1-flash-lite",
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "groq:openai/gpt-oss-120b"
-     ]
-    }
-   }
-  },
-  {
    "at": "2026-11-29T22:54:02+05:30",
    "agent": "resume-tailor",
    "ok": true,
@@ -3589,6 +3552,13 @@
     "settled": 0,
     "followups_due": 17
    }
+  },
+  {
+   "at": "2026-12-03T00:05:29+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "outside the sending window; 64 approved email(s) wait for the next run",
+   "stats": {}
   }
  ]
 }

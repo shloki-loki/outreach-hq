@@ -20600,6 +20600,15 @@
    "title": "Follow-ups: 64 queued",
    "detail": "generic follow-up template",
    "ref": "M1766"
+  },
+  {
+   "id": "J2290",
+   "at": "2026-12-03T00:05:29+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "outside the sending window; 64 approved email(s) wait for the next run",
+   "ref": ""
   }
  ]
 }

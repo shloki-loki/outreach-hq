@@ -110818,9 +110818,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Anurag Sinha"
+    },
+    {
+     "at": "2026-12-02T09:27:28+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Vibhav Kirit Hathi"
     }
    ],
-   "updated_at": "2026-12-02T09:07:42+05:30",
+   "updated_at": "2026-12-02T09:27:28+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

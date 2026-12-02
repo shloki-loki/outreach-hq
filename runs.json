@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T23:45:13+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T23:45:21+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3568,6 +3555,17 @@
     "no_posting": 1,
     "failed": 3,
     "out_of_quota": 0
+   }
+  },
+  {
+   "at": "2026-12-03T04:04:05+05:30",
+   "agent": "people-finder",
+   "ok": true,
+   "summary": "6 companies searched on LinkedIn, 0 people added",
+   "stats": {
+    "leads": 6,
+    "people_added": 0,
+    "skipped": ""
    }
   }
  ]

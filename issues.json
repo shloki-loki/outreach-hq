@@ -1887,7 +1887,7 @@
    "opened_at": "2026-12-02T10:53:13+05:30",
    "last_seen": "2026-12-02T10:53:13+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: these leads have only catch-all or guessed addresses below score 80, which the rules correctly block. Reoon shows 15 of 18 daily credits counted on 2 Dec and Hunter is not set up on this Mac per doctor, yet the 10:53 recheck reported no quota left. Fix: add another free verifier key (settings.toml lists several) or find a named address by hand. Do not loosen the verified-address rule.",
    "resolved_at": null
   },
   {

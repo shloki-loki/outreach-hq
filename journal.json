@@ -20393,6 +20393,15 @@
    "title": "Diagnosis: Scout 2 Dec: 0 qualified of 7, scout command silent",
    "detail": "0 of 7 qualified is explained by the postings read (Naukri and Instahyre 403, Workday 429, rest rejected on fit or pay). The silent scout command is not confirmed: likely it was run on the Mac with a short tool timeout while a full scrape takes about 10 minutes on GitHub. The scrape stamp is stale mainly because GitHub dropped its scheduled slots (I0005).",
    "ref": "I0134"
+  },
+  {
+   "id": "J2267",
+   "at": "2026-12-02T20:31:28+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: send-track 2 Dec: 12 qualified leads blocked on email addresses",
+   "detail": "Cause: these leads have only catch-all or guessed addresses below score 80, which the rules correctly block. Reoon shows 15 of 18 daily credits counted on 2 Dec and Hunter is not set up on this Mac per doctor, yet the 10:53 recheck reported no quota left. Fix: add another free verifier key (settings.toml lists several) or find a named address by hand. Do not loosen the verified-address rule.",
+   "ref": "I0135"
   }
  ]
 }

@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T20:45:28+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T20:55:20+05:30",
    "agent": "research-worker",
    "ok": true,
@@ -3605,6 +3595,19 @@
    "ok": false,
    "summary": "inbox scan failed: TimeoutError: The read operation timed out",
    "stats": {}
+  },
+  {
+   "at": "2026-12-02T14:45:20+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 17 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 17
+   }
   }
  ]
 }

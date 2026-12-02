@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T21:05:18+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T21:05:26+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3564,6 +3551,13 @@
    "agent": "follow-up/track",
    "ok": false,
    "summary": "inbox scan failed: abort: socket error: [SYS] unknown error (_ssl.c:2406)",
+   "stats": {}
+  },
+  {
+   "at": "2026-12-02T20:29:54+05:30",
+   "agent": "follow-up/track",
+   "ok": false,
+   "summary": "inbox scan failed: TimeoutError: The read operation timed out",
    "stats": {}
   }
  ]

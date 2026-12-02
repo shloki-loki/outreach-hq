@@ -9,7 +9,7 @@
 # To stop: set active = false and run `python3 -m outreach campaign stop --template founder-v2`.
 
 id = "founder-v2"
-active = false   # paused 2026-11-30 by Shlok ("dont send any cold mails right now"): he is changing the wording first
+active = false   # paused 2026-11-30 by Shlok; replaced 2026-12-02 by founder-v3 (new wording)
 audience = "founders"
 source = "founder_reoutreach"
 approved_by = "Shlok, in chat on 2026-11-21"

@@ -1,6 +1,6 @@
 # Outreach HQ: handoff for any person or model contributing
 
-Last updated 2026-11-13 (evening, IST). Repository: `github.com/shloki-loki/outreach-hq` (private).
+Last updated 2026-12-02 (IST); earlier sections from 2026-11-13 onward. Repository: `github.com/shloki-loki/outreach-hq` (private).
 Live site: https://outreach-hq-psi.vercel.app (password-protected).
 
 Read this file, then `CLAUDE.md` / `AGENTS.md` (the short rules), then `config/voice.md` (the email quality
@@ -113,6 +113,19 @@ added (he adds them himself).
 
 ## 4. Where things stand
 
+### 2026-12-02: at most two follow-ups; new wording for every template (branch `claude/followups-two-human-wording`)
+
+- Shlok: "keep the follow-ups to a maximum of 2" and change the email wording, because replies said the emails sound
+  AI-written (getsetyo, 2 Dec: "your email is certainly an AI drafted email blast"; CtrlB, 27 Nov, "Please do not
+  spam" after followup-v1's "last note"). `settings.toml [followups] max_followups = 2`, the second 4 working days
+  after the first. The code has only `followup1` and `followup2`, so a third cannot exist.
+- New texts, all **off until he approves them in chat**: `founder-v3`, `job-apply-v2`, `followup-v2`. `followup-v1` is
+  switched off in the same change, so after merging no template follow-up goes out until `followup-v2` is switched on.
+  `messages.AI_TELLS` refuses the stock lines ("off your plate", "top of your inbox", "things get busy"...) in every
+  draft and filled template; the old founder-v2 and followup-v1 texts now fail that check (a test).
+- Count on 2 Dec: 648 cold emails sent to 648 different addresses at 356 companies (594 delivered, 54 bounced, 23
+  replied); none since 30 Nov (paused by him).
+
 ### 2026-11-22: two tracks live; reliability fixes in review
 
 - Agent Leads and Cold Emails (PRs #15, #16) were deployed to production on 22 Nov at 22:13 IST. The `data`
@@ -217,7 +230,8 @@ issues as supervisor and share improvements via PRs, the work queue and journal.
   is pinned under "Check in" until he presses "I followed up" (`checked_in_at`) or records an outcome (`outcome_at`).
   "+ Add a job you applied to" saves a `source: manual` lead as applied (company + note required). Cold emails lost
   to a connection error are retried by the next cycle (`campaign.retry_failed`, up to 3 tries) and no longer listed
-  on Approvals. Follow-ups: one only, 2 working days after the email (changed from two on 2026-11-27).
+  on Approvals. Follow-ups: at most two (2026-12-02; one only from 2026-11-27): the first 2 working days after the email,
+  the second 4 working days after the first.
 - **6J (done 2026-11-29): lead quality.** Audit: 818 of 967 researched jobs rejected; ~6 in 10 for asking 3-8 years
   (mostly "Manager" titles), and the model also rejected roles asking 1-3 years "because he has 1.3". The research
   prompt now says a minimum of 3 years or less is a fit and treats him as a generalist; `research.check` refuses an

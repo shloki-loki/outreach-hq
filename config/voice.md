@@ -30,8 +30,9 @@ Never loosen a check to make a draft pass. Fix the draft.
 8. **Give them a reason to reply.** An idea, an observation about their operation, or an offer of a small
    piece of work. For Founder's Office roles in India the application *is* the email, and founders test
    for agency (did you start things yourself) and structured communication.
-9. **Follow up once, briefly, with something new.** One follow-up adds a large share of all replies. Only
-   one (Shlok, 2026-11-27): a second one annoys people and gets the address marked as spam.
+9. **Follow up briefly, with something new, at most twice.** One follow-up adds a large share of all replies.
+   Shlok, 2026-12-02: at most two follow-ups per person (it was one from 2026-11-27). The second is short and
+   easy to say no to; never a guilt trip.
 10. **Real personalisation only.** Fake familiarity ("love what you're building") is spotted at once. If
     research found nothing specific and true, there is no email to write.
 
@@ -123,6 +124,10 @@ truck dispatches into lots, and it came down to 14."
 - No pay, CTC or notice period. **[enforced]**
 - No filler openers, buzzwords, flattery, exclamation marks, emojis, em dashes, links, placeholders,
   "just following up". **[enforced]**
+- **[enforced]** No stock lines that read as AI-written (recipients said so on 2026-12-02): "off your plate",
+  "the work only you can do", "top of your inbox", "got buried", "things get busy", "no worries at all",
+  "fast-paced", "I hope this helps". Also checked in every filled template. Write the plain version instead:
+  say the thing once, in the words you'd use in a message to a friend at work. Uneven sentence lengths are fine.
 - **[enforced]** Also banned: "I would like to be considered", "I am writing to", "I'd love to",
   "excited", "keen to", "resonates", "great fit", "perfect fit", "pick your brain", "touch base",
   "reaching out", "my name is", "quick call", "15 minutes", "hop on", "Here's the thing", and the shapes
@@ -152,7 +157,9 @@ of 60 (see "Daily founder batch" in `SUPERVISOR.md`).
 
 - **First, 2 working days after the email with no reply (Shlok, 2026-11-24):** one new thing: a different result, or one specific thought about their problem.
   One soft question. Never "following up" or "bumping".
-- **That is the only follow-up (Shlok, 2026-11-27).** No second one, ever. The code refuses to draft, queue or send one.
+- **Second and last, 4 working days after the first (Shlok, 2026-12-02: at most two follow-ups):** short, and
+  easy to answer with one word, such as whether to check back later. No "last note", no "I know things get busy".
+  There is never a third: the code has no kind for it.
 
 ## LinkedIn (people at the company; Shlok sends these by hand)
 
@@ -201,7 +208,7 @@ The system never sends or automates anything on LinkedIn. It drafts, Shlok copie
 >
 > It's a problem I've worked on. At Ola Electric a scooter took 32 days from order to delivery; I built
 > the algorithm that groups truck dispatches into lots, and it came down to 14. At Acme I could take
-> dispatch planning for the new cities off your plate and set up the weekly review around it.
+> over dispatch planning for the new cities and set up the weekly review around it.
 >
 > If it helps, I can put on one page how I'd approach Acme's dispatch in the first month. Would that be
 > useful?
@@ -234,7 +241,7 @@ The system never sends or automates anything on LinkedIn. It drafts, Shlok copie
 >
 > I'm Shlok, and that's the work I've done for a CEO and COO. At Ola Electric I worked with both on
 > fulfilment and cut working capital by 40% in 2.5 months through production planning. At Acme I could
-> own planning and the weekly numbers so you get those hours back.
+> own planning and the weekly numbers.
 >
 > I don't know if a Founder's Office hire is on your mind. If you give me one problem you haven't had
 > time for, I can come back in a week with a one-page answer. Would that be worth trying?

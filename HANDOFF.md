@@ -125,6 +125,13 @@ added (he adds them himself).
   draft and filled template; the old founder-v2 and followup-v1 texts now fail that check (a test).
 - Count on 2 Dec: 648 cold emails sent to 648 different addresses at 356 companies (594 delivered, 54 bounced, 23
   replied); none since 30 Nov (paused by him).
+- PR #32 merged 2 Dec 21:45 IST: every template is off, so nothing goes out without his click. **The Mac runs its own
+  checkout** (2 Dec sends were stamped +05:30): it keeps the old followup-v1 on until that folder is `git pull`ed.
+- Spam check 2 Dec: a test to loki@surviveconquer.com passed SPF, DKIM and DMARC, so the account and its signing are
+  fine; content and volume are what filters judge. His calls the same evening: keep the resume attached, keep the
+  portfolio link, three wordings of the founder email at 60 a day. `founder-v3` now has `[[variants]]` a/b/c;
+  `campaign.pick_variant` gives each address one wording (stable hash), stored as `message.variant`;
+  compare with `python3 -m outreach ab --by template,variant`. Still off until he approves the text.
 
 ### 2026-11-22: two tracks live; reliability fixes in review
 

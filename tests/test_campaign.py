@@ -59,6 +59,28 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(campaign.check(subject, body, "Neha", "Co2"), [])
         self.assertTrue(campaign.check(subject, body.replace("Co2", "{company}"), "Neha", "Co2"))
 
+    def test_founder_email_rotates_three_wordings(self):
+        # Shlok, 2026-12-02: three wordings, so hundreds of identical emails do not leave one Gmail account.
+        template = campaign.load("founder-v3")
+        self.assertEqual([v["id"] for v in template["variants"]], ["a", "b", "c"])
+        for variant in template["variants"]:
+            subject, body = campaign.render(template, {"name": "Neha Jain"}, {"company": "Co2 (YC W21)"}, variant=variant)
+            self.assertEqual(campaign.check(subject, body, "Neha", "Co2"), [], variant["id"])
+            self.assertIn("resume", body)
+        self.assertEqual(len({campaign.render(template, {"name": "N"}, {"company": "Co2"}, variant=v)[1]
+                              for v in template["variants"]}), 3)
+        picks = [campaign.pick_variant(template, f"p{i}@co{i}.com")["id"] for i in range(300)]
+        self.assertTrue(all(picks.count(v) > 60 for v in "abc"))                  # spread over all three
+        self.assertEqual(campaign.pick_variant(template, "Asha@Co1.com"), campaign.pick_variant(template, "asha@co1.com"))
+        result = campaign.queue("founder-v3")
+        queued = [m for m in store.load("messages")["messages"] if m.get("template") == "founder-v3"]
+        self.assertEqual(len(queued), result["queued"])
+        for m in queued:
+            self.assertEqual(m["variant"], campaign.pick_variant(template, m["to"])["id"])
+            expected = next(v for v in template["variants"] if v["id"] == m["variant"])
+            self.assertEqual(m["subject"], expected["subject"].format(company=campaign.company_name(
+                next(l for l in store.load("leads")["leads"] if l["id"] == m["lead_id"])["company"])))
+
     def test_job_email_says_the_resume_is_attached(self):
         # Shlok, 2026-11-30: every first email attaches the resume, so the job template says so.
         template = campaign.load("job-apply-v2")

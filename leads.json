@@ -321510,7 +321510,7 @@
     "researched_at": null
    },
    "stage": "qualified",
-   "outcome": null,
+   "outcome": "interview",
    "applied_at": "2026-12-02T08:48:15+05:30",
    "apply": {
     "status": "applied",
@@ -321539,10 +321539,17 @@
      "actor": "shlok",
      "event": "applied",
      "detail": "added by hand as applied"
+    },
+    {
+     "at": "2026-12-02T08:49:30+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "interview"
     }
    ],
    "created_at": "2026-12-02T08:48:15+05:30",
-   "updated_at": "2026-12-02T08:48:15+05:30"
+   "updated_at": "2026-12-02T08:49:30+05:30",
+   "outcome_at": "2026-12-02T08:49:30+05:30"
   }
  ]
 }

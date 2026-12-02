@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T23:25:13+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T23:25:22+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3539,6 +3526,43 @@
     "binned": 9,
     "unknown": 1799,
     "confirmed_on_careers_page": 1
+   }
+  },
+  {
+   "at": "2026-12-03T03:49:40+05:30",
+   "agent": "research-worker",
+   "ok": true,
+   "summary": "22 researched (2 qualified, 20 rejected), 2 closed postings binned, 7 left for a person, 9 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
+   "stats": {
+    "researched": 22,
+    "qualified": 2,
+    "rejected": 20,
+    "binned": 2,
+    "left_for_a_person": 7,
+    "errors": 9,
+    "models": {
+     "research": [
+      "gemini-2.5-flash",
+      "gemini-3.8-flash"
+     ],
+     "judge": [
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "gemini-3.5-flash-lite",
+      "groq:openai/gpt-oss-120b"
+     ],
+     "reader": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.1-flash-lite",
+      "gemini-3.8-flash",
+      "gemini-3.7-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash",
+      "groq:openai/gpt-oss-120b"
+     ]
+    }
    }
   }
  ]

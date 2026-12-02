@@ -310133,9 +310133,15 @@
      "actor": "send-track",
      "event": "drafted",
      "detail": "cold email to Vaibhav Singhal awaiting approval"
+    },
+    {
+     "at": "2026-12-03T04:03:56+05:30",
+     "actor": "people-finder",
+     "event": "people",
+     "detail": "0 people found on LinkedIn"
     }
    ],
-   "updated_at": "2026-12-01T10:44:44+05:30",
+   "updated_at": "2026-12-03T04:03:56+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
@@ -310180,7 +310186,8 @@
      "ola-1: kept the original (longer than the original (the page must stay one page))"
     ],
     "rules": "2026-11-30-no-headline"
-   }
+   },
+   "people_searched_at": "2026-12-03T04:03:56+05:30"
   },
   {
    "id": "L2234",

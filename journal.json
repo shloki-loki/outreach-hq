@@ -20330,6 +20330,15 @@
    "title": "Run failed",
    "detail": "inbox scan failed: TimeoutError: The read operation timed out",
    "ref": ""
+  },
+  {
+   "id": "J2260",
+   "at": "2026-12-02T20:30:45+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Follow-ups send without Shlok reading them, and Skip does not stop them",
+   "detail": "2 Dec: campaign queued 70 follow-ups at 00:05 under followup-v1 (approved in chat 19 Nov) and all 70 were sent 08:00-10:23, after the 30 Nov rule that Shlok checks every text. It replaces agent drafts he has not edited. From the code (campaign.py queue_followups, web actions skipMessage): a skipped message does not block it, so pressing Skip on a follow-up draft leaves that thread eligible again. 44 follow-up drafts are waiting now, each with a sent first email in its thread; eligible ones will be replaced after midnight (cap 70 a day) and sent from 08:00 on 3 Dec. Addresses the follow-up agent flagged on 1 Dec as possibly the wrong company got the generic follow-up today: M1680 (L0663), M1713 and M1719 (L0683), M1709 (L0679), M1691 and M1701 (L0672), M1667 (L0651). BharatPe M1727 and FunctionUp M1728 went before the follow-up agent noted at 11:47 that those contacts appear to have moved on.",
+   "ref": "I0136"
   }
  ]
 }

@@ -19806,7 +19806,7 @@
     "evidence_model": "fetched (website + Google News; no web search)"
    },
    "stage": "qualified",
-   "outcome": null,
+   "outcome": "rejected",
    "applied_at": null,
    "apply": {
     "status": "kit_ready",
@@ -19954,9 +19954,15 @@
      "actor": "resume-tailor (gemini-3.6-flash)",
      "event": "resume tailored",
      "detail": "ATS 76 -> 80"
+    },
+    {
+     "at": "2026-12-02T08:50:21+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "rejected"
     }
    ],
-   "updated_at": "2026-11-30T15:06:56+05:30",
+   "updated_at": "2026-12-02T08:50:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",
@@ -20016,7 +20022,8 @@
     "pdf": "resumes/L0125.pdf",
     "notes": [],
     "rules": "2026-11-30-no-headline"
-   }
+   },
+   "outcome_at": "2026-12-02T08:50:21+05:30"
   },
   {
    "id": "L0126",

@@ -204790,9 +204790,15 @@
      "actor": "send-track",
      "event": "drafted",
      "detail": "cold email to Srikar Arekatla awaiting approval"
+    },
+    {
+     "at": "2026-12-03T04:02:35+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 62 -> 70"
     }
    ],
-   "updated_at": "2026-12-02T10:48:13+05:30",
+   "updated_at": "2026-12-03T04:02:35+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -204811,6 +204817,41 @@
     "job_url": "https://www.linkedin.com/jobs/view/4435480263/",
     "template": "inmail-v1",
     "at": "2026-11-30T06:38:03+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-03T04:02:35+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 70,
+    "base_score": 62,
+    "missing": [
+     "machine learning",
+     "communication",
+     "problem solving",
+     "analytical",
+     "track record",
+     "that's why",
+     "official revolut",
+     "information given",
+     "application",
+     "employment"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Strategy, S&OP, Demand Planning, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, Supply Chain Management",
+     "Skills, Business Tools: added Financial Modelling; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product strategy, financial"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L1414.pdf",
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))",
+     "ola-3: kept the original (longer than the original (the page must stay one page))",
+     "ola-5: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

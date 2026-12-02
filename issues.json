@@ -1875,6 +1875,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0135",
+   "key": "send-track:send-track 2 Dec: 12 qualified leads blocked on email addresses",
+   "agent": "send-track",
+   "severity": "warn",
+   "title": "send-track 2 Dec: 12 qualified leads blocked on email addresses",
+   "detail": "L2131, L1847, L2269, L1734, L2093, L1556, L0077, L2276, L2280 have only catch-all or guess addresses under score 80; L1996 and L2109 could not be rechecked because the free verifier quota ran out; L2191 shares its only contact with L2192.",
+   "status": "open",
+   "opened_at": "2026-12-02T10:53:13+05:30",
+   "last_seen": "2026-12-02T10:53:13+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

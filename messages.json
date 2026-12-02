@@ -52212,6 +52212,34 @@
    "thread_parent": null,
    "error": null,
    "reply": null
+  },
+  {
+   "id": "M1732",
+   "lead_id": "L2188",
+   "contact_id": "C1",
+   "to": "akshika.verma@meesho.com",
+   "to_name": "Akshika Verma",
+   "kind": "cold",
+   "subject": "kirana club catalog",
+   "body": "Hi Akshika,\n\nWith Meesho closing the first two tranches of the Kirana Club deal last month, supply now has to keep pace with all those retailers. That's why the Catalog APM role caught my eye.\n\nI'm Shlok, and I spent a year in strategy and operations at Ola Electric. I could take on seller listing: find where sellers stall before going live, fix it by hand first, then turn the fix into a template or check. As Raw Material Manager there I set up SAP MRP from scratch, and stock-outs fell by 20%.\n\nWhat slows a new seller down most today?\n\nShlok\n",
+   "status": "draft",
+   "email_status": "pattern",
+   "speculative": false,
+   "hook": "Meesho closed the first two tranches of its Kirana Club acquisition in November 2026, taking a 92.74% stake.",
+   "hook_source": "https://www.newsbytesapp.com/news/business/meesho-buys-9274-of-kirana-club-retail-pulse-labs-rs18671cr/tldr",
+   "play": "question",
+   "promise": "",
+   "playbook": "v2",
+   "attach_resume": false,
+   "created_at": "2026-12-02T10:48:02+05:30",
+   "created_by": "send-track",
+   "approved_at": null,
+   "sending_at": null,
+   "sent_at": null,
+   "message_id": null,
+   "thread_parent": null,
+   "error": null,
+   "reply": null
   }
  ]
 }

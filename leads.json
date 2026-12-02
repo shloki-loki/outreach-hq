@@ -301816,9 +301816,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 59 -> 59"
+    },
+    {
+     "at": "2026-12-02T10:48:02+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Akshika Verma awaiting approval"
     }
    ],
-   "updated_at": "2026-12-01T08:39:09+05:30",
+   "updated_at": "2026-12-02T10:48:02+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",

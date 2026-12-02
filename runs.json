@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T20:05:17+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T20:05:25+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3602,6 +3589,19 @@
    "ok": true,
    "summary": "30 follow-ups drafted (M1736-M1765), 0 new replies (19 replied leads already carry notes), 0 bounces; skipped L0692 BharatPe and L0693 FunctionUp (contact appears to have moved on)",
    "stats": {}
+  },
+  {
+   "at": "2026-12-02T12:05:24+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 17 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 17
+   }
   }
  ]
 }

@@ -20339,6 +20339,15 @@
    "title": "Follow-ups send without Shlok reading them, and Skip does not stop them",
    "detail": "2 Dec: campaign queued 70 follow-ups at 00:05 under followup-v1 (approved in chat 19 Nov) and all 70 were sent 08:00-10:23, after the 30 Nov rule that Shlok checks every text. It replaces agent drafts he has not edited. From the code (campaign.py queue_followups, web actions skipMessage): a skipped message does not block it, so pressing Skip on a follow-up draft leaves that thread eligible again. 44 follow-up drafts are waiting now, each with a sent first email in its thread; eligible ones will be replaced after midnight (cap 70 a day) and sent from 08:00 on 3 Dec. Addresses the follow-up agent flagged on 1 Dec as possibly the wrong company got the generic follow-up today: M1680 (L0663), M1713 and M1719 (L0683), M1709 (L0679), M1691 and M1701 (L0672), M1667 (L0651). BharatPe M1727 and FunctionUp M1728 went before the follow-up agent noted at 11:47 that those contacts appear to have moved on.",
    "ref": "I0136"
+  },
+  {
+   "id": "J2261",
+   "at": "2026-12-02T20:30:59+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Follow-ups send without Shlok reading them, and Skip does not stop them",
+   "detail": "Cause: followup-v1 is active with a standing approval from 19 Nov, and queue_followups ignores skipped messages. Shlok decides before midnight 2 Dec: either set active = false in config/templates/followup-v1.toml (merged to main) so nothing follows up without his click, or keep it. To protect one draft, edit and save it on Approvals; to stop one company, mark the lead 'not interested' (Skip on the message is not enough). Code fix if he keeps the template: a follow-up he skipped should block a new one for that thread. Not changed in this run.",
+   "ref": "I0136"
   }
  ]
 }

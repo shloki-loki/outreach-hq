@@ -1901,7 +1901,7 @@
    "opened_at": "2026-12-02T20:30:45+05:30",
    "last_seen": "2026-12-02T20:30:45+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: followup-v1 is active with a standing approval from 19 Nov, and queue_followups ignores skipped messages. Shlok decides before midnight 2 Dec: either set active = false in config/templates/followup-v1.toml (merged to main) so nothing follows up without his click, or keep it. To protect one draft, edit and save it on Approvals; to stop one company, mark the lead 'not interested' (Skip on the message is not enough). Code fix if he keeps the template: a follow-up he skipped should block a new one for that thread. Not changed in this run.",
    "resolved_at": null
   }
  ],

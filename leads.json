@@ -112462,9 +112462,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Vipul Garg"
+    },
+    {
+     "at": "2026-12-02T10:00:46+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Mehul Mittal"
     }
    ],
-   "updated_at": "2026-12-02T09:49:22+05:30",
+   "updated_at": "2026-12-02T10:00:46+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

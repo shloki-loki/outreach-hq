@@ -258750,9 +258750,9 @@
      "role_type": "hiring_manager",
      "linkedin_url": "https://www.linkedin.com/in/nikhilsridhar/",
      "email": "nikhil.sridhar@amazon.in",
-     "email_status": "guess",
-     "email_source": "most likely pattern (first.last), not verified",
-     "confidence": 35,
+     "email_status": "catch-all",
+     "email_source": "pattern first.last on a catch-all domain",
+     "confidence": 55,
      "why": "Principal PM-T in Amazon Pharmacy, Bengaluru (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -258825,9 +258825,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 73 -> 77"
+    },
+    {
+     "at": "2026-12-02T10:42:04+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Nikhil Sridhar: nikhil.sridhar@amazon.in (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-01T08:37:34+05:30",
+   "updated_at": "2026-12-02T10:42:04+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

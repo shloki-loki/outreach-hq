@@ -245063,8 +245063,8 @@
    },
    "score": {
     "rules": 60,
-    "research": 45,
-    "total": 51,
+    "research": 42,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -245075,45 +245075,50 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "Product Manager II at SurveyMonkey asking 3-5 years; your Ops and SQL background does not match the required B2B SaaS PM experience.",
-    "fit_notes": "The posting asks for '3-5 years in product management' and 'B2B SaaS experience strongly preferred', plus 'Experience working on Role based permissions, platform initiatives across enterprise security, identity and access management preferred'. Shlok has about 1.3 years of total experience, primarily in Strategy & Operations at Ola Electric ([sop], [ceo-coo]), with only a brief technical product internship ([idekho]). He lacks the 3-5 years of dedicated PM experience and enterprise security background requested.",
-    "pay_notes": "Pay not stated in the posting; no reliable evidence available for this role in India.",
-    "culture_notes": "SurveyMonkey is a well-known global survey platform with an office in Bengaluru. No specific Indian glassdoor ratings or negative culture flags were found in the provided evidence.",
-    "hook": "SurveyMonkey released the Q1 2026 AI Sentiment Study, highlighting their ongoing focus on AI-powered research capabilities.",
-    "hook_source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejVoM0dzbDdyRFA0QkxVZVRIYmZJVUtOYlFYTENoWDVDQmhvNGp2X3RPQ2ZBbkQ3NHhyS3JvUHZULWRya0REaUtDZjVsa3lnVlNyUy13QXdsZ2VwZ3dCTGRtcVRfQzlVVXI2ZnF1V3J4MlJBQ0ZONFJLWm9iX1N2UTk1SXZHaDQ?oc=5",
-    "researched_at": "2026-11-22T12:59:45+05:30",
+    "done": true,
+    "headline": "Product Manager II at SurveyMonkey, asks 3-5 yrs; requires B2B PM experience which you lack despite strong engineering work.",
+    "fit_notes": "The posting asks for '3-5 years in product management' and 'B2B SaaS experience strongly preferred'. Shlok has technical product intern experience at InsuranceDekho [idekho], but primarily has 1.3 years in Strategy & Operations at Ola Electric [ceo-coo], not 3-5 years of dedicated PM experience. He has no MBA or consulting background, which is not strictly demanded here, but the 3-5 year PM requirement is a gap.",
+    "pay_notes": "Pay not stated in the posting or search evidence; needs evaluation.",
+    "culture_notes": "Headcount, ratings, and funding stage not found in the search evidence.",
+    "hook": "SurveyMonkey recently published 50 customer satisfaction survey questions to strengthen CSAT.",
+    "hook_source": "https://www.surveymonkey.com",
+    "researched_at": "2026-12-03T03:44:30+05:30",
     "by": "research-worker",
     "sources": [
      {
       "id": "S1",
+      "title": "SurveyMonkey website",
+      "url": "https://www.surveymonkey.com"
+     },
+     {
+      "id": "S2",
       "title": "Survey Methodology: How SurveyMonkey Gets Its Data - SurveyMonkey",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdm11ZEUtU214b3BBVVdoSzJOMHdpdUNyN3luMHVSOU9sc1R5OTdXemxINGdQMmM5MlVCUm1VdWFzakU5NzdPTWVvcEVOcjMzcUcwT1ZZZVQ2bUpXQW4tcEx6bGdQWTlUUzVCaWpXelJLVTlFak04aXpLb3F1ZFpqZlBB?oc=5"
      },
      {
-      "id": "S2",
+      "id": "S3",
       "title": "SurveyMonkey programs: Run continuous feedback that moves your team forward - SurveyMonkey",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BVG1FWTRweUUyWDdsRTJDOG9tSUc4Ty0xQm9zdWhYRlJBeWFRS1NVdnFCbG9WdWZ6dnVVUjU4TTRsR1VaVko2NTlXSGVoN0hFVThhWDBIbVJQN2laVHJwYXFFdFhsbElHQVFJNF9R?oc=5"
      },
      {
-      "id": "S3",
+      "id": "S4",
       "title": "50 customer satisfaction survey questions to strengthen CSAT - SurveyMonkey",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZG5ldC1OeUpYTzNoa3hJM1FJQTRTd1ZiSHZJUloxemRoaXY5UFZvTDA5V0ZyaWpuaTI0d0RldWR1WEF6aVdSdHlMQUxKMzlUVTVtSmhGV2RQbC1RQmlMQ0N3UU5qUE1ndEtOcmRHVnhPR051b1N4c3lOYUUxaU1hdVlWQ0Jsa3JPU013WUJrbjdhOENGcWhF?oc=5"
      },
      {
-      "id": "S4",
+      "id": "S5",
       "title": "SurveyMonkey Research: Q1 2026 AI Sentiment Study - SurveyMonkey",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejVoM0dzbDdyRFA0QkxVZVRIYmZJVUtOYlFYTENoWDVDQmhvNGp2X3RPQ2ZBbkQ3NHhyS3JvUHZULWRya0REaUtDZjVsa3lnVlNyUy13QXdsZ2VwZ3dCTGRtcVRfQzlVVXI2ZnF1V3J4MlJBQ0ZONFJLWm9iX1N2UTk1SXZHaDQ?oc=5"
-     },
-     {
-      "id": "S5",
-      "title": "Tips For Increasing Survey Completion Rates - SurveyMonkey",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajhFODh5ci1HdEcwem1uVF9zRmZuMm0yeGNNQUNCR2Z5cXR4d2NGc2d1OHZmdnA3RmRkRXA4cVdsNTE5RHpzb2pRM0RycElaZFBLU052WllwdGQxb1VBaFBuRFF4dFJhTGtPZ1lzYWZMLXJxemQyLXF4RG50ckg2dDFlc3E5bjhqNGlEMENzd2RWQnVCZG5zREdjTnkwZw?oc=5"
      },
      {
       "id": "S6",
       "title": "Meet Today’s SurveyMonkey: AI-powered for a world where humans still matter - SurveyMonkey",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTEZLRFk2a3ZEYWt6NEhnd1pwVDgtOEZWalNPWTRoZDUzMFJZRnZGNlZoV1c3VVUtYjc4LVVOc3ZVRTdJdUhJLUF5M2QxMS1iVDFqbGtfckhFRl9zUjkwbkZxRTYzODRTYS1ycHkwdk1uNUtvRmRUTDlhc21YbTNZdWVRNUg?oc=5"
+     },
+     {
+      "id": "S7",
+      "title": "Why Survey Research And Survey Methodology Matter - SurveyMonkey",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWRCYUYzYVA0WVZDU1lRQzMycHE2ODhWOFlJRzg3RmZ5ZWtSUTJDaml2RzQyUGh2N21yLWlDZmVNYjU3aGZ6WDJXTFdFdFJITWxXVnJTTWJaOWNLS3FEZkFNYWxXZ3d3Z0hhSkd6LUFRT0dzRUhmSGVMS2Z5YkpNajlCc2l5cEg5dXRMMHdNZUNkakJIczFhakl1bzdiVlRtSWxJ?oc=5"
      }
     ],
     "matched_facts": [
@@ -245123,7 +245128,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -245159,15 +245164,21 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-12-03T03:44:30+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 49: rejected (The posting explicitly requires '3-5 years in product management', and while Shlok has strong engineering and operations background, he does not have product management experience matching this required duration.)"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
+   "updated_at": "2026-12-03T03:44:30+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": "The posting explicitly requires '3-5 years in product management', and while Shlok has strong engineering and operations background, he does not have product management experience matching this required duration."
   },
   {
    "id": "L1736",

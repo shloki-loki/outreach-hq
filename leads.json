@@ -321605,6 +321605,94 @@
    "created_at": "2026-12-02T08:48:15+05:30",
    "updated_at": "2026-12-02T08:49:30+05:30",
    "outcome_at": "2026-12-02T08:49:30+05:30"
+  },
+  {
+   "id": "L2346",
+   "legacy_id": null,
+   "key": "manual|river|procurement strategy|2026-12-02T08:50:37+05:30",
+   "type": "job",
+   "company": "River",
+   "company_domain": "",
+   "company_url": "",
+   "company_linkedin": "",
+   "company_note": "",
+   "title": "Procurement Strategy",
+   "tier": null,
+   "location": "",
+   "location_bucket": "",
+   "work_mode": "",
+   "source": "manual",
+   "source_id": "L2346",
+   "source_url": "",
+   "apply_url": "",
+   "sources": [
+    {
+     "source": "manual",
+     "url": "",
+     "seen": "2026-12-02"
+    }
+   ],
+   "posted_at": null,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "open": true,
+   "jd": "",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_text": "",
+   "stretch": false,
+   "pay": {},
+   "score": {
+    "rules": 0,
+    "research": null,
+    "total": 0,
+    "reasons": [
+     "added by Shlok"
+    ]
+   },
+   "research": {
+    "done": false,
+    "fit_notes": "",
+    "pay_notes": "",
+    "culture_notes": "",
+    "hook": "",
+    "hook_source": "",
+    "researched_at": null
+   },
+   "stage": "qualified",
+   "outcome": null,
+   "applied_at": "2026-12-02T08:50:37+05:30",
+   "apply": {
+    "status": "applied",
+    "notes": "",
+    "answers": {}
+   },
+   "first_contacted_at": null,
+   "replied_at": null,
+   "contacts": [],
+   "referrals": [],
+   "followup": {
+    "due": false,
+    "kind": null,
+    "since": null
+   },
+   "notes": [
+    {
+     "at": "2026-12-02T08:50:37+05:30",
+     "by": "shlok",
+     "text": "Got a refferal thourgh Deepan"
+    }
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-02T08:50:37+05:30",
+     "actor": "shlok",
+     "event": "applied",
+     "detail": "added by hand as applied"
+    }
+   ],
+   "created_at": "2026-12-02T08:50:37+05:30",
+   "updated_at": "2026-12-02T08:50:37+05:30"
   }
  ]
 }

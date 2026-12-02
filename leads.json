@@ -293104,7 +293104,7 @@
    "posted_at": "2026-11-25",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-27",
-   "open": true,
+   "open": false,
    "jd": "About Pocket Toons \n Pocket Entertainment, the parent company of Pocket FM, is building the future of episodic entertainment. Building on that momentum, Pocket Toons is now venturing into a new category of episodic entertainment powered by AI production. It's one of the most exciting and ambitious bets in the company right now, and we're looking for someone to help grow it from the front.\n Why this role is different \n You'll be figuring out how a brand-new, AI-produced content format gets made, tested, and scaled to millions of viewers. Every week you'll be solving problems nobody has solved before: what makes this new format addictive, how AI production can compress cycles from weeks to days, what \"product-market fit\" even looks like for something this new.\n If you're the kind of person who gets a genuine thrill from ambiguity, who can't stop poking at new AI tools to see what they can do, and who wants a shot at building something genuinely industry-first from the ground up — this is a once-in-a-career seat.\n What you'll own \n AI-first production — Partner daily with product, tech, and AI teams to push the boundaries of what AI can do in content creation — from scripting and visual generation to localization and personalization. Agentic AI experience is a big plus here; you'll be an early user (and shaper) of agentic workflows in production\n Market strategy — Decode what global audiences want from this brand-new format — pacing, hooks, binge patterns, content preferences — and turn that into a content and growth strategy nobody else has run yet. You will develop understanding of different geographies\n Team management — Hire, grow, and lead creative and ops teams to drive the business forward\n Growth & marketing — Design and execute acquisition and retention strategy across the right channels to build a real, loyal audience for your shows\n Program management — Keep a steady, reliable drumbeat of new episodes going live, on time, in a production pipeline that's still being invented as you run it\n Data-driven iteration — Dig into performance data constantly, and use it to inform what gets made next, in a tight loop with editorial and creative teams\n Process pioneering — Every process you build here is likely a first for the industry. Document what works, kill what doesn't, move fast\n Who you are \n Bachelor's degree from a Tier-1 institute\n 2+ years in a startup or similarly fast-paced, ambiguous environment\n Genuinely curious about AI — you experiment with new tools on your own time, not just at work. Experience with agentic AI workflows is a strong plus. We'd love to see a sample of your work during the process.\n High ownership, strong process instincts — a natural \"task master\" who brings order to ambiguity\n Sharp people skills; you can rally a room and manage stakeholders without breaking stride\n Comfortable making smart calls with incomplete information, in a category that's being defined in real time\n Genuinely excited by the idea of building something industry-first, not just running something that already works\nSeniority level Mid-Senior level | Employment type Full-time | Industries Entertainment Providers, Technology, Information and Media, and Business Consulting and Services",
    "exp_min": null,
    "exp_max": null,
@@ -293213,15 +293213,26 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-12-03T03:44:36+05:30",
+     "actor": "research-worker",
+     "event": "posting_closed",
+     "detail": "moved to the Bin: the posting says \"No longer accepting applications\""
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
+   "updated_at": "2026-12-03T03:44:36+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "bin": {
+    "at": "2026-12-03T03:44:36+05:30",
+    "reason": "the posting says \"No longer accepting applications\"",
+    "by": "research-worker"
+   }
   },
   {
    "id": "L2111",

@@ -20312,6 +20312,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 17 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2258",
+   "at": "2026-12-02T18:49:30+05:30",
+   "by": "follow-up/track",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "inbox scan failed: abort: socket error: [SYS] unknown error (_ssl.c:2406)",
+   "ref": ""
   }
  ]
 }

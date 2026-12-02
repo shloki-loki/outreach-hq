@@ -6,6 +6,10 @@
 # Same rules as v2: every listed address, queued already approved, sent through the normal sender (caps, window,
 # pauses, do-not-email list, one email per person in 60 days, bounce and reply tracking). People already emailed
 # with v1 or v2 are never emailed again by v3.
+# Three wordings (Shlok, 2026-12-02: "3 wordings, keep 60 a day"): every address gets one of them, always the same
+# one (campaign.pick_variant), so the same email is not sent hundreds of times from one Gmail account. Same facts,
+# resume attached, portfolio link in the sign-off (his call, 2026-12-02). Compare them with
+# `python3 -m outreach ab --by template,variant`.
 # OFF until Shlok approves this exact text in chat. Then set active = true here.
 
 id = "founder-v3"
@@ -15,8 +19,9 @@ source = "founder_reoutreach"
 approved_by = "pending Shlok's OK in chat (2026-12-02)"
 per_day = 60
 
+[[variants]]
+id = "a"
 subject = "strategy and ops at {company}"
-
 body = """Hi {first_name},
 
 I'm Shlok, an IIT Guwahati grad. I spent a year at Ola Electric in strategy and operations, working closely with the CEO and COO.
@@ -24,6 +29,34 @@ I'm Shlok, an IIT Guwahati grad. I spent a year at Ola Electric in strategy and 
 Most of it was planning work. I ran production planning for Rs 200 Cr of inventory and got working capital down 40% in under three months. I also built the algorithm we used to plan truck dispatches, and order-to-delivery went from 32 days to 14.
 
 I'm now looking for a founder's office or strategy role. Do you have anything like that at {company}, now or in the next few months? I've attached my resume.
+
+Shlok
+"""
+
+[[variants]]
+id = "b"
+subject = "founder's office at {company}"
+body = """Hi {first_name},
+
+At Ola Electric, a scooter used to take 32 days from order to delivery. I built the algorithm we used to plan truck dispatches, and that came down to 14.
+
+I'm Shlok, from IIT Guwahati. I spent a year there in strategy and operations, working with the CEO and COO, mostly on production planning for Rs 200 Cr of inventory.
+
+I'm looking for a founder's office or strategy role next. Is {company} hiring for anything like that? My resume is attached.
+
+Shlok
+"""
+
+[[variants]]
+id = "c"
+subject = "strategy role at {company}"
+body = """Hi {first_name},
+
+I'm looking for a strategy or founder's office role and wanted to ask if {company} has one open or coming up.
+
+Some context: I did my B.Tech at IIT Guwahati, then spent a year in strategy and operations at Ola Electric, where I worked with the CEO and COO. I owned production planning over Rs 200 Cr of inventory and cut working capital by 40% in two and a half months. I also set up SAP MRP from scratch as the raw material manager.
+
+My resume's attached if it's useful. Would a short call make sense?
 
 Shlok
 """

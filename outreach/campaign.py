@@ -12,6 +12,7 @@ template's `per_day` each day, so a stop takes effect within a day at most (`cam
 
 from __future__ import annotations
 
+import hashlib
 import re
 import tomllib
 from typing import Any
@@ -49,17 +50,30 @@ def role_name(raw: str) -> str:
     return role if len(role) <= 70 else ""
 
 
-def render(template: dict, contact: dict, lead: dict, kind: str = "") -> tuple[str, str]:
+def pick_variant(template: dict, address: str) -> dict | None:
+    """Shlok, 2026-12-02: rotate several wordings of one template so hundreds of identical emails do not go out from
+    one Gmail account. Each address always gets the same wording (a stable hash), and the wordings spread evenly."""
+    variants = template.get("variants") or []
+    if not variants:
+        return None
+    digest = hashlib.sha256((address or "").strip().lower().encode()).hexdigest()
+    return variants[int(digest, 16) % len(variants)]
+
+
+def render(template: dict, contact: dict, lead: dict, kind: str = "", variant: dict | None = None) -> tuple[str, str]:
+    if variant is None and not kind and "body" not in template and template.get("variants"):
+        variant = template["variants"][0]
+    source = variant or template
     fields = {"first_name": contact.get("greet") or first_name(contact.get("name", "")), "company": company_name(lead.get("company", "")),
               "role": role_name(lead.get("title", ""))}
     if not fields["first_name"] and template.get("audience") == "jobs":
         fields["first_name"] = "there"     # a hiring inbox such as careers@ has no person's name
     if not fields["first_name"] or not fields["company"]:
         raise ValueError("missing first name or company")
-    if "{role}" in template.get("subject", "") + template.get("body", "") and not fields["role"]:
+    if "{role}" in source.get("subject", "") + source.get("body", "") and not fields["role"]:
         raise ValueError("role title missing or too long to quote")
-    body = template[f"body_{kind}"] if kind else template["body"]
-    return template.get("subject", "").format(**fields), body.format(**fields)
+    body = template[f"body_{kind}"] if kind else source["body"]
+    return source.get("subject", "").format(**fields), body.format(**fields)
 
 
 def check(subject: str, body: str, first: str, company: str) -> list[str]:
@@ -194,8 +208,9 @@ def queue(template_id: str, limit: int | None = None, dry_run: bool = False) -> 
         for lead, contact in eligible:
             if len(queued) >= room:
                 break
+            variant = pick_variant(template, contact.get("email", ""))
             try:
-                subject, body = render(template, contact, lead)
+                subject, body = render(template, contact, lead, variant=variant)
             except ValueError as exc:
                 refused.append(f"{lead['id']}/{contact.get('id')}: {exc}")
                 continue
@@ -210,7 +225,7 @@ def queue(template_id: str, limit: int | None = None, dry_run: bool = False) -> 
                 "subject": subject, "body": body.rstrip() + "\n", "status": "approved",
                 "email_status": contact.get("email_status"), "speculative": lead.get("type") == "company",
                 "hook": "", "hook_source": "", "play": "template", "promise": "", "playbook": f"template:{template_id}",
-                "template": template_id, "attach_resume": False,
+                "template": template_id, "variant": variant["id"] if variant else None, "attach_resume": False,
                 "created_at": stamp, "created_by": "campaign", "approved_at": stamp,
                 "approved_by": f"template {template_id} ({template.get('approved_by', '')})",
                 "sending_at": None, "sent_at": None, "message_id": None, "thread_parent": None, "error": None,

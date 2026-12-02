@@ -543,7 +543,7 @@ def main(argv: list[str] | None = None) -> None:
     sub.add_parser("metrics", help="store today's numbers").set_defaults(func=lambda a: out(metrics.snapshot()))
     sub.add_parser("status", help="numbers, last runs and open issues").set_defaults(func=cmd_status)
     p = sub.add_parser("ab", help="reply rates of first emails by email version and play (A/B testing)")
-    p.add_argument("--by", default="version,play", help="comma list of: version, play, attachment, playbook")
+    p.add_argument("--by", default="version,play", help="comma list of: version, play, attachment, playbook, template, variant")
     p.set_defaults(func=cmd_ab)
     sub.add_parser("doctor", help="check setup").set_defaults(func=cmd_doctor)
     sub.add_parser("mail-test", help="send a test email to yourself").set_defaults(func=lambda a: print(send.test_email()))

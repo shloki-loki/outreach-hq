@@ -320398,9 +320398,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 47 -> 56"
+    },
+    {
+     "at": "2026-12-03T04:03:37+05:30",
+     "actor": "people-finder",
+     "event": "people",
+     "detail": "0 people found on LinkedIn"
     }
    ],
-   "updated_at": "2026-12-01T08:37:07+05:30",
+   "updated_at": "2026-12-03T04:03:37+05:30",
    "reject_reason": null,
    "resume": {
     "made_at": "2026-12-01T08:37:03+05:30",
@@ -320445,7 +320451,8 @@
     "state": "live",
     "why": ""
    },
-   "verified_at": "2026-12-03T03:03:02+05:30"
+   "verified_at": "2026-12-03T03:03:02+05:30",
+   "people_searched_at": "2026-12-03T04:03:37+05:30"
   },
   {
    "id": "L2315",

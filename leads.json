@@ -79806,9 +79806,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to John Tench"
+    },
+    {
+     "at": "2026-12-02T08:25:21+05:30",
+     "actor": "follow-up",
+     "event": "auto_reply",
+     "detail": "johntench@wysa.io: Out of Office Re: Strategy and Ops role | Shlok Agrawal"
     }
    ],
-   "updated_at": "2026-12-02T08:05:40+05:30",
+   "updated_at": "2026-12-02T08:25:21+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

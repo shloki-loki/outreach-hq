@@ -52523,9 +52523,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Adarsh Kumar: adarsh.kumar@kaleidofin.com (verified, 90)"
+    },
+    {
+     "at": "2026-12-02T10:48:07+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Adarsh Kumar awaiting approval"
     }
    ],
-   "updated_at": "2026-12-02T10:43:56+05:30",
+   "updated_at": "2026-12-02T10:48:07+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",

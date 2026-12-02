@@ -218589,15 +218589,15 @@
    "key": "alilahotels|events planning manager|india",
    "type": "job",
    "company": "Alila Hotels",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "hyatt.com",
+   "company_url": "https://www.hyatt.com",
    "company_linkedin": "https://www.linkedin.com/company/alila-hotels-&amp;-resorts",
    "company_note": "",
    "title": "Events Planning Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Salcette, Goa, India",
    "location_bucket": "india",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4475326669",
    "source_url": "https://in.linkedin.com/jobs/view/events-planning-manager-at-alila-hotels-4475326669",
@@ -218628,8 +218628,8 @@
    },
    "score": {
     "rules": 51,
-    "research": null,
-    "total": 51,
+    "research": 15,
+    "total": 29,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "India, outside Bengaluru (+8)",
@@ -218639,15 +218639,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Events Planning Manager at Alila Hotels, asks 3-4 years in hospitality; your supply chain and operations work does not map to hotel events.",
+    "fit_notes": "The posting asks for 'Minimum 3–4 years of work experience as Events Sales/Planning Executive' and 'Ideally holds a university degree or diploma in Hospitality or Tourism Management.' Shlok has an Electrical Engineering degree and experience in supply chain, S&OP, and inventory at Ola Electric. The core of this job is hospitality events planning, which is a different profession.",
+    "pay_notes": "Pay not stated in the posting.",
+    "culture_notes": "Alila Diwa Goa operating under Hyatt International standards; no specific employee reviews or culture data found in the search results.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T03:42:51+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -218671,14 +218678,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 51"
+    },
+    {
+     "at": "2026-12-03T03:42:51+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 29: rejected (The core of the job is events planning in the hospitality industry, which is a completely different profession from Shlok's generalist strategy, operations, and product background.)"
     }
    ],
-   "updated_at": "2026-11-15T23:35:42+05:30",
+   "updated_at": "2026-12-03T03:42:51+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The core of the job is events planning in the hospitality industry, which is a completely different profession from Shlok's generalist strategy, operations, and product background."
   },
   {
    "id": "L1530",

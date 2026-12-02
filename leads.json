@@ -3682,7 +3682,7 @@
     "researched_at": null
    },
    "stage": "new",
-   "outcome": null,
+   "outcome": "closed",
    "applied_at": null,
    "apply": {
     "status": "not_started",
@@ -3819,9 +3819,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Kanika Dang"
+    },
+    {
+     "at": "2026-12-02T08:50:01+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "closed"
     }
    ],
-   "updated_at": "2026-11-24T18:27:39+05:30",
+   "updated_at": "2026-12-02T08:50:01+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -3831,7 +3837,8 @@
     "at": "2026-11-23T18:09:15+05:30",
     "result": "unlist",
     "reason": "posting could not be opened (a LinkedIn post needs a signed-in look)"
-   }
+   },
+   "outcome_at": "2026-12-02T08:50:01+05:30"
   },
   {
    "id": "L0023",

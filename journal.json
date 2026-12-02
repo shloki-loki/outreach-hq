@@ -20357,6 +20357,15 @@
    "title": "Diagnosis: Inbox scan failed",
    "detail": "Cause for the 2 Dec failures: the Mac was on battery and asleep. pmset shows dark wakes of a few seconds at 18:49:13-18:49:32, 19:20:47-19:20:49 and wake/sleep around 20:22, matching the failures at 18:49, 19:20 and 20:22; the 14:33 timeout came 30 seconds after a lid wake that followed a run suspended in sleep. The 18:49 traceback in outreach-hq-sender.log is a socket EOF during IMAP FETCH, then a second error from logout. No successful follow-up/track after 15:45 as of 20:30. Clears when the Mac stays awake; keep it plugged in and open, or let GitHub run tracking (see I0005). Code fix worth making: retry the scan once and ignore errors from IMAP logout.",
    "ref": "I0106"
+  },
+  {
+   "id": "J2263",
+   "at": "2026-12-02T20:31:06+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: GitHub scheduled workflows run hours late or are dropped",
+   "detail": "Still happening on 2 Dec: as of 20:24 IST, Track and send had no scheduled run since 03:29 IST (hourly slots 08:20-19:20 missed) and Lead scout none since 23:35 IST on 1 Dec (07:10, 12:10, 17:10 missed), so lead-scout/scrape is about 20 hours old against an 8 hour limit. All runs that did happen succeeded. Options for Shlok: let the Mac trigger 'gh workflow run cycle.yml' and 'scout.yml' at fixed times, or a free external cron calling workflow_dispatch.",
+   "ref": "I0005"
   }
  ]
 }

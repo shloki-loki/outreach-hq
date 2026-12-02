@@ -19988,6 +19988,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 32 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2222",
+   "at": "2026-12-02T08:21:19+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "ref": ""
   }
  ]
 }

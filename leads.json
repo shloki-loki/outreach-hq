@@ -243932,7 +243932,13 @@
     "kind": null,
     "since": null
    },
-   "notes": [],
+   "notes": [
+    {
+     "at": "2026-12-02T10:52:03+05:30",
+     "by": "send-track",
+     "text": "Not drafted 2 Dec: only catch-all addresses after recheck and score under 80. Needs a verified or published address."
+    }
+   ],
    "timeline": [
     {
      "at": "2026-11-19T01:14:59+05:30",
@@ -244019,7 +244025,7 @@
      "detail": "Ashwin Srinivasan: ashwin.srinivasan@moengage.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-02T10:42:39+05:30",
+   "updated_at": "2026-12-02T10:52:03+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

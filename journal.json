@@ -20438,6 +20438,15 @@
    "title": "Checks on 2 Dec evening: workflows, website, data branch, failed sends, bounces",
    "detail": "Checked about 20:23-20:45 IST. GitHub: last 15 scheduled runs all success, none failed; scheduled slots missing today (I0005). Website login page answered 200. Data branch: last 40 commits are runs, drafts, lead edits, metrics and issues; no repair commit, no same-second interleaving, no large deletion; local matched origin. Messages: none sending, none approved and waiting, 2 failed (M1438 paras@leafstudios.in, M1448 ratan@parksmart.in, interrupted 30 Nov). A failed message blocks the auto follow-up to that address, so Retry will not collide with a template copy in the queue. 55 drafts: 11 cold (M1607-M1612, M1731-M1735) and 44 follow-ups. Sent today 70, all followup-v1; failed 0. Total bounces 56, unchanged since the 1 Dec review; inbox not scanned successfully after 15:45. gh briefly could not reach api.github.com at 20:29 and worked on retry.",
    "ref": ""
+  },
+  {
+   "id": "J2272",
+   "at": "2026-12-02T20:31:54+05:30",
+   "by": "supervisor",
+   "kind": "note",
+   "title": "Drafts to skip on Approvals, and two interviews marked today",
+   "detail": "M0681 (Happi Planet), M0682 (Delhivery) and M0867 (Smylo) are 6-7 day old follow-ups on leads that already show a reply: skip. M1014 (GoComet) is a second follow-up while settings allow only one: skip. M1645 writes to dhananjay@truestate.in under the Podeum lead, whose three podeum.live addresses bounced; likely the wrong company: skip and mark Podeum not interested. You marked two leads as interview at 08:47-08:49: AiSteth (L0090) and Cashfree (L2345). Correction to the 1 Dec doubt: records show M0918, M0919 and M0921 as sent on 28 Nov and they got follow-ups today; I did not check Gmail Sent.",
+   "ref": ""
   }
  ]
 }

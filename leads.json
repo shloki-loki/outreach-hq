@@ -9063,7 +9063,7 @@
     "headline": "Chief of Staff to a Head of Manufacturing in Chennai via a recruiter; closest match to your Ola plant-planning work, but likely wants more years."
    },
    "stage": "new",
-   "outcome": null,
+   "outcome": "closed",
    "applied_at": null,
    "apply": {
     "status": "not_started",
@@ -9202,9 +9202,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Rajalakshmi Subramanian"
+    },
+    {
+     "at": "2026-12-02T08:49:39+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "closed"
     }
    ],
-   "updated_at": "2026-11-27T16:49:25+05:30",
+   "updated_at": "2026-12-02T08:49:39+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -9214,7 +9220,8 @@
     "at": "2026-11-23T18:09:15+05:30",
     "result": "unlist",
     "reason": "posting could not be opened (a LinkedIn post needs a signed-in look)"
-   }
+   },
+   "outcome_at": "2026-12-02T08:49:39+05:30"
   },
   {
    "id": "L0058",

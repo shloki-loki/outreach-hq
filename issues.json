@@ -1757,12 +1757,12 @@
    "severity": "warn",
    "title": "could not tailor the resume for L1926",
    "detail": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-30T15:10:19+05:30",
    "last_seen": "2026-11-30T15:10:19+05:30",
    "count": 1,
-   "remedy": "Cause: Gemini HTTP 503 (model overloaded) for one resume at 15:10 on 30 Nov; 13 other resumes tailored fine. The run is marked failed for one transient error. Remedy: re-run resume-tailor for L1926 later; the failed-for-one rule is the same one noted in I0041.",
-   "resolved_at": null
+   "remedy": "Verified 2 Dec: L1926 has a tailored resume made 1 Dec 08:37 (score 68 from 59) and data/resumes/L1926.pdf exists.",
+   "resolved_at": "2026-12-02T20:31:40+05:30"
   },
   {
    "id": "I0127",

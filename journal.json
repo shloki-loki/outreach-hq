@@ -20420,6 +20420,15 @@
    "title": "Diagnosis: Writer drafted nothing 1 Dec: Gemini free quota used up",
    "detail": "Repeated on 2 Dec: writer drafted 0 at 05:05 because all four Gemini writer models had used their 20 free requests; research-worker and resume-tailor run first and share them. Follow-ups and cold drafts came from the Claude sessions instead. Options: give writer models their own turn before resume tailoring, or accept that Claude drafts.",
    "ref": "I0131"
+  },
+  {
+   "id": "J2270",
+   "at": "2026-12-02T20:31:40+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: could not tailor the resume for L1926",
+   "detail": "Verified 2 Dec: L1926 has a tailored resume made 1 Dec 08:37 (score 68 from 59) and data/resumes/L1926.pdf exists.",
+   "ref": "I0126"
   }
  ]
 }

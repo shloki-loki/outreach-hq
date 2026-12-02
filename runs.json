@@ -1,43 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T20:55:20+05:30",
-   "agent": "research-worker",
-   "ok": true,
-   "summary": "6 researched (2 qualified, 4 rejected), 1 closed postings binned, 2 left for a person, 1 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
-   "stats": {
-    "researched": 6,
-    "qualified": 2,
-    "rejected": 4,
-    "binned": 1,
-    "left_for_a_person": 2,
-    "errors": 1,
-    "models": {
-     "research": [
-      "gemini-2.5-flash",
-      "gemini-3.8-flash"
-     ],
-     "judge": [
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "gemini-3.5-flash-lite",
-      "groq:openai/gpt-oss-120b"
-     ],
-     "reader": [
-      "gemini-3.5-flash-lite",
-      "gemini-3.1-flash-lite",
-      "gemini-3.8-flash",
-      "gemini-3.7-flash",
-      "gemini-3.6-flash",
-      "gemini-3.5-flash",
-      "groq:openai/gpt-oss-120b"
-     ]
-    }
-   }
-  },
-  {
    "at": "2026-11-29T21:00:08+05:30",
    "agent": "resume-tailor",
    "ok": true,
@@ -3598,6 +3561,19 @@
   },
   {
    "at": "2026-12-02T14:45:20+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 17 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 17
+   }
+  },
+  {
+   "at": "2026-12-02T15:11:58+05:30",
    "agent": "follow-up/track",
    "ok": true,
    "summary": "0 replies, 0 bounces, 17 follow-ups due",

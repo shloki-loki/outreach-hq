@@ -311628,7 +311628,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "remote",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4487053498",
    "source_url": "https://in.linkedin.com/jobs/view/product-manager-ii-at-spotnana-4487053498",
@@ -311659,8 +311659,8 @@
    },
    "score": {
     "rules": 59,
-    "research": 45,
-    "total": 51,
+    "research": 75,
+    "total": 69,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -311670,30 +311670,30 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "Product Manager II at Spotnana, asks 2+ years of product management experience; your background is in operations and strategy.",
-    "fit_notes": "The posting asks for '2+ years of experience in product management, preferably in a SaaS or technology product environment within the travel industry' and a 'Bachelor's degree in Computer Science, Engineering or a related field'. Shlok has about 1.3 years of experience and his background is in S&OP, inventory, and supply chain operations at Ola Electric rather than traditional product management (though he has a technical product intern background at InsuranceDekho [idekho]). Furthermore, the pay is not stated and the 2+ years requirement slightly exceeds his current tenure.",
-    "pay_notes": "Pay is not stated in the posting, and no pay evidence was found in the search results.",
-    "culture_notes": "No ratings or culture flags found in the search results.",
-    "hook": "Spotnana recently acquired TROOP to fold meetings and events into corporate travel.",
-    "hook_source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEcyOTdGVG5jU3g5RWpDLXZDdHVENldrMWcyMzBDUzdBdWRRSGxCVnZMeHgweGRxa1VXREpWaUxiYnRBQkpHSFFkUGhHQ2wtU0xXMDVLSkN3a1RzZlQ1QkFvaEM4YUJJSEMwVGNyRVpIeEtPQU9zWVNtZFZWMTF4Ym1tRm1MdUtCVkdqcXNDTWIyU3dQbkVCaEVRRXd3aDJqN001WXhn?oc=5",
-    "researched_at": "2026-11-28T03:12:55+05:30",
+    "done": true,
+    "headline": "Product Manager II at Spotnana, asks 2+ yrs; your technical background and API work maps to it.",
+    "fit_notes": "The posting asks for '2+ years of experience in product management, preferably in a SaaS or technology product environment within the travel industry', 'Technical background, with understanding or hands-on experience in software development and web technologies', and a 'Bachelor's degree in Computer Science, Engineering or a related field'. Shlok has a B.Tech in Electrical and Electronics Engineering [IIT Guwahati grad] and technical experience building a Flask REST API with a Chrome extension [idekho], along with strong coding and analytical skills. No MBA or consulting background is required.",
+    "pay_notes": "Pay is not stated in the posting, and no specific salary figures were found in the evidence for Spotnana.",
+    "culture_notes": "Spotnana provides a Travel-as-a-Service platform with notable enterprise integrations (such as Marriott and Singapore Airlines) [S1, S4, S7]. Formal ratings with review counts were not found in the evidence.",
+    "hook": "Spotnana's modern architecture and direct NDC integrations with airlines are transforming infrastructure in the travel industry.",
+    "hook_source": "https://www.spotnana.com",
+    "researched_at": "2026-12-03T03:44:49+05:30",
     "by": "research-worker",
     "sources": [
      {
       "id": "S1",
+      "title": "Spotnana website",
+      "url": "https://www.spotnana.com"
+     },
+     {
+      "id": "S2",
       "title": "Spotnana buys TROOP to fold meetings and events into corporate travel - Dealroom",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEcyOTdGVG5jU3g5RWpDLXZDdHVENldrMWcyMzBDUzdBdWRRSGxCVnZMeHgweGRxa1VXREpWaUxiYnRBQkpHSFFkUGhHQ2wtU0xXMDVLSkN3a1RzZlQ1QkFvaEM4YUJJSEMwVGNyRVpIeEtPQU9zWVNtZFZWMTF4Ym1tRm1MdUtCVkdqcXNDTWIyU3dQbkVCaEVRRXd3aDJqN001WXhn?oc=5"
      },
      {
-      "id": "S2",
+      "id": "S3",
       "title": "Spotnana acquires meetings platform Troop - Business Travel News Europe",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYng4NmhsZGY1RmctYnBvM0FPTTRhVjdlaUhxbG1FdlFtdmwtY1RsM1F2Z0d2eWd4Sk1QNTk4UzdINXVpRGhTU3ZQSmY1RVloaWdkUVpIMEpwRHNWUDJGbXNBRmxEVk5OSzRYeEM2Z3JxbHFvczZPcjJnZlJ0V2Z3cURYMk1NbnZGTW1SX055QWhtVWt1LVE?oc=5"
-     },
-     {
-      "id": "S3",
-      "title": "What Happens After the Booking? Spotnana's CEO Has a Number - Skift",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR1NlWVJRZ0JQM1g5T1NPdzRFTzFVTEMwOEhzUG1maFBKWTFjc1ZPYmtuYmcyWWZ4VFgtcGN6NjIybTlxUXNMYmhxN1RXZ0FQd0FDY0Jrc1FacU9zZjJpNGcycXg3SHZIa0pWMFphVHE3SkprY2VOS0R3YURNc1cwUk5WSC1iem4tVWJPaGljRVVyR0l2ZlA1Sg?oc=5"
      },
      {
       "id": "S4",
@@ -311702,13 +311702,18 @@
      },
      {
       "id": "S5",
-      "title": "Spotnana’s multi-agent AI. OTAs’ growth story. Mindtrip tackles AI answers. - Web In Travel",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLUlwWHhQSk5JczRzQUs2ZE80dmI2N1M4NlBVX2RlNzdTVUdkdlhGcVZyWlpJTXpmRTA4bENrbUpuMlk1MGZkOHdwcVhvd0FfaUQ4M05xSHZOWnlwSUpqcnQycGR4YnpudGVLUnFfcm1DZEV1VkFhOXBJVG4tTEtnVi1ScjJuclJYc3hEZ1FhNXhkWUQ4QUlPbkl6YjVWd1o4?oc=5"
+      "title": "What Happens After the Booking? Spotnana's CEO Has a Number - Skift",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR1NlWVJRZ0JQM1g5T1NPdzRFTzFVTEMwOEhzUG1maFBKWTFjc1ZPYmtuYmcyWWZ4VFgtcGN6NjIybTlxUXNMYmhxN1RXZ0FQd0FDY0Jrc1FacU9zZjJpNGcycXg3SHZIa0pWMFphVHE3SkprY2VOS0R3YURNc1cwUk5WSC1iem4tVWJPaGljRVVyR0l2ZlA1Sg?oc=5"
      },
      {
       "id": "S6",
-      "title": "PhocusWire's travel tech news briefs: American Airlines, Spotnana, Hostaway and more... - PhocusWire",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGN1VWSGtqN1Z0Z3p6ZTgxajJQcmNJQnQ0ZlpFSzhvc1NLN3pQVXhmOGJRaTMtM3EzRXBJNXBKdllGWTE2OGFxM2ZTVURqMENpQTc3bE1yQkFfUGI3Vjg4N2oyeDloUEpBR2J6aEJ5Z3g?oc=5"
+      "title": "Marriott, Spotnana unveil CRS integration - PhocusWire",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQemtNTFVzdTlaeG1uc0c3Yzhac3lIdm1uRkhNcGd1bDNHVjRuRGxoWDBVejR4a0tsSVgzcGJjRGtGLTd4U1BFcnFHVDJFYVFmNHJsSFUtc0QtVm9wOUV3ODdLTHFBdUpGVnRvNDVUVTRVcEN5Sk1MVlNMRDgtbExqUUdDVFJ5Qy1PNXdOcDVR?oc=5"
+     },
+     {
+      "id": "S7",
+      "title": "Google buys Spirit Airlines' data. KLIA amps security. Spotnana x Singapore Airlines. Atlas' open-source flight booking. - Web In Travel",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY1c5NW9KQTNnSFQxSzlfMk5jdlhJeTJHb282LXdtaWc2NXUyRlhub19ueWpwbUMzWURvdzdxLTFmZWVTakFLSGJKMFdPeTJRMGpXX0VaOUM2RzNrWWx3TFhxcEVUaVpsZWtPWlgxTU9QWWpRakN2Y2lXRzByUy05dDVyODU2UTBPbmJaODhhOHgwdUF4bUFFUVlrMlA5aGpOZkNwRGRZenBiNVg4cXo0N2szOTZRMGUxRDl4NnhnNmVqUXZuYnNiLTU0cVhtMVVSRi1yZTdYWUFZSTQ?oc=5"
      }
     ],
     "matched_facts": [
@@ -311718,7 +311723,7 @@
     "model": "gemini-3.8-flash",
     "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -311754,9 +311759,15 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-12-03T03:44:49+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 69: qualified"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
+   "updated_at": "2026-12-03T03:44:49+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",

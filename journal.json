@@ -20501,6 +20501,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 17 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2279",
+   "at": "2026-12-02T21:21:36+05:30",
+   "by": "claude",
+   "kind": "note",
+   "title": "Spam check: test cold email to loki@surviveconquer.com; bounce review",
+   "detail": "At Shlok's request, sent one test from 111shlokagrawal@gmail.com (Gmail API, not the pipeline, no data change): the founder-v3 text with the portfolio sign-off and the base resume attached, subject marked [TEST]. Shlok to check if it landed in Inbox, Promotions or Spam. Bounce review of the last 25 days: about 50 failure notices, mostly addresses that do not exist. 6 were blocks: 4 Microsoft 365 '550 5.4.1 Access denied' (swishclub.in, roposo.com, aurascape.ai, muvin.in; recipient-side filtering, often a sign of address-list or reputation filtering), 1 Zoho policy (drivio.in), 1 Google Workspace admin policy (sea6energy.com), 1 inbox full (vcard.ai). None says Gmail itself flagged the sender. Bounce reasons are not saved in messages.json.",
+   "ref": "Gmail 1a237742038abb87"
   }
  ]
 }

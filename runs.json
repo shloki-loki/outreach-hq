@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T18:45:22+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T19:05:16+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3592,6 +3582,19 @@
   },
   {
    "at": "2026-12-02T10:25:23+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 32 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 32
+   }
+  },
+  {
+   "at": "2026-12-02T10:45:26+05:30",
    "agent": "follow-up/track",
    "ok": true,
    "summary": "0 replies, 0 bounces, 32 follow-ups due",

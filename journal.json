@@ -20366,6 +20366,15 @@
    "title": "Diagnosis: GitHub scheduled workflows run hours late or are dropped",
    "detail": "Still happening on 2 Dec: as of 20:24 IST, Track and send had no scheduled run since 03:29 IST (hourly slots 08:20-19:20 missed) and Lead scout none since 23:35 IST on 1 Dec (07:10, 12:10, 17:10 missed), so lead-scout/scrape is about 20 hours old against an 8 hour limit. All runs that did happen succeeded. Options for Shlok: let the Mac trigger 'gh workflow run cycle.yml' and 'scout.yml' at fixed times, or a free external cron calling workflow_dispatch.",
    "ref": "I0005"
+  },
+  {
+   "id": "J2264",
+   "at": "2026-12-02T20:31:10+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: lead list crashes: L2345/L2346 have empty pay",
+   "detail": "Cause found: the website's add-a-job action (web/app/actions.js line 228, addManualJob) saves pay as {}, and cli.py line 58 reads lead['pay']['fit']. Still crashing at 20:2x on 2 Dec (L2345 Cashfree, L2346 River). Fix: use lead.get('pay', {}).get('fit', '') in cli.py and have the website write a full pay object; needs a branch and pull request.",
+   "ref": "I0133"
   }
  ]
 }

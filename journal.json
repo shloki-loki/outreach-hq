@@ -20528,6 +20528,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 17 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2282",
+   "at": "2026-12-02T21:46:33+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "Sending paused (PR #32 merged); founder email in three wordings (PR #33)",
+   "detail": "Shlok, 2 Dec evening: keep sending paused, change the content. PR #32 merged 21:45 IST: every template is off on main, so nothing goes out without his click. The Mac runs its own checkout (today's sends came from it) and keeps the old followup-v1 on until that folder is pulled; a check at 07:40 IST on 3 Dec pulls back anything it queues overnight. Spam test to loki@surviveconquer.com: SPF, DKIM and DMARC pass, so content and volume are the issue. His calls: keep the resume attached and the portfolio link, three wordings at 60 a day. PR #33: founder-v3 wordings a/b/c, one per address (stable), stored as message.variant; ab --by template,variant compares them. Still off until he approves the text. 150 tests pass.",
+   "ref": "PR #33"
   }
  ]
 }

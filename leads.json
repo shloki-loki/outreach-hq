@@ -114918,9 +114918,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114989,9 +114990,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Rajat Agrawal awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:43:59+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -115435,9 +115442,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -115506,9 +115514,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Neeraj Kumar awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:11+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -115927,9 +115941,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -115998,9 +116013,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Namita Goel awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:23+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -116432,9 +116453,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116491,9 +116513,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Rohit Patel awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:34+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -116757,9 +116785,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C4",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116828,9 +116857,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Anand Budni awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:47+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -116937,9 +116972,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116984,9 +117020,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Smriti Tomar awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:53+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -117093,9 +117135,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117140,9 +117183,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Krishnan Vishwanathan awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:44:58+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -117380,9 +117429,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T11:45:30+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117427,9 +117477,15 @@
      "actor": "follow-up",
      "event": "drafted",
      "detail": "followup1 email to Deepak Sharma awaiting approval"
+    },
+    {
+     "at": "2026-12-02T11:45:30+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T11:45:12+05:30",
+   "updated_at": "2026-12-02T11:45:30+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

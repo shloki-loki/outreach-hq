@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T00:05:20+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 40 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 40
-   }
-  },
-  {
    "at": "2026-11-30T00:05:38+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3587,6 +3574,31 @@
       "gemini-3.5-flash-lite",
       "groq:openai/gpt-oss-120b"
      ]
+    }
+   }
+  },
+  {
+   "at": "2026-12-03T05:13:07+05:30",
+   "agent": "lead-scout/scrape",
+   "ok": true,
+   "summary": "7224 jobs read, 422 passed rules, 162 new leads",
+   "stats": {
+    "fetched": 7224,
+    "passed_rules": 422,
+    "new": 162,
+    "updated": 238,
+    "closed": 0,
+    "by_source": {
+     "alerts": 44,
+     "greenhouse": 3694,
+     "lever": 117,
+     "ashby": 2008,
+     "linkedin": 788,
+     "instahyre": 297,
+     "yc": 126,
+     "naukri": 109,
+     "wellfound": 2,
+     "hiringcafe": 56
     }
    }
   }

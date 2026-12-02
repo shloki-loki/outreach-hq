@@ -313353,9 +313353,21 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Vijay Kumar: vijay@credresolve.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-02T10:45:44+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Balaji Koustubha: balaji@credresolve.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-02T10:45:44+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Vijay Kumar: vijay@credresolve.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-11-29T09:29:02+05:30",
+   "updated_at": "2026-12-02T10:45:44+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:36:30+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",

@@ -12561,7 +12561,13 @@
     "kind": null,
     "since": null
    },
-   "notes": [],
+   "notes": [
+    {
+     "at": "2026-12-02T10:52:19+05:30",
+     "by": "send-track",
+     "text": "Not drafted 2 Dec: only catch-all addresses after recheck and score under 80. Needs a verified or published address."
+    }
+   ],
    "timeline": [
     {
      "at": "2026-11-12T21:02:04+05:30",
@@ -12666,7 +12672,7 @@
      "detail": "Jeevesh Jain: jeevesh.jain@composio.dev (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-02T10:44:25+05:30",
+   "updated_at": "2026-12-02T10:52:19+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "live",

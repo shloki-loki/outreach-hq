@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T19:05:24+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "sent 0, failed 0. daily cap of 60 speculative notes reached",
-   "stats": {
-    "sent": 0,
-    "failed": 0
-   }
-  },
-  {
    "at": "2026-11-29T19:25:25+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3599,6 +3589,19 @@
    "ok": true,
    "summary": "5 emails drafted (M1731-M1735: MakeMyTrip, Meesho Catalog, Kaleidofin, Revolut, Branch), 0 referral notes (no connections matched), 0 application kits (Turing and Leap postings closed, YC forms need login, rest LinkedIn/Instahyre/Naukri); 12 leads not drafted (catch-all/guess address, verifier quota gone, or same contact as a waiting draft). MakeMyTrip, Branch and Kaleidofin postings could not be re-checked live (429/403).",
    "stats": {}
+  },
+  {
+   "at": "2026-12-02T11:05:21+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 32 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 32
+   }
   }
  ]
 }

@@ -201857,15 +201857,15 @@
    "key": "amazon|business analyst ii ww fba fba analytics|bengaluru",
    "type": "job",
    "company": "Amazon",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "amazon.com",
+   "company_url": "https://www.amazon.com",
    "company_linkedin": "https://www.linkedin.com/company/amazon",
    "company_note": "",
    "title": "Business Analyst II, WW FBA, FBA Analytics",
    "tier": "3 - APM / Analyst",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4455900602",
    "source_url": "https://in.linkedin.com/jobs/view/business-analyst-ii-ww-fba-fba-analytics-at-amazon-4455900602",
@@ -201886,7 +201886,7 @@
    "first_seen": "2026-11-15",
    "last_seen": "2026-11-24",
    "open": true,
-   "jd": "Description\n At Amazon, we're working to be the most customer-centric company on earth. To get there, we need exceptionally talented, bright, and driven people. Over 2 million Sellers in 10 countries ship billions of products for sale on the Amazon Marketplace. To meet our sellers’ needs, we are constantly innovating and building on new ideas. Fulfillment by Amazon (FBA) Inbound analytics and data science team partners with product team to optimize inbound supply chain by influencing right tradeoffs among cost, speed and network capacity utilization.\nFBA Product Analytics team is looking for an individual with excellent analysis and statistical skills, deep knowledge of business intelligence solutions, and the ability to work with product development, and business teams. The successful candidate will have passion for data and analytics, be a self-starter comfortable with ambiguity, with strong attention to detail.\nKey job responsibilities\nDevelop business metrics and analysis to inform product strategy and influence key strategic initiatives.\nDevelop clear communications for recommended actions.\nEstablish self-service automated reporting processes for tracking and diving deep into the data.\nPartner with data engineers to establish new data pipelines and document logic for business metrics.\nUse machine learning and statistical techniques to infer impact of product and policy decisions on business outcomes.\nA day in the life\nAs a Business Analyst, you will help develop an analytic solution to drive deep dives, provide insights into the health and state of the Operations and measure business impact. You will transform data into actionable business information, and will make it readily accessible to stakeholders worldwide. You will own the design, creation, and management of extremely large datasets. From Day 1, you will be challenged with a variety of tasks, ranging from creating datasets, reports, dashboards to metadata modeling, pipeline monitoring. You will interact with internal program and product owners, and technical teams to gather requirements, structure scalable and perform data solutions, and gain a deep understanding of key datasets. You will design, implement and drive adoption of new analytic technologies and solutions and promote industry standard best practices. You will be responsible to tune query performance against large and complex data sets. You will help translate analytic insights into concrete, actionable recommendations for business or product improvement.\n About The Team\n Our benefits include:\n Work on high-impact, high-visibility projects that drive the experience for millions of customers.\n The opportunity to use and learn state-of-the-art data management solutions.\n Excellent opportunities, and ample support, for career growth, development, and mentor-ship.\n Basic Qualifications\n 3+ years of tax, finance or a related analytical field experience\n 5+ years of Excel (including VBA, pivot tables, array functions, power piv…",
+   "jd": "Description\n At Amazon, we're working to be the most customer-centric company on earth. To get there, we need exceptionally talented, bright, and driven people. Over 2 million Sellers in 10 countries ship billions of products for sale on the Amazon Marketplace. To meet our sellers’ needs, we are constantly innovating and building on new ideas. Fulfillment by Amazon (FBA) Inbound analytics and data science team partners with product team to optimize inbound supply chain by influencing right tradeoffs among cost, speed and network capacity utilization.\nFBA Product Analytics team is looking for an individual with excellent analysis and statistical skills, deep knowledge of business intelligence solutions, and the ability to work with product development, and business teams. The successful candidate will have passion for data and analytics, be a self-starter comfortable with ambiguity, with strong attention to detail.\nKey job responsibilities\nDevelop business metrics and analysis to inform product strategy and influence key strategic initiatives.\nDevelop clear communications for recommended actions.\nEstablish self-service automated reporting processes for tracking and diving deep into the data.\nPartner with data engineers to establish new data pipelines and document logic for business metrics.\nUse machine learning and statistical techniques to infer impact of product and policy decisions on business outcomes.\nA day in the life\nAs a Business Analyst, you will help develop an analytic solution to drive deep dives, provide insights into the health and state of the Operations and measure business impact. You will transform data into actionable business information, and will make it readily accessible to stakeholders worldwide. You will own the design, creation, and management of extremely large datasets. From Day 1, you will be challenged with a variety of tasks, ranging from creating datasets, reports, dashboards to metadata modeling, pipeline monitoring. You will interact with internal program and product owners, and technical teams to gather requirements, structure scalable and perform data solutions, and gain a deep understanding of key datasets. You will design, implement and drive adoption of new analytic technologies and solutions and promote industry standard best practices. You will be responsible to tune query performance against large and complex data sets. You will help translate analytic insights into concrete, actionable recommendations for business or product improvement.\n About The Team\n Our benefits include:\n Work on high-impact, high-visibility projects that drive the experience for millions of customers.\n The opportunity to use and learn state-of-the-art data management solutions.\n Excellent opportunities, and ample support, for career growth, development, and mentor-ship.\n Competitive compensation, including relocation support.\n Basic Qualifications\n 3+ years of tax, finance or a related analytical field experience\n 5+ years of Excel (including VBA, pivot tables, array functions, power pivots, etc.) and data visualization tools such as Tableau experience\n 3+ years of business or financial analysis experience\n Bachelor's degree or equivalent\n Experience defining requirements and using data and metrics to draw business insights\n Experience with Excel\n Experience with SQL\n Experience making business recommendations and influencing stakeholders\n Preferred Qualifications\n Experience working with AI tools and setting context and prompts for analyzing metrics.\n Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\nnull\n Company - ADCI - Karnataka\nJob ID: A10496631\nSeniority level Mid-Senior level | Employment type Full-time | Industries Software Development",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -201901,8 +201901,8 @@
    },
    "score": {
     "rules": 50,
-    "research": null,
-    "total": 50,
+    "research": 45,
+    "total": 47,
     "reasons": [
      "3 - APM / Analyst role (+18)",
      "Bengaluru (+20)",
@@ -201913,15 +201913,57 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Business Analyst II at Amazon, asks 3+ yrs; your data and S&OP work maps well, but you have 1.3 years.",
+    "fit_notes": "The posting asks for '3+ years of tax, finance or a related analytical field experience' and '3+ years of business or financial analysis experience', plus SQL and metrics experience. Shlok has strong SQL and analytics experience from Ola (e.g., [sop], [o2d]), but his ~1.3 years of experience falls short of the explicit 3+ years minimum requirement.",
+    "pay_notes": "Pay not stated in the job posting.",
+    "culture_notes": "Amazon has a high-scale work culture, but recent news notes ongoing layoffs across multiple company units [S4].",
+    "hook": "Amazon's FBA Inbound analytics and data science team is optimizing inbound supply chain tradeoffs across cost, speed, and network capacity.",
+    "hook_source": "https://in.linkedin.com/jobs/view/business-analyst-ii-ww-fba-fba-analytics-at-amazon-4455900602",
+    "researched_at": "2026-12-03T03:46:13+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Amazon Threat Intelligence identifies PHP2Shell exploitation prior to public disclosure in MadPot - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQVVWR2dJMXQ5N3plYkRnb1ZMdmVTWlNXS2JseFRMaTV5WmdZVkp3MVhyVk1FQ09XcFQzN3N3Rko3Vl9mTnF3dndiVVVaVU1Rem5Qdk1FU2VzcDJXZjhBeXhURUtRSFNIR3dOc0VadE14ZHQteGltSkd3VzhMbzNEcmhva2xteWVJM1N6T3J4eXc2VUU0VTE1LVhSNzFnRVRnMS12UDJoSFV3QXE5Mnl4VVVHcThUMmdvZEtvMmZ6RjBtVHo0RjdfNkg0UWlEaGN3Smc?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "YouTube Shopping Creators can now tag Amazon products - blog.youtube",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOThsdTdVT1hwNy1HSXliRXZoWmdWdWoxMElBUjE4TXZ6WnAyQktvRjhtZ3U4ekxlcWJwWnNwcE9WZi0yX2paMGtpRmJhaFZnZGd3LUdyUGVRa3AxcHlUcG1VbE1QUkRpSU5OWEpXSUdjS3dKclpPVU5WY0IycDQzeWc5allIR1E?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Amazon to invest additional $13 billion in India cloud, AI - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUjc3RVFRSkZPMUtsVDFNeXp3cFl5dnZ0LVVSd0x6VjlrdXdWUkxmZ1RsQUN4ZTZnbVlSb2w5bDd1UGhoOTBxcXlaS2Y5QkJJNWJJTDVoZkFXYUlLRl85MWhkcUFTcjVLT0VvbVlhaElvZFRqWWU1aXBYV1QzLW1fdnl6RnRXc05qeEZsRGVwYzFydzg?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’ - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdDdpQ0hoR2NIWGd6ck5BQ1dmak5aU0FEVzdSRFh4U3VOMkxNWlZRVDhkUTN1dWxZVHVuakc5NE54TVZxSHJpMTVWdUVTSG5VVFJ5ZXdSMzlHY09ranJNeDZZTkdLaGlKT214U2dOdjZvZHBLODNmSElzcUZzSFd4b29JeFI4aUlVRjNaRHdWVmZFZWkza3l0OFlkWnFpZTcwYVhGamotZEFuZzlXb01FY2h6R1BXV1FjTjZsUzJRbl9wZVY5d2NXMkxIeUFxNk8yemlpbm9lRkJST2ZhRU1LMXh1d2hmdkNiSjBtNzNZLWpSZURXVl9yM09mRTItdGsyRVM00gGIAkFVX3lxTE5uMjk4cHZFLXlVTHZIVENWcGdPc2h5Y3h1LUtRSFUyNUpfdk5HVmd1SjFOdFUzZnhYc0tfektFcVJFblQ5eHR4ck9pejhoUm5ocUJoUFRfNXFma2pDSzZiNTE5WXdydUtSZzBHQlVGdVFfaEFqNUVSRkJkZnJrYzQ3ekhmZGR2ekFENWFHQUFsUHRKRVN1SmpuUk5Vam1ZQ2FtUVhiU3o1SEVROEIwLTNoQW1QX3VuOWdjNmprOU9wbWsxc2x0VXJXWjZ4YXRpa3o5UFBXZHVTT0dMSl9uSVhRZXdUQV83bF9ZanBvRC1uZ3ctSTNleUhTTFFsZDFuMUhwOS1JVk92SA?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "MCP Auto-Execution: From Git Clone to Cloud Compromise in Amazon Q VS Code Extension - wiz.io",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMnY3X1VtaTFaZ3ZJQzdnaHU1ejN5TVUzTy1Ya0RlN25vVmJERUppa2Z3bzdXbEZuSVg3VkRMcFdxdVhVZk5wYk8zSlNkZEd4LS1oeGw0dFRXZw?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Inside Amazon's approach to data center sustainability: a conversation with Brandon Oyer - Amazon Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2dmWWNHY212R0dzVEtEY2lQUVdGeEFYbGtoQTJyeGc5MzFXRlc5c2RFTG1Xb3dXT0pWb0J0LXlYMURJVlJybDc1d1hja0RnUHphZWZOLUFkMWpDTWpHdlJfZFpuUmdfU3p2TVNrM1pKUlE4N2k2c0R3MU44TUFGMnhzdl9wNWw3ZExBSFctR2VkeGhCam9odklxQ25XS291UGc?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "o2d",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -201945,14 +201987,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 50"
+    },
+    {
+     "at": "2026-12-03T03:46:13+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 47: rejected (The posting explicitly requires '3+ years of tax, finance or a related analytical field experience' and '3+ years of business or financial analysis experience', which exceeds Shlok's ~1.3 years of experience.)"
     }
    ],
-   "updated_at": "2026-11-15T13:09:51+05:30",
+   "updated_at": "2026-12-03T03:46:13+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting explicitly requires '3+ years of tax, finance or a related analytical field experience' and '3+ years of business or financial analysis experience', which exceeds Shlok's ~1.3 years of experience."
   },
   {
    "id": "L1397",

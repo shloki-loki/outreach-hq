@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T23:25:22+05:30",
-   "agent": "send-track/send",
-   "ok": true,
-   "summary": "outside the sending window; 52 approved email(s) wait for the next run",
-   "stats": {}
-  },
-  {
    "at": "2026-11-29T23:45:13+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3563,6 +3556,18 @@
       "groq:openai/gpt-oss-120b"
      ]
     }
+   }
+  },
+  {
+   "at": "2026-12-03T04:03:23+05:30",
+   "agent": "resume-tailor",
+   "ok": false,
+   "summary": "tailored 11 resumes; 1 without a readable posting; 3 failed",
+   "stats": {
+    "tailored": 11,
+    "no_posting": 1,
+    "failed": 3,
+    "out_of_quota": 0
    }
   }
  ]

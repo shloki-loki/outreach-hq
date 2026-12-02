@@ -20690,6 +20690,15 @@
    "title": "could not tailor the resume for L0364",
    "detail": "unterminated JSON in reply: {\n \"bullets\": {\n  \"ola-5\": \"Worked directly with CEO and COO on Fulfilment Operations, owning finished goods inventory end-to-end and devising milk run routes for First Mile, increasing FM truck utili",
    "ref": "I0139"
+  },
+  {
+   "id": "J2300",
+   "at": "2026-12-03T04:03:23+05:30",
+   "by": "resume-tailor",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "tailored 11 resumes; 1 without a readable posting; 3 failed",
+   "ref": ""
   }
  ]
 }

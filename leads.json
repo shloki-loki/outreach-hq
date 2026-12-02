@@ -5621,7 +5621,7 @@
     "researched_at": null
    },
    "stage": "qualified",
-   "outcome": "interview",
+   "outcome": "rejected",
    "applied_at": null,
    "apply": {
     "status": "kit_ready",
@@ -5744,16 +5744,23 @@
      "actor": "writer",
      "event": "apply_kit",
      "detail": "application note written (free model)"
+    },
+    {
+     "at": "2026-12-02T08:49:00+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "rejected"
     }
    ],
-   "updated_at": "2026-11-22T22:46:57+05:30",
+   "updated_at": "2026-12-02T08:49:00+05:30",
    "inmail": {
     "subject": "Founder's Office",
     "body": "Hi {first_name},\n\nI'm interested in the Founder's Office (new product/business verticals) role and wanted to introduce myself. Here's the posting: https://www.linkedin.com/posts/sumitabhishek_hiring-founder-opportunity-activity-7523278835774119937-BtE4\n\nI'm an IIT Guwahati graduate and spent a year in strategy and operations at Ola Electric, working with the CEO and COO. There I built the algorithm that plans truck dispatches, which cut order-to-delivery time from 32 days to 14.\n\nWould you be open to a short conversation about what the team needs?\n\nShlok",
     "job_url": "https://www.linkedin.com/posts/sumitabhishek_hiring-founder-opportunity-activity-7523278835774119937-BtE4",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
-   }
+   },
+   "outcome_at": "2026-12-02T08:49:00+05:30"
   },
   {
    "id": "L0036",

@@ -204,7 +204,7 @@
     "researched_at": null
    },
    "stage": "new",
-   "outcome": null,
+   "outcome": "closed",
    "applied_at": null,
    "apply": {
     "status": "kit_ready",
@@ -352,9 +352,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup2 email to Karman Sethi"
+    },
+    {
+     "at": "2026-12-02T08:50:29+05:30",
+     "actor": "shlok",
+     "event": "outcome",
+     "detail": "closed"
     }
    ],
-   "updated_at": "2026-11-26T19:08:28+05:30",
+   "updated_at": "2026-12-02T08:50:29+05:30",
    "live_check": {
     "at": "2026-11-24T15:20:12+05:30",
     "state": "closed",
@@ -370,7 +376,8 @@
     "at": "2026-11-24T15:20:12+05:30",
     "reason": "the posting page no longer exists (HTTP 404)",
     "by": "live-check"
-   }
+   },
+   "outcome_at": "2026-12-02T08:50:29+05:30"
   },
   {
    "id": "L0003",

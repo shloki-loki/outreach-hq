@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T22:54:02+05:30",
-   "agent": "resume-tailor",
-   "ok": true,
-   "summary": "tailored 14 resumes; 1 without a readable posting; 0 failed",
-   "stats": {
-    "tailored": 14,
-    "no_posting": 1,
-    "failed": 0,
-    "out_of_quota": 0
-   }
-  },
-  {
    "at": "2026-11-29T22:54:05+05:30",
    "agent": "people-finder",
    "ok": true,
@@ -3559,6 +3547,19 @@
    "ok": true,
    "summary": "outside the sending window; 64 approved email(s) wait for the next run",
    "stats": {}
+  },
+  {
+   "at": "2026-12-03T00:25:22+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 0 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 0
+   }
   }
  ]
 }

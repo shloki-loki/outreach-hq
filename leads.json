@@ -113369,9 +113369,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-02T10:25:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -113470,9 +113471,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Alie Tan"
+    },
+    {
+     "at": "2026-12-02T10:25:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T10:11:56+05:30",
+   "updated_at": "2026-12-02T10:25:15+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -113765,9 +113772,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T10:25:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -113836,9 +113844,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Srivatsan Sridhar"
+    },
+    {
+     "at": "2026-12-02T10:25:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T10:15:57+05:30",
+   "updated_at": "2026-12-02T10:25:15+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -113945,9 +113959,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T10:25:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114016,9 +114031,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Nalin Negi"
+    },
+    {
+     "at": "2026-12-02T10:25:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T10:17:33+05:30",
+   "updated_at": "2026-12-02T10:25:15+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",
@@ -114125,9 +114146,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-02T10:25:15+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114196,9 +114218,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Bharat Gupta"
+    },
+    {
+     "at": "2026-12-02T10:25:15+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-02T10:19:44+05:30",
+   "updated_at": "2026-12-02T10:25:15+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

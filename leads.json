@@ -313891,9 +313891,9 @@
      "role_type": "employee",
      "linkedin_url": "https://www.linkedin.com/in/harshitarane/",
      "email": "harshita.rane@mcaffeine.com",
-     "email_status": "guess",
-     "email_source": "most likely pattern (first.last), not verified",
-     "confidence": 35,
+     "email_status": "catch-all",
+     "email_source": "pattern first.last on a catch-all domain",
+     "confidence": 55,
      "why": "PM at mCaffeine, Mumbai (found by Claude on LinkedIn, 2026-11-30)",
      "found_at": "2026-11-30T06:27:57+05:30",
      "found_via": "linkedin-search"
@@ -313930,9 +313930,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Harshita Rane: harshita.rane@mcaffeine.com (guess, 35)"
+    },
+    {
+     "at": "2026-12-02T10:46:32+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Harshita Rane: harshita.rane@mcaffeine.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-11-30T06:37:43+05:30",
+   "updated_at": "2026-12-02T10:46:32+05:30",
    "reject_reason": null,
    "inmail": {
     "subject": "Product Manager",

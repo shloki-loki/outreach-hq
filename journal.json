@@ -20240,6 +20240,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 17 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2250",
+   "at": "2026-12-02T12:29:12+05:30",
+   "by": "supervisor/check",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "lead-scout/scrape: missing or stale heartbeat; M1438: failed; needs investigation; M1448: failed; needs investigation",
+   "ref": ""
   }
  ]
 }

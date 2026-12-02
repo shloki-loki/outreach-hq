@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T18:03:07+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 4 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 4,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-29T18:05:22+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3605,6 +3592,16 @@
    "ok": true,
    "summary": "7 researched, 0 qualified, 7 rejected, 0 emails found; remaining top leads are Naukri/Instahyre (403), Workday (429) or LinkedIn 429, left unresearched; Apify skipped (monthly spend over cap); scout refresh printed nothing and last scrape stamp unchanged",
    "stats": {}
+  },
+  {
+   "at": "2026-12-02T09:40:03+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "stats": {
+    "sent": 10,
+    "failed": 0
+   }
   }
  ]
 }

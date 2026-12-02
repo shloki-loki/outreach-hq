@@ -20087,6 +20087,15 @@
    "title": "Scout 2 Dec: 0 qualified of 7, scout command silent",
    "detail": "Rejected Indegene, SAS Sales, InMobi, Headout, SuperKalam (12-16 LPA stated), GoSats, Amazon Easyship. Naukri/Instahyre 403, Workday 429. scout refresh gave no output and did not update the scrape run stamp.",
    "ref": "I0134"
+  },
+  {
+   "id": "J2233",
+   "at": "2026-12-02T09:40:03+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "ref": ""
   }
  ]
 }

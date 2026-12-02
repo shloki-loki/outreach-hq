@@ -115254,10 +115254,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-01T12:05:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -115308,9 +115307,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-02T11:44:05+05:30",
+     "actor": "follow-up",
+     "event": "drafted",
+     "detail": "followup1 email to Kamal Aggarwal awaiting approval"
     }
    ],
-   "updated_at": "2026-12-01T12:05:17+05:30",
+   "updated_at": "2026-12-02T11:44:05+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

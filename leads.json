@@ -260317,9 +260317,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Sandeep Mittal: sandeep.mittal@makemytrip.com (verified, 90)"
+    },
+    {
+     "at": "2026-12-02T10:47:56+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Sandeep Mittal awaiting approval"
     }
    ],
-   "updated_at": "2026-12-02T10:43:05+05:30",
+   "updated_at": "2026-12-02T10:47:56+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

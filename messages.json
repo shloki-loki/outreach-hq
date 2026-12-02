@@ -52184,6 +52184,34 @@
    "reply": null,
    "email_version": "v2",
    "attached": ""
+  },
+  {
+   "id": "M1731",
+   "lead_id": "L1856",
+   "contact_id": "C1",
+   "to": "sandeep.mittal@makemytrip.com",
+   "to_name": "Sandeep Mittal",
+   "kind": "cold",
+   "subject": "growth and commons APM",
+   "body": "Hi Sandeep,\n\nMakeMyTrip's India unit filing its draft IPO papers in July puts more weight on the shared flows, from login to wallet to offers. That made me look closely at the Growth and Commons APM role.\n\nI'm Shlok, from IIT Guwahati, with a year in strategy and operations at Ola Electric. I could take one of those flows and run it from the funnel data through to the spec and release. As a product intern at InsuranceDekho, I built a tool that autofilled forms and saved 30 minutes each time.\n\nWhich of those flows needs the most work right now?\n\nShlok\n",
+   "status": "draft",
+   "email_status": "verified",
+   "speculative": false,
+   "hook": "MakeMyTrip's India unit pre-filed draft IPO papers with SEBI in July 2026.",
+   "hook_source": "https://business-standard.com/markets/news/makemytrip-india-files-drhp-for-india-ipo-through-confidential-route-126071701055_1.html",
+   "play": "question",
+   "promise": "",
+   "playbook": "v2",
+   "attach_resume": false,
+   "created_at": "2026-12-02T10:47:56+05:30",
+   "created_by": "send-track",
+   "approved_at": null,
+   "sending_at": null,
+   "sent_at": null,
+   "message_id": null,
+   "thread_parent": null,
+   "error": null,
+   "reply": null
   }
  ]
 }

@@ -22,9 +22,9 @@ max_contacts_per_company = 2    # people at one company who get a cold email for
 attach_resume = true          # Shlok, 2026-11-30: every first email carries the resume (tailored when one exists)
 
 [followups]
-max_followups = 1              # Shlok, 2026-11-27: one follow-up only; a second one annoys people and gets marked spam
+max_followups = 2              # Shlok, 2026-12-02: at most two follow-ups per person (was one from 2026-11-27). The code has no third.
 first_after_business_days = 2   # Shlok, 2026-11-24: 2 working days of no reply
-second_after_business_days = 2  # unused while max_followups = 1
+second_after_business_days = 4  # 2026-12-02: the second one waits 4 working days after the first (was 2), so three emails do not land in one week
 stop_on = ["replied", "bounced", "lead_closed", "unsubscribed"]
 
 [tracking]

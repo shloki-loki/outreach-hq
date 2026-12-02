@@ -1,0 +1,26 @@
+# Application email for a qualified job, version 2. Written 2026-12-02 to replace job-apply-v1.
+# Why: Shlok has had replies saying the emails sound AI-written. v1 stacked the intro, two results and a
+# "Could we find 15 minutes this week" ask in one polished block. v2 says why he's writing in one line, keeps the
+# results plain, and asks who the right person is (an easy one-line answer).
+# Same rules as v1: at most 2 people per job, qualified jobs not yet applied to or emailed, resume attached.
+# OFF until Shlok approves this exact text in chat. Then set active = true here.
+
+id = "job-apply-v2"
+audience = "jobs"
+active = false   # waiting for Shlok's OK on the text (2026-12-02)
+approved_by = "pending Shlok's OK in chat (2026-12-02)"
+per_day = 30
+per_lead = 2
+
+subject = "Application: {role}"
+
+body = """Hi {first_name},
+
+I saw the {role} opening at {company} and wanted to apply directly. My resume is attached.
+
+Some background: I'm an IIT Guwahati grad and spent a year at Ola Electric in strategy and operations, working with the CEO and COO. I ran production planning for Rs 200 Cr of inventory and cut working capital by 40% in under three months. I also built the algorithm we used to plan truck dispatches, which brought order-to-delivery from 32 days to 14.
+
+Are you the right person to talk to about this role, or should I write to someone else?
+
+Shlok
+"""

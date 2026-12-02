@@ -46,6 +46,13 @@ BANNED = [
     (r"\bthe (result|answer|outcome|kicker|catch)\?", "the \"The result? ...\" shape"),
 ]
 
+# Stock lines recipients called out as AI-written (Shlok, 2026-12-02: "your email is certainly an AI drafted email
+# blast"). Checked in every draft and every filled template (campaign.check).
+AI_TELLS = re.compile(r"\boff (your|my) plate\b|\bwork only you can do\b|\btop of your inbox\b|\bgot buried\b|"
+                      r"\bthings get busy\b|\bno worries at all\b|\bfast[- ]paced\b|\bI hope this helps\b|"
+                      r"\bin case (it|this) (slipped|got lost)\b", re.I)
+BANNED.append((AI_TELLS.pattern, "stock phrase that reads as AI-written (off your plate, top of your inbox, things get busy)"))
+
 # Stiff forms where a contraction reads like a person (voice.md: "Use contractions").
 STIFF = re.compile(r"\b(I am|do not|did not|does not|cannot|can not|it is|that is|I will|I would|you are|we are|"
                    r"there is|I have (been|built|run|done|worked|led|seen|spent|had|taken|shipped|managed))\b", re.I)

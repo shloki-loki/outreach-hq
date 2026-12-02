@@ -4,7 +4,7 @@
 
 id = "followup-v1"
 audience = "followups"
-active = true
+active = false   # 2026-12-02: replaced by followup-v2 (replies said the emails read as AI-written); v2 waits for Shlok's OK
 approved_by = "Shlok, in chat on 2026-11-19"
 
 body_followup1 = """Hi {first_name},

@@ -1,0 +1,30 @@
+# Follow-ups for every sent cold email (job emails and the founder list), sent in the same thread. Version 2,
+# written 2026-12-02 to replace followup-v1.
+# Why: v1 used stock lines that read as automated ("Just bringing this back to the top of your inbox in case it
+# got buried", "I know things get busy, so this is my last note"). v1's second follow-up drew "Please do not spam"
+# (CtrlB, 27 Nov). v2's first follow-up adds one new fact instead of nudging; the second asks a yes/no question
+# that is easy to answer.
+# Timing: settings.toml [followups]: the first after 2 working days of silence, the second 4 working days after
+# that, at most two (Shlok, 2026-12-02). Stops on a reply, bounce or closed lead.
+# OFF until Shlok approves this exact text in chat. Then set active = true here.
+
+id = "followup-v2"
+audience = "followups"
+active = false   # waiting for Shlok's OK on the text (2026-12-02)
+approved_by = "pending Shlok's OK in chat (2026-12-02)"
+
+body_followup1 = """Hi {first_name},
+
+One thing I left out: at Ola Electric I also rebalanced inventory across India based on sales run rate, which freed up 27% of working capital.
+
+Would it be worth a short chat?
+
+Shlok
+"""
+
+body_followup2 = """Hi {first_name},
+
+Last one from me on this. Should I check back in a few months, or leave it here for now? A one-word reply is fine either way.
+
+Shlok
+"""

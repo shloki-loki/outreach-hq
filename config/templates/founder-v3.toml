@@ -1,0 +1,29 @@
+# Founder list template, version 3 (source founder_reoutreach). Written 2026-12-02 to replace founder-v2.
+# Why: replies said v2 read as AI-written ("your email is certainly an AI drafted email blast", 2 Dec, getsetyo).
+# What changed from v2: no name or pipe in the subject; no "take X off your plate, so you have more time for the
+# work only you can do"; no "I'd love a 15-minute call"; plainer, less polished sentences; says the resume is
+# attached (most positive replies to v2 asked for the CV). Same facts, all from config/profile.toml.
+# Same rules as v2: every listed address, queued already approved, sent through the normal sender (caps, window,
+# pauses, do-not-email list, one email per person in 60 days, bounce and reply tracking). People already emailed
+# with v1 or v2 are never emailed again by v3.
+# OFF until Shlok approves this exact text in chat. Then set active = true here.
+
+id = "founder-v3"
+active = false   # waiting for Shlok's OK on the text (2026-12-02)
+audience = "founders"
+source = "founder_reoutreach"
+approved_by = "pending Shlok's OK in chat (2026-12-02)"
+per_day = 60
+
+subject = "strategy and ops at {company}"
+
+body = """Hi {first_name},
+
+I'm Shlok, an IIT Guwahati grad. I spent a year at Ola Electric in strategy and operations, working closely with the CEO and COO.
+
+Most of it was planning work. I ran production planning for Rs 200 Cr of inventory and got working capital down 40% in under three months. I also built the algorithm we used to plan truck dispatches, and order-to-delivery went from 32 days to 14.
+
+I'm now looking for a founder's office or strategy role. Do you have anything like that at {company}, now or in the next few months? I've attached my resume.
+
+Shlok
+"""

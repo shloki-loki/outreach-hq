@@ -2,7 +2,7 @@
 
 Why this exists: on 2026-11-19 Shlok asked for the founder list to be worked through with a template instead
 of researched one-by-one emails, sent without a per-email click. He approved the exact text
-(config/templates/founder-v1.toml, replaced by founder-v2.toml on 2026-11-21), 60 a day, and every listed address at each company.
+(config/templates/founder-v1.toml, replaced by founder-v2.toml on 2026-11-21 and founder-v3.toml on 2026-12-02), 60 a day, and every listed address at each company.
 
 What still applies to every message, because the normal sender sends them: the daily caps and window,
 pauses between sends, the do-not-email list, one cold email per address in `one_email_per_person_days`,
@@ -17,7 +17,7 @@ import tomllib
 from typing import Any
 
 from . import store
-from .messages import TRUSTED, bounced_domains, delivery_problem, recently_contacted
+from .messages import AI_TELLS, TRUSTED, bounced_domains, delivery_problem, recently_contacted
 from .util import CONFIG_DIR, load_config, now_iso, today
 
 LEGAL = re.compile(r"\s*\((?:[^)]*)\)|,?\s+(?:pvt\.?|private|ltd\.?|limited|inc\.?|llp|llc)\b\.?", re.I)
@@ -77,6 +77,8 @@ def check(subject: str, body: str, first: str, company: str) -> list[str]:
         problems.append("mentions pay or notice period")
     if "—" in body or "!" in body:
         problems.append("em dash or exclamation mark")
+    if AI_TELLS.search(subject + "\n" + body):
+        problems.append("stock phrase that reads as AI-written")
     if body.rstrip().splitlines()[-1].strip() != "Shlok":
         problems.append("last line is not 'Shlok'")
     if len(subject) > 80:
@@ -291,7 +293,7 @@ def status(template_id: str) -> dict[str, Any]:
             "by_status": counts, "addresses_left": left, "days_left_at_cap": -(-left // max(1, template.get("per_day", 60)))}
 
 
-def queue_followups(template_id: str = "followup-v1") -> dict[str, Any]:
+def queue_followups(template_id: str = "followup-v2") -> dict[str, Any]:
     """Queue the generic follow-ups (approved by Shlok as text) for every quiet thread: job emails and founder emails.
 
     Same timing as the tracker: followup1 after `first_after_business_days` of silence, followup2 after

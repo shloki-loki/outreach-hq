@@ -20411,6 +20411,15 @@
    "title": "Diagnosis: Apify monthly spend $5.00 is over the $3.50 cap; people-finder and scout Apify paused",
    "detail": "Checked 2 Dec: Apify still reports 5.00 USD used at 05:05, so usage did not reset on 1 Dec (Apify bills on the account's own cycle date, not confirmed which). 5.00 is the whole free credit, so raising the 3.50 cap would not help. Shlok: check the reset date in the Apify console and wait. Until then people-finder, Naukri, Wellfound and Hiring Cafe stay paused; 14 qualified leads researched before 30 Nov still have no people.",
    "ref": "I0130"
+  },
+  {
+   "id": "J2269",
+   "at": "2026-12-02T20:31:36+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Writer drafted nothing 1 Dec: Gemini free quota used up",
+   "detail": "Repeated on 2 Dec: writer drafted 0 at 05:05 because all four Gemini writer models had used their 20 free requests; research-worker and resume-tailor run first and share them. Follow-ups and cold drafts came from the Claude sessions instead. Options: give writer models their own turn before resume tailoring, or accept that Claude drafts.",
+   "ref": "I0131"
   }
  ]
 }

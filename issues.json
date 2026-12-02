@@ -1831,7 +1831,7 @@
    "opened_at": "2026-12-01T20:12:27+05:30",
    "last_seen": "2026-12-01T20:12:27+05:30",
    "count": 1,
-   "remedy": "Cause: Gemini free tier allows 20 requests per model per day and all four configured models were used by 08:41. It resets daily. Fix: nothing needed if drafting by the Claude sessions continues; for more automated drafts add another model or a paid key. Not changed here.",
+   "remedy": "Repeated on 2 Dec: writer drafted 0 at 05:05 because all four Gemini writer models had used their 20 free requests; research-worker and resume-tailor run first and share them. Follow-ups and cold drafts came from the Claude sessions instead. Options: give writer models their own turn before resume tailoring, or accept that Claude drafts.",
    "resolved_at": null
   },
   {

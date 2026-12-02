@@ -20474,6 +20474,15 @@
    "title": "Correction to the 2 Dec supervisor run summary",
    "detail": "The run summary says 10 issues diagnosed or updated. The correct count is 9 remedies written (I0005, I0106, I0130, I0131, I0132, I0133, I0134, I0135, I0136) plus 1 resolved (I0126).",
    "ref": "I0136"
+  },
+  {
+   "id": "J2276",
+   "at": "2026-12-02T20:45:34+05:30",
+   "by": "follow-up/track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "1 replies, 0 bounces, 17 follow-ups due",
+   "ref": ""
   }
  ]
 }

@@ -109055,9 +109055,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Rishabh Goel"
+    },
+    {
+     "at": "2026-12-02T08:57:27+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Mayank Khera"
     }
    ],
-   "updated_at": "2026-12-02T08:45:31+05:30",
+   "updated_at": "2026-12-02T08:57:27+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

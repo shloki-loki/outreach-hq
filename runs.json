@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-29T17:32:03+05:30",
-   "agent": "supervisor/check",
-   "ok": true,
-   "summary": "Deterministic checks passed",
-   "stats": {
-    "alerts": 0,
-    "open_work": 169
-   }
-  },
-  {
    "at": "2026-11-29T17:45:13+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3607,6 +3597,16 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 32
+   }
+  },
+  {
+   "at": "2026-12-02T09:22:17+05:30",
+   "agent": "send-track/send",
+   "ok": true,
+   "summary": "sent 10, failed 0. run limit of 10 reached; the rest go on the next run",
+   "stats": {
+    "sent": 10,
+    "failed": 0
    }
   }
  ]

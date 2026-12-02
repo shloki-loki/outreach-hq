@@ -20069,6 +20069,15 @@
    "title": "Ran",
    "detail": "7 researched, 0 qualified, 7 rejected, 0 emails found; remaining top leads are Naukri/Instahyre (403), Workday (429) or LinkedIn 429, left unresearched; Apify skipped (monthly spend over cap); scout refresh printed nothing and last scrape stamp unchanged",
    "ref": ""
+  },
+  {
+   "id": "J2231",
+   "at": "2026-12-02T09:38:21+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "lead list crashes: L2345/L2346 have empty pay",
+   "detail": "python3 -m outreach lead list raises KeyError 'fit' (cli.py line 58) because manual leads L2345 (Cashfree TPM) and L2346 have pay={} created 2026-12-02 08:48. Blocks the documented unresearched-list command. Not edited by hand.",
+   "ref": "I0133"
   }
  ]
 }

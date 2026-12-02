@@ -1847,6 +1847,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0133",
+   "key": "lead-scout:lead list crashes: L2345/L2346 have empty pay",
+   "agent": "lead-scout",
+   "severity": "warn",
+   "title": "lead list crashes: L2345/L2346 have empty pay",
+   "detail": "python3 -m outreach lead list raises KeyError 'fit' (cli.py line 58) because manual leads L2345 (Cashfree TPM) and L2346 have pay={} created 2026-12-02 08:48. Blocks the documented unresearched-list command. Not edited by hand.",
+   "status": "open",
+   "opened_at": "2026-12-02T09:38:21+05:30",
+   "last_seen": "2026-12-02T09:38:21+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

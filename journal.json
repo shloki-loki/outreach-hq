@@ -20402,6 +20402,15 @@
    "title": "Diagnosis: send-track 2 Dec: 12 qualified leads blocked on email addresses",
    "detail": "Cause: these leads have only catch-all or guessed addresses below score 80, which the rules correctly block. Reoon shows 15 of 18 daily credits counted on 2 Dec and Hunter is not set up on this Mac per doctor, yet the 10:53 recheck reported no quota left. Fix: add another free verifier key (settings.toml lists several) or find a named address by hand. Do not loosen the verified-address rule.",
    "ref": "I0135"
+  },
+  {
+   "id": "J2268",
+   "at": "2026-12-02T20:31:32+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Apify monthly spend $5.00 is over the $3.50 cap; people-finder and scout Apify paused",
+   "detail": "Checked 2 Dec: Apify still reports 5.00 USD used at 05:05, so usage did not reset on 1 Dec (Apify bills on the account's own cycle date, not confirmed which). 5.00 is the whole free credit, so raising the 3.50 cap would not help. Shlok: check the reset date in the Apify console and wait. Until then people-finder, Naukri, Wellfound and Hiring Cafe stay paused; 14 qualified leads researched before 30 Nov still have no people.",
+   "ref": "I0130"
   }
  ]
 }

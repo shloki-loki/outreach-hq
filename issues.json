@@ -1817,7 +1817,7 @@
    "opened_at": "2026-12-01T20:12:21+05:30",
    "last_seen": "2026-12-01T20:12:21+05:30",
    "count": 1,
-   "remedy": "Cause: monthly Apify spend reached $5.00, above the $3.50 cap, so every Apify step refuses to run. Fix: Shlok decides whether to raise the cap in config/settings.toml (or wait for the new month on 1 Jan). Until then people-finder adds no contacts and the scout cannot use Apify to read Naukri/LinkedIn pages. Not changed in this scheduled run.",
+   "remedy": "Checked 2 Dec: Apify still reports 5.00 USD used at 05:05, so usage did not reset on 1 Dec (Apify bills on the account's own cycle date, not confirmed which). 5.00 is the whole free credit, so raising the 3.50 cap would not help. Shlok: check the reset date in the Apify console and wait. Until then people-finder, Naukri, Wellfound and Hiring Cafe stay paused; 14 qualified leads researched before 30 Nov still have no people.",
    "resolved_at": null
   },
   {

@@ -313045,7 +313045,7 @@
    "type": "job",
    "company": "Bambinos.live - Future School",
    "company_domain": "bambinos.live",
-   "company_url": "",
+   "company_url": "https://bambinos.live",
    "company_linkedin": "https://in.linkedin.com/company/https-book.bambinos.live-demo-utm_source-linkedin_page",
    "company_note": "",
    "title": "Growth Manager",
@@ -313094,22 +313094,28 @@
     ]
    },
    "research": {
-    "done": false,
-    "headline": "Growth Manager at Bambinos.live asks 2-5 yrs in growth marketing; your background is S&OP and supply chain.",
-    "fit_notes": "The posting asks for '2–5 years of experience in growth marketing or performance marketing, preferably in B2C, EdTech, or subscription-based businesses' and hands-on experience with WhatsApp, email lifecycle, and Google Ads. Shlok has 1.3 years of experience primarily in S&OP planning, inventory management, and fulfillment operations (e.g., [sop], [ceo-coo]), lacking performance marketing and growth campaign experience.",
-    "pay_notes": "Pay not stated in the posting.",
-    "culture_notes": "No company ratings or culture reviews found in the provided evidence.",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": "2026-11-28T03:14:07+05:30",
+    "done": true,
+    "headline": "Growth Manager at Bambinos.live asks 2-5 yrs; but it is a performance marketing role for which you lack required growth campaign experience.",
+    "fit_notes": "The posting asks for '2–5 years of experience in growth marketing or performance marketing' with hands-on experience in WhatsApp marketing (WATI, Interakt, etc.), email lifecycle campaigns (MoEngage, Klaviop), and Google/Meta Ads. Shlok is a generalist with S&OP, inventory, and supply chain execution experience at Ola Electric ([sop], [ceo-coo]), not a growth marketer managing ad budgets and marketing funnels.",
+    "pay_notes": "Pay not stated in the posting or search evidence.",
+    "culture_notes": "Backed by India's top investors and Shark Tank; highly rated by parents with 4.7+/5 from 8,000+ Google Reviews [S1].",
+    "hook": "Bambinos.live is the Online Learning Experiences Company for kids, backed by India's top investors and featured on Shark Tank.",
+    "hook_source": "https://bambinos.live",
+    "researched_at": "2026-12-03T03:45:03+05:30",
     "by": "research-worker",
-    "sources": [],
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Bambinos.live - Future School website",
+      "url": "https://bambinos.live"
+     }
+    ],
     "matched_facts": [],
     "review": "pending",
     "model": "gemini-3.8-flash",
-    "evidence_model": "gemini-2.5-flash"
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -313145,10 +313151,16 @@
      "actor": "supervisor",
      "event": "requeued",
      "detail": "Rejected only for asking 1-3 years (he has 1.3); his rule says up to 3 is a fit. Re-research with the fixed rule (2026-11-29)."
+    },
+    {
+     "at": "2026-12-03T03:45:03+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 51: rejected (The role is a performance marketing and growth role focused on WhatsApp/email campaigns, ad networks, and customer acquisition funnels, which does not match Shlok's strategy, operations, or product-generalist priority.)"
     }
    ],
-   "updated_at": "2026-11-29T18:56:58+05:30",
-   "reject_reason": null,
+   "updated_at": "2026-12-03T03:45:03+05:30",
+   "reject_reason": "The role is a performance marketing and growth role focused on WhatsApp/email campaigns, ad networks, and customer acquisition funnels, which does not match Shlok's strategy, operations, or product-generalist priority.",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

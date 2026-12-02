@@ -108670,9 +108670,15 @@
      "actor": "send-track",
      "event": "sent",
      "detail": "followup1 email to Sharth Mandan"
+    },
+    {
+     "at": "2026-12-02T09:11:23+05:30",
+     "actor": "send-track",
+     "event": "sent",
+     "detail": "followup1 email to Sugandha Sharma"
     }
    ],
-   "updated_at": "2026-12-02T08:55:38+05:30",
+   "updated_at": "2026-12-02T09:11:23+05:30",
    "live_check": {
     "at": "2026-12-01T21:33:32+05:30",
     "state": "unknown",

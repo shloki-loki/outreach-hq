@@ -325670,9 +325670,26 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "LinkedIn profile": "https://www.linkedin.com/in/shlok-agrawal-iitg/",
+     "Resume/CV": "Attach the resume tailored to this job (the tailored PDF if it exists, else the base resume).",
+     "Full name": "Shlok Agrawal",
+     "Email": "111shlokagrawal@gmail.com",
+     "Phone": "+91-9343806463",
+     "Current location": "Bengaluru",
+     "Current company": "NEEDS SHLOK (last role on record: Beltech Artificial Intelligence Pvt Ltd, Founder's Office - Business Strategy, Aug-Oct 2026)",
+     "Total years of Experience": "1.3",
+     "How much is your Current Total Compensation?": "NEEDS SHLOK",
+     "How much is your Fixed Compensation?": "NEEDS SHLOK",
+     "How much is your expected CTC?": "NEEDS SHLOK",
+     "What is your notice period?": "NEEDS SHLOK",
+     "What is your Current Location?": "Bengaluru",
+     "Are you flexible moving to Bangalore? (if not already)": "I'm already based in Bengaluru.",
+     "How does AI show up in your day-to-day work? Tick everything that applies.": "NEEDS SHLOK (tick only what is true: reusable prompts or skills / automated work with a workflow or script / built an app or agent others use / AI for data analysis or SQL)",
+     "Share links to whatever you have built with AI (repo, live demo, Loom, doc). For each one, add a line or two on the use case and the value it added. Keep it crisp.": "NEEDS SHLOK (pick the links; the profile has no AI-built project recorded)"
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -325702,9 +325719,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 72 -> 76"
+    },
+    {
+     "at": "2026-12-03T10:52:59+05:30",
+     "actor": "send-track",
+     "event": "apply",
+     "detail": "kit_ready"
+    },
+    {
+     "at": "2026-12-03T10:52:59+05:30",
+     "actor": "send-track",
+     "event": "apply_kit",
+     "detail": "application answers prepared"
     }
    ],
-   "updated_at": "2026-12-02T05:04:59+05:30",
+   "updated_at": "2026-12-03T10:52:59+05:30",
    "reject_reason": null,
    "resume": {
     "made_at": "2026-12-02T05:04:59+05:30",

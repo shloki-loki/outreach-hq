@@ -1959,6 +1959,20 @@
    "count": 1,
    "remedy": "Run finished with exit 0 after roughly 18 minutes (6 new, 14 minus 6 = 8 updated; instahyre 429 twice). Slow, not hung. Start it with a longer or background timeout.",
    "resolved_at": "2026-12-03T09:47:08+05:30"
+  },
+  {
+   "id": "I0141",
+   "key": "send-track:Check the GitHub repository visibility setting",
+   "agent": "send-track",
+   "severity": "error",
+   "title": "Check the GitHub repository visibility setting",
+   "detail": "HANDOFF.md says the repository is private, but on 3 Dec it reads as public. Shlok to check. Until then new application kits leave private-profile values as NEEDS SHLOK.",
+   "status": "open",
+   "opened_at": "2026-12-03T10:55:02+05:30",
+   "last_seen": "2026-12-03T10:55:02+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

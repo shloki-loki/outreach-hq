@@ -20996,6 +20996,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 158 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2334",
+   "at": "2026-12-03T10:55:02+05:30",
+   "by": "send-track",
+   "kind": "issue",
+   "title": "Check the GitHub repository visibility setting",
+   "detail": "HANDOFF.md says the repository is private, but on 3 Dec it reads as public. Shlok to check. Until then new application kits leave private-profile values as NEEDS SHLOK.",
+   "ref": "I0141"
   }
  ]
 }

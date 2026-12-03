@@ -1973,6 +1973,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0142",
+   "key": "send-track:send-track 3 Dec: 12 qualified leads still blocked on email addresses",
+   "agent": "send-track",
+   "severity": "warn",
+   "title": "send-track 3 Dec: 12 qualified leads still blocked on email addresses",
+   "detail": "Guess or catch-all only and score under 80, or verifier quota gone; L2191 shares a contact with waiting draft M1612.",
+   "status": "open",
+   "opened_at": "2026-12-03T10:55:05+05:30",
+   "last_seen": "2026-12-03T10:55:05+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

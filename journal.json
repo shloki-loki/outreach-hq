@@ -21005,6 +21005,15 @@
    "title": "Check the GitHub repository visibility setting",
    "detail": "HANDOFF.md says the repository is private, but on 3 Dec it reads as public. Shlok to check. Until then new application kits leave private-profile values as NEEDS SHLOK.",
    "ref": "I0141"
+  },
+  {
+   "id": "J2335",
+   "at": "2026-12-03T10:55:05+05:30",
+   "by": "send-track",
+   "kind": "issue",
+   "title": "send-track 3 Dec: 12 qualified leads still blocked on email addresses",
+   "detail": "Guess or catch-all only and score under 80, or verifier quota gone; L2191 shares a contact with waiting draft M1612.",
+   "ref": "I0142"
   }
  ]
 }

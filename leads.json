@@ -12214,9 +12214,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [
     {
@@ -12344,9 +12345,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "live",
@@ -55339,9 +55346,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -55542,9 +55550,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -57185,9 +57199,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -57286,9 +57301,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -57395,9 +57416,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -57502,9 +57524,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -57762,9 +57790,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -57953,9 +57982,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -58075,9 +58110,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -58182,9 +58218,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -58304,9 +58346,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -58465,9 +58508,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -58994,9 +59043,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -59101,9 +59151,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -59365,9 +59421,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -59472,9 +59529,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -59688,9 +59751,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -59795,9 +59859,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -73353,9 +73423,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -73412,9 +73483,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -73508,9 +73585,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -73567,9 +73645,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -73676,9 +73760,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -73747,9 +73832,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -73843,9 +73934,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -73902,9 +73994,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -73998,9 +74096,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -74057,9 +74156,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -74166,9 +74271,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -74261,9 +74367,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -74357,9 +74469,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -74416,9 +74529,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -74525,9 +74644,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -74608,9 +74728,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -74704,9 +74830,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -74763,9 +74890,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -76511,9 +76644,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -76666,9 +76800,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -76788,9 +76928,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -76907,9 +77048,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -77171,9 +77318,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -77272,9 +77420,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -77381,9 +77535,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -77482,9 +77637,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -77578,9 +77739,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -77637,9 +77799,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -77759,9 +77927,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -77914,9 +78083,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -78049,9 +78224,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C4",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -78222,9 +78398,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -78331,9 +78513,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -78432,9 +78615,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -78528,9 +78717,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -78587,9 +78777,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -78696,9 +78892,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -78755,9 +78952,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -78864,9 +79067,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -78965,9 +79169,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -79296,9 +79506,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -79397,9 +79608,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -79493,9 +79710,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -79552,9 +79770,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -79661,9 +79885,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -79762,9 +79987,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -79858,9 +80089,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -79917,9 +80149,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -80026,9 +80264,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -80127,9 +80366,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -80249,9 +80494,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -80404,9 +80650,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -80743,9 +80995,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -80802,9 +81055,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -81029,9 +81288,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -81082,9 +81342,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -81178,9 +81444,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -81231,9 +81498,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -81340,9 +81613,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -81435,9 +81709,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -81557,9 +81837,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -81652,9 +81933,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -81774,9 +82061,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -81905,9 +82193,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -82014,9 +82308,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82109,9 +82404,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -82231,9 +82532,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82344,9 +82646,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -82440,9 +82748,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82493,9 +82802,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -82602,9 +82917,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -82655,9 +82971,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -82957,9 +83279,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -83058,9 +83381,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -83167,9 +83496,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -83268,9 +83598,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -83377,9 +83713,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -83478,9 +83815,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -83574,9 +83917,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -83633,9 +83977,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84040,9 +84390,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84099,9 +84450,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84195,9 +84552,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84254,9 +84612,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84363,9 +84727,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84464,9 +84829,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84573,9 +84944,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84674,9 +85046,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84783,9 +85161,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -84884,9 +85263,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -84993,9 +85378,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -85100,9 +85486,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -85222,9 +85614,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -85341,9 +85734,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -85450,9 +85849,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -85551,9 +85951,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -85660,9 +86066,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -85755,9 +86162,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -85851,9 +86264,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -85910,9 +86324,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86006,9 +86426,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86065,9 +86486,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86174,9 +86601,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86233,9 +86661,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86342,9 +86776,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86437,9 +86872,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86559,9 +87000,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86684,9 +87126,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86780,9 +87228,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -86839,9 +87288,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -86948,9 +87403,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -87043,9 +87499,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -87318,9 +87780,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -87377,9 +87840,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -87767,9 +88236,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -87916,9 +88386,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -88038,9 +88514,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88169,9 +88646,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -88265,9 +88748,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88318,9 +88802,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -88427,9 +88917,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88516,9 +89007,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -88612,9 +89109,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88665,9 +89163,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -88910,9 +89414,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -88963,9 +89468,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89072,9 +89583,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89125,9 +89637,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89221,9 +89739,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89274,9 +89793,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89370,9 +89895,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89423,9 +89949,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89519,9 +90051,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89572,9 +90105,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89668,9 +90207,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89721,9 +90261,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -89817,9 +90363,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -89870,9 +90417,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -90685,9 +91238,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -90774,9 +91328,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -90896,9 +91456,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91015,9 +91576,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -91163,9 +91730,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91348,9 +91916,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -91457,9 +92031,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91546,9 +92121,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -91642,9 +92223,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91695,9 +92277,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -91791,9 +92379,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91844,9 +92433,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -91940,9 +92535,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -91993,9 +92589,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -92102,9 +92704,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92191,9 +92794,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -92287,9 +92896,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92340,9 +92950,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -92436,9 +93052,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92489,9 +93106,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -92611,9 +93234,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92724,9 +93348,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -92820,9 +93450,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -92873,9 +93504,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -93150,9 +93787,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93239,9 +93877,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -93540,9 +94184,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -93593,9 +94238,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -93894,9 +94545,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94007,9 +94659,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -94116,9 +94774,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94199,9 +94858,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -94308,9 +94973,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94391,9 +95057,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -94513,9 +95185,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94620,9 +95293,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -94729,9 +95408,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94812,9 +95492,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -94908,9 +95594,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -94961,9 +95648,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95070,9 +95763,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95153,9 +95847,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95249,9 +95949,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95302,9 +96003,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95398,9 +96105,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95451,9 +96159,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95547,9 +96261,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95600,9 +96315,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95709,9 +96430,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -95792,9 +96514,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -95914,9 +96642,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96021,9 +96750,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -96117,9 +96852,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96170,9 +96906,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -96279,9 +97021,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96356,9 +97099,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -96465,9 +97214,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96548,9 +97298,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -96657,9 +97413,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96740,9 +97497,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -96849,9 +97612,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -96932,9 +97696,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97028,9 +97798,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97081,9 +97852,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97177,9 +97954,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97230,9 +98008,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97326,9 +98110,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97379,9 +98164,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97475,9 +98266,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97528,9 +98320,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97624,9 +98422,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97677,9 +98476,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97773,9 +98578,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -97826,9 +98632,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -97935,9 +98747,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -98018,9 +98831,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -98114,9 +98933,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -98167,9 +98987,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -98432,9 +99258,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -98515,9 +99342,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -98637,9 +99470,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -98756,9 +99590,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -98865,9 +99705,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C2",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -98948,9 +99789,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -99057,9 +99904,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -99140,9 +99988,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -99288,9 +100142,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -99455,9 +100310,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -99577,9 +100438,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C3",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -99696,9 +100558,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -99792,9 +100660,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -99845,9 +100714,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -99967,9 +100842,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -100086,9 +100962,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -100182,9 +101064,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -100235,9 +101118,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -100548,9 +101437,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup2",
+    "contact_id": "C1",
+    "since": "2026-12-03T09:45:22+05:30"
    },
    "notes": [],
    "timeline": [
@@ -100631,9 +101521,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup2 is due"
+    },
+    {
+     "at": "2026-12-03T09:45:22+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup2 is due"
     }
    ],
-   "updated_at": "2026-12-03T06:40:11+05:30",
+   "updated_at": "2026-12-03T09:45:22+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

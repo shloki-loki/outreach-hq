@@ -330880,13 +330880,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 71,
-    "research": null,
-    "total": 71,
+    "research": 22,
+    "total": 42,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -330896,15 +330896,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "Sandisk capacity planning lead needs a Master's in industrial or supply chain engineering plus 4+ years; you have neither.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Master's or equivalent with 4+ yrs; i2 planning system and CAPEX modelling.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:42:17+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -330928,9 +330930,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 71"
+    },
+    {
+     "at": "2026-12-03T09:42:17+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 42: rejected (Requires a Master's in industrial engineering or supply chain plus 4+ years)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30"
+   "updated_at": "2026-12-03T09:42:17+05:30",
+   "reject_reason": "Requires a Master's in industrial engineering or supply chain plus 4+ years"
   },
   {
    "id": "L2405",

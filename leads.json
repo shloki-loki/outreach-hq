@@ -325787,7 +325787,7 @@
     "culture_notes": "TechCrunch 20 May 2026: $63M led by General Catalyst, valuation over $500M per a source, about 250 employees, founded 2022 by ex-Flipkart Anil Goteti. Glassdoor 3.7 from 13 reviews; AmbitionBox 4.5 from 3 reviews (both seen via search summaries; small samples, some recent low reviews cite limited progression). Skift 9 Jul 2026: FY25 net loss $8.8M.",
     "hook": "Scapia said in May 2026 that flight bookings on its platform grew nearly 6x and hotel bookings about 8x over the previous year, alongside its $63M raise led by General Catalyst.",
     "hook_source": "https://techcrunch.com/2026/05/20/indian-travel-fintech-scapia-more-than-doubles-valuation-to-over-500m-in-a-year/",
-    "researched_at": "2026-12-03T09:42:49+05:30",
+    "researched_at": "2026-12-03T09:43:53+05:30",
     "by": "lead-scout"
    },
    "stage": "qualified",
@@ -325834,7 +325834,13 @@
     "kind": null,
     "since": null
    },
-   "notes": [],
+   "notes": [
+    {
+     "at": "2026-12-03T09:43:53+05:30",
+     "by": "lead-scout",
+     "text": "Verified-by-Reoon addresses are first-name mailboxes (vignesh@, rajesh@scapia.cards): confirm they belong to these people before relying on them. Vignesh's current title not confirmed; Rajesh's surname unknown."
+    }
+   ],
    "timeline": [
     {
      "at": "2026-12-03T05:13:02+05:30",
@@ -325871,9 +325877,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Rajesh S.: rajesh@scapia.cards (verified, 90)"
+    },
+    {
+     "at": "2026-12-03T09:43:53+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "re-checked: posting is still live"
     }
    ],
-   "updated_at": "2026-12-03T09:43:40+05:30",
+   "updated_at": "2026-12-03T09:43:53+05:30",
    "reject_reason": null
   },
   {

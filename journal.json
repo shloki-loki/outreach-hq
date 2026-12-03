@@ -20897,6 +20897,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 30 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2323",
+   "at": "2026-12-03T09:44:44+05:30",
+   "by": "lead-scout",
+   "kind": "note",
+   "title": "Mac checkout updated to main c7c7f8cd; followup-v1 now off here",
+   "detail": "At about 09:30 IST 3 Dec the scheduled scout fast-forwarded ~/Claude/Projects/outreach-hq (the folder com.shlok.outreach-hq.sender runs from) from e1485140 to c7c7f8cd, per SUPERVISOR.md 'use a current checkout' and the 08:20 fix note. grep shows followup-v1, followup-v2, founder-v2, founder-v3, job-apply-v1, job-apply-v2 all active=false. The 00:05 4 Dec run should queue no template follow-ups; not yet observed.",
+   "ref": "followup-v1"
   }
  ]
 }

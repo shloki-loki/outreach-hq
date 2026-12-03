@@ -3097,12 +3097,12 @@
    "owner": "claude",
    "title": "Scheduled follow-up run, 3 Dec",
    "detail": "Draft first follow-ups that are safe to draft; check replies",
-   "status": "working",
+   "status": "done",
    "created_at": "2026-12-03T11:48:52+05:30",
-   "lease_until": "2026-12-03T13:53:47.772443+05:30",
-   "result": "",
-   "ref": "",
-   "updated_at": "2026-12-03T11:53:47+05:30"
+   "lease_until": null,
+   "result": "25 followup1 drafts queued for approval; 128 second follow-ups held",
+   "ref": "M1837-M1861",
+   "updated_at": "2026-12-03T11:54:00+05:30"
   }
  ]
 }

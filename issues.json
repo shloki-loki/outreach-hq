@@ -1945,6 +1945,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0140",
+   "key": "lead-scout:Manual 'scout' refresh on the Mac runs over 30 minutes",
+   "agent": "lead-scout",
+   "severity": "warn",
+   "title": "Manual 'scout' refresh on the Mac runs over 30 minutes",
+   "detail": "3 Dec: python3 -m outreach scout started 09:27 IST was still running past 09:55, alternating sleeps and SSL reads with little CPU (sampled). It did not hold the data lock during fetching. GitHub already scraped at 05:13 the same day.",
+   "status": "open",
+   "opened_at": "2026-12-03T09:44:51+05:30",
+   "last_seen": "2026-12-03T09:44:51+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

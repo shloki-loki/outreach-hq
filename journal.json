@@ -20915,6 +20915,15 @@
    "title": "Scout 3 Dec: unreadable sources and lead list workaround",
    "detail": "lead list still crashes on L2345/L2346 (pay={}); used a read-only in-memory wrapper, data not changed. Naukri L2501 Snabbit and L2502 Urban Company returned 403; L2222 Suguna not tried; Schneider L2365 and PhonePe L1921 LinkedIn 429. All left unresearched / unverified. AmbitionBox 403 via WebFetch. Apify skipped (monthly spend over cap), so no LinkedIn-post or Naukri sourcing.",
    "ref": ""
+  },
+  {
+   "id": "J2325",
+   "at": "2026-12-03T09:44:51+05:30",
+   "by": "lead-scout",
+   "kind": "issue",
+   "title": "Manual 'scout' refresh on the Mac runs over 30 minutes",
+   "detail": "3 Dec: python3 -m outreach scout started 09:27 IST was still running past 09:55, alternating sleeps and SSL reads with little CPU (sampled). It did not hold the data lock during fetching. GitHub already scraped at 05:13 the same day.",
+   "ref": "I0140"
   }
  ]
 }

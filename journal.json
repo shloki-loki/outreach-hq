@@ -21464,6 +21464,15 @@
    "title": "Diagnosis: lead list crashes: L2345/L2346 have empty pay",
    "detail": "Still crashing on 3 Dec at 20:12 (KeyError 'fit' at outreach/cli.py line 58). Fix in a coding session: use (lead.get('pay') or {}).get('fit') in cmd_lead_list, and save a complete pay object in addManualJob (web/app/actions.js).",
    "ref": "I0133"
+  },
+  {
+   "id": "J2386",
+   "at": "2026-12-03T20:15:09+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: could not tailor the resume for L2254",
+   "detail": "Cause: Gemini returned HTTP 503 (model overloaded) in the 3 Dec 03:50-04:00 run. No PDF exists yet. Re-run resume-tailor for this lead; a code fix would retry 503s after a pause.",
+   "ref": "I0137"
   }
  ]
 }

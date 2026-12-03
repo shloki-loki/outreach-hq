@@ -133,12 +133,12 @@
    "severity": "warn",
    "title": "reoon verification call failed",
    "detail": "HTTP 401 for https://emailverifier.reoon.com/api/v1/verify?email=akash%40gbg-group.net&key=Im85VNvxTSAqyvoAW3d08IfiIjbOoSOY++++++%23+reoon.com+email+verifier%3A+free+daily+credits&mode=power",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-15T01:51:11+05:30",
    "last_seen": "2026-11-17T01:00:58+05:30",
    "count": 12,
-   "remedy": "A key secret with a pasted # comment is now cleaned, and a comment-only secret counts as no key; keys are masked in errors. Live since 16:36 on 23 Nov: PR 17 merged (7923bdb) and pulled into the Mac sender's folder. Resolve after the next GitHub run shows no 401. The leaked Reoon key still needs rotating by Shlok (I0025).",
-   "resolved_at": null
+   "remedy": "Checked 3 Dec: no new occurrence since 17 Nov, the fix (PR 17) has been live since 23 Nov, and Reoon verification worked on the Mac today. The 2 Dec research workflow log has no HTTP 401. Rotating the old key is still open under I0025.",
+   "resolved_at": "2026-12-03T20:14:41+05:30"
   },
   {
    "id": "I0011",

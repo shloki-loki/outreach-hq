@@ -21392,6 +21392,15 @@
    "title": "Solved: Bounces 29 Nov: 9 in one day (overall 5.2%)",
    "detail": "Checked 3 Dec: no message sent on 1, 2 or 3 Dec (146 sends) is marked bounced, and the overall rate is 4.3% (56 of 1291), under the 5% limit. Most bounces came from the old founder list. Reopen if the rate passes 5% again or more than 2 bounce in a day.",
    "ref": "I0122"
+  },
+  {
+   "id": "J2378",
+   "at": "2026-12-03T20:14:41+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: reoon verification call failed",
+   "detail": "Checked 3 Dec: no new occurrence since 17 Nov, the fix (PR 17) has been live since 23 Nov, and Reoon verification worked on the Mac today. The 2 Dec research workflow log has no HTTP 401. Rotating the old key is still open under I0025.",
+   "ref": "I0010"
   }
  ]
 }

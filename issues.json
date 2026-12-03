@@ -553,12 +553,12 @@
    "severity": "error",
    "title": "Bounce rate 5.9% (9 of 153), 2 more bounces on 21 Nov",
    "detail": "Bounced today: M0128 savin@outerbounds.com (14:53 IST), M0134 vishnu@innerfit.me (15:07 IST); 7 on 20 Nov. Total 9 bounced of 153 sent = 5.9%, above the 5% limit. Cause: guess/unverified founder addresses while Reoon credits are spent (I0016). Remedy: hold guess/catch-all addresses in the founder queue until credits reset; send only verified/published ones. Bounced addresses are suppressed.",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-21T20:12:12+05:30",
    "last_seen": "2026-11-21T20:12:12+05:30",
    "count": 1,
-   "remedy": "Corrected cause: these are not guessed addresses. 11 of the 13 bounces are founder-list addresses imported as verified from an earlier check with unknown method and date (11 of 181 first emails, 6.1%). Every queued email has that same grade, so holding guesses would not help. Shlok to decide: pause the founder campaign until the list is re-checked, or carry on over the 5% limit.",
-   "resolved_at": null
+   "remedy": "Checked 3 Dec: no message sent on 1, 2 or 3 Dec (146 sends) is marked bounced, and the overall rate is 4.3% (56 of 1291), under the 5% limit. Most bounces came from the old founder list. Reopen if the rate passes 5% again or more than 2 bounce in a day.",
+   "resolved_at": "2026-12-03T20:14:31+05:30"
   },
   {
    "id": "I0041",

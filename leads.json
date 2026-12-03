@@ -326633,13 +326633,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 74,
-    "research": null,
-    "total": 74,
+    "research": 33,
+    "total": 49,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -326649,15 +326649,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "redBus product manager wants 2-3 yrs hands-on B2C product with several launches, engineer plus MBA preferred; you have neither.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Own booking funnel, personalisation, A/B testing; multiple B2C launches 'a must'. SQL matches; InsuranceDekho internship and ticketing app do not cover it.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:42:12+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -326681,9 +326683,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 74"
+    },
+    {
+     "at": "2026-12-03T09:42:12+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 49: rejected (Requires 2-3 years hands-on consumer product management with multiple B2C launches)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:42:12+05:30",
+   "reject_reason": "Requires 2-3 years hands-on consumer product management with multiple B2C launches"
   },
   {
    "id": "L2359",

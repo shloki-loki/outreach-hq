@@ -21725,6 +21725,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 156 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2415",
+   "at": "2026-12-04T00:21:24+05:30",
+   "by": "claude",
+   "kind": "note",
+   "title": "Night check 4 Dec: nothing old queued; Mac looks updated",
+   "detail": "4 Dec 00:20 IST check. The Mac's 00:05 run happened (inbox scan) but queued no followup-v1 messages, unlike 3 Dec when it queued 64 at 00:05. The 64 threads pulled back on 3 Dec are eligible again under the old code, so an empty queue points to the Mac now running main, where every template is off. Nothing approved or sending; nothing sent since 3 Dec 08:14. The 07:50 check stays on as a last confirmation.",
+   "ref": ""
   }
  ]
 }

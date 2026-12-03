@@ -329218,13 +329218,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 65,
-    "research": null,
-    "total": 65,
+    "research": 18,
+    "total": 37,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -329235,15 +329235,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "Cashfree payment gateway product ops asks 5-6 yrs in production support and monitoring, and manages an ops and SRE team.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. 5-6 yrs; Prometheus/Grafana/Datadog; manages Product Ops and SRE staff.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:42:28+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -329267,9 +329269,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 65"
+    },
+    {
+     "at": "2026-12-03T09:42:28+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 37: rejected (Requires 5-6 years in product operations or production support)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30"
+   "updated_at": "2026-12-03T09:42:28+05:30",
+   "reject_reason": "Requires 5-6 years in product operations or production support"
   },
   {
    "id": "L2387",

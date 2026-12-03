@@ -21293,6 +21293,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 149 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2367",
+   "at": "2026-12-03T20:14:05+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Sending M0436 failed",
+   "detail": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
+   "ref": "I0102"
   }
  ]
 }

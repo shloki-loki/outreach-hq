@@ -1421,12 +1421,12 @@
    "severity": "error",
    "title": "Sending M0436 failed",
    "detail": "SMTPServerDisconnected: Connection unexpectedly closed: The read operation timed out",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-24T11:43:09+05:30",
    "last_seen": "2026-11-24T11:43:09+05:30",
    "count": 1,
-   "remedy": "Cause: Gmail SMTP connection dropped mid-send (read timeout). The email did not leave. The 24 Nov 17:52 update (PR 20) re-queued lost sends as approved with up to 3 tries; M0436 is approved again and will go in a later send run. Nothing for Shlok.",
-   "resolved_at": null
+   "remedy": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
+   "resolved_at": "2026-12-03T20:14:05+05:30"
   },
   {
    "id": "I0103",

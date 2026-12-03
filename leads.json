@@ -326348,13 +326348,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 74,
-    "research": null,
-    "total": 74,
+    "research": 18,
+    "total": 40,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -326364,15 +326364,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "Qualcomm power and thermal program manager needs 5+ yrs in semiconductors and an electronics systems background in SoCs.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Required: 5+ yrs semiconductor/wireless and direct semiconductor experience (a lower 2+ yrs minimum is also printed). No profile fact covers SoC programs.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:42:06+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -326396,9 +326398,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 74"
+    },
+    {
+     "at": "2026-12-03T09:42:06+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 40: rejected (Requires 5+ years in semiconductor or wireless product development and program management)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:42:06+05:30",
+   "reject_reason": "Requires 5+ years in semiconductor or wireless product development and program management"
   },
   {
    "id": "L2356",

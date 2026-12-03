@@ -21095,6 +21095,15 @@
    "title": "Work W0196: done",
    "detail": "25 followup1 drafts queued for approval; 128 second follow-ups held",
    "ref": "M1837-M1861"
+  },
+  {
+   "id": "J2345",
+   "at": "2026-12-03T11:54:04+05:30",
+   "by": "follow-up",
+   "kind": "note",
+   "title": "128 second follow-ups held; follow-up.md and voice.md disagree",
+   "detail": "follow-up.md still says one follow-up only (27 Nov); voice.md, settings.toml and the code allow two (Shlok, 2 Dec). Held all 128 followup2 for Shlok's decision. Also not drafted: L0688 Podeum, L0708 Peptris, L0714 HappiDoc, L0724 Central Park, L0726 Ashoka (address on a different company domain). M1846, M1848, M1853 contain a phrase beyond profile.toml facts; no CLI to withdraw, see lead notes, edit before approving.",
+   "ref": ""
   }
  ]
 }

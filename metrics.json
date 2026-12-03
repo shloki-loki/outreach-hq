@@ -1071,6 +1071,59 @@
    "to_approve": 41,
    "followups_due": 149,
    "new_leads_7d": 387
+  },
+  "2026-12-04": {
+   "leads_total": 2514,
+   "by_status": {
+    "applied": 27,
+    "closed": 5,
+    "new": 1136,
+    "contacted": 163,
+    "rejected": 906,
+    "replied": 20,
+    "skipped": 4,
+    "qualified": 73,
+    "followup_due": 156,
+    "interview": 2,
+    "to_approve": 22
+   },
+   "by_source": {
+    "linkedin_post": 58,
+    "greenhouse": 18,
+    "lever": 12,
+    "ashby": 21,
+    "linkedin": 1052,
+    "instahyre": 251,
+    "yc": 52,
+    "founder_reoutreach": 983,
+    "naukri": 29,
+    "hiringcafe": 36,
+    "manual": 2
+   },
+   "by_tier": {
+    "1 - Strategy & Ops": 1476,
+    "2 - Product / Program / BD": 913,
+    "4 - Other": 4,
+    "3 - APM / Analyst": 119,
+    "?": 2
+   },
+   "qualified_total": 128,
+   "researched_total": 1075,
+   "with_email_total": 1047,
+   "emails_sent_total": 1291,
+   "emails_sent_today": 0,
+   "cold_sent_total": 648,
+   "people_replied": 23,
+   "bounces_total": 56,
+   "reply_rate": 0.035,
+   "bounce_rate": 0.043,
+   "applied_total": 33,
+   "referrals_sent": 0,
+   "interviews": 2,
+   "offers": 0,
+   "to_approve": 41,
+   "followups_due": 156,
+   "new_leads_7d": 327
   }
  }
 }

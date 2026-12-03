@@ -1024,15 +1024,15 @@
    "by_status": {
     "applied": 27,
     "closed": 5,
-    "new": 1142,
-    "contacted": 296,
-    "rejected": 895,
+    "new": 1130,
+    "contacted": 170,
+    "rejected": 906,
     "replied": 20,
     "skipped": 4,
-    "qualified": 73,
+    "qualified": 74,
+    "followup_due": 158,
     "interview": 2,
-    "to_approve": 14,
-    "followup_due": 30
+    "to_approve": 12
    },
    "by_source": {
     "linkedin_post": 58,
@@ -1054,9 +1054,9 @@
     "3 - APM / Analyst": 118,
     "?": 2
    },
-   "qualified_total": 127,
-   "researched_total": 1063,
-   "with_email_total": 1046,
+   "qualified_total": 128,
+   "researched_total": 1075,
+   "with_email_total": 1047,
    "emails_sent_total": 1291,
    "emails_sent_today": 6,
    "cold_sent_total": 648,
@@ -1069,7 +1069,7 @@
    "interviews": 2,
    "offers": 0,
    "to_approve": 15,
-   "followups_due": 30,
+   "followups_due": 158,
    "new_leads_7d": 381
   }
  }

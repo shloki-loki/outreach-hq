@@ -55282,6 +55282,34 @@
    "reply": null,
    "email_version": "v2",
    "attached": ""
+  },
+  {
+   "id": "M1836",
+   "lead_id": "L2349",
+   "contact_id": "C1",
+   "to": "vignesh@scapia.cards",
+   "to_name": "Vignesh Narayanan",
+   "kind": "cold",
+   "subject": "travel product at Scapia",
+   "body": "Hi Vignesh,\n\nCongrats on Scapia's $63M raise in May. With flight bookings up nearly 6x and hotel bookings about 8x in a year, your travel flows are carrying a lot more people, so the Product Manager role on the Travel team caught my eye.\n\nI'm Shlok, I spent the last year in strategy and operations at Ola Electric. In that role at Scapia, I could own one booking funnel, from finding where people drop off to shipping the fix. For Alcheringa, IIT Guwahati's festival, I built the ticketing portal and app, and ticket sales rose 300% year on year.\n\nWhich part of booking is hardest to get right at the moment?\n\nShlok\n",
+   "status": "draft",
+   "email_status": "verified",
+   "speculative": false,
+   "hook": "Scapia raised $63M in May 2026 and said flight bookings grew nearly 6x and hotel bookings about 8x over the previous year",
+   "hook_source": "https://techcrunch.com/2026/05/20/indian-travel-fintech-scapia-more-than-doubles-valuation-to-over-500m-in-a-year/",
+   "play": "question",
+   "promise": "",
+   "playbook": "v2",
+   "attach_resume": false,
+   "created_at": "2026-12-03T10:44:34+05:30",
+   "created_by": "send-track",
+   "approved_at": null,
+   "sending_at": null,
+   "sent_at": null,
+   "message_id": null,
+   "thread_parent": null,
+   "error": null,
+   "reply": null
   }
  ]
 }

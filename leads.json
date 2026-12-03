@@ -326897,9 +326897,15 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "re-checked: posting is still live"
+    },
+    {
+     "at": "2026-12-03T10:44:34+05:30",
+     "actor": "send-track",
+     "event": "drafted",
+     "detail": "cold email to Vignesh Narayanan awaiting approval"
     }
    ],
-   "updated_at": "2026-12-03T09:43:53+05:30",
+   "updated_at": "2026-12-03T10:44:34+05:30",
    "reject_reason": null
   },
   {

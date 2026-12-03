@@ -325729,8 +325729,8 @@
    "key": "scapia|product manager|bengaluru",
    "type": "job",
    "company": "Scapia",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "scapia.cards",
+   "company_url": "https://www.scapia.cards",
    "company_linkedin": "",
    "company_note": "",
    "title": "Product Manager",
@@ -325763,13 +325763,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no Scapia product manager figure found 3 Dec 2026 (AmbitionBox refused fetch, Levels.fyi has no Scapia page)",
     "fit": "Unknown"
    },
    "score": {
     "rules": 80,
-    "research": null,
-    "total": 80,
+    "research": 62,
+    "total": 69,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -325780,15 +325780,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Product Manager on Scapia's travel team ($63M raised May 2026, ~250 staff); asks 2-4 yrs, startups or analytics count; pay unknown; your PM work is early.",
+    "fit_notes": "Posting read on LinkedIn's logged-out page 3 Dec 2026, open, 200+ applicants. Asks 2-4 yrs in product, consulting, analytics, startups, software or related; own problems end to end, funnels, PRDs, launches. Matches: InsuranceDekho technical product intern (Flask API and Chrome extension, 40% faster responses); Alcheringa ticketing portal and app (300% YoY ticket sales); Ola dispatch lotting algorithm (O2D 32 to 14 days); SQL. Gaps: 1.3 yrs against a 2 yr floor; no full-time PM title; no travel or fintech product ownership.",
+    "pay_notes": "No company-and-title evidence. Do not assume it clears Rs 24.5 LPA fixed.",
+    "culture_notes": "TechCrunch 20 May 2026: $63M led by General Catalyst, valuation over $500M per a source, about 250 employees, founded 2022 by ex-Flipkart Anil Goteti. Glassdoor 3.7 from 13 reviews; AmbitionBox 4.5 from 3 reviews (both seen via search summaries; small samples, some recent low reviews cite limited progression). Skift 9 Jul 2026: FY25 net loss $8.8M.",
+    "hook": "Scapia said in May 2026 that flight bookings on its platform grew nearly 6x and hotel bookings about 8x over the previous year, alongside its $63M raise led by General Catalyst.",
+    "hook_source": "https://techcrunch.com/2026/05/20/indian-travel-fintech-scapia-more-than-doubles-valuation-to-over-500m-in-a-year/",
+    "researched_at": "2026-12-03T09:42:49+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "qualified",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -325812,9 +325814,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 80"
+    },
+    {
+     "at": "2026-12-03T09:42:49+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 69: qualified"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:42:49+05:30",
+   "reject_reason": null
   },
   {
    "id": "L2350",

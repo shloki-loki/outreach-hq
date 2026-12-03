@@ -114245,9 +114245,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114340,9 +114341,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Dhananjay Mishra queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -114462,9 +114469,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114581,9 +114589,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Umang Rustagi queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -114876,9 +114890,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -114965,9 +114980,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Movin Jain queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115074,9 +115095,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [
     {
@@ -115163,9 +115185,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Shashvat Nakrani queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115272,9 +115300,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [
     {
@@ -115361,9 +115390,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Pritesh Kumar queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115496,9 +115531,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -115603,9 +115639,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Ravi Gupta queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115842,9 +115884,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -115883,9 +115926,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Rajeshree Deotalu queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -116005,9 +116054,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116100,9 +116150,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Deepak Kharol queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -116365,9 +116421,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116436,9 +116493,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Shridhar Laddha queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -116558,9 +116621,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116653,9 +116717,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Manish Chowdhary queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -116762,9 +116832,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -116833,9 +116904,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Jasbir S Juneja queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -117092,9 +117169,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117187,9 +117265,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Namita Goel queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -117440,9 +117524,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117511,9 +117596,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Renuka Prasad queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -117633,9 +117724,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117716,9 +117808,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Rohit Patel queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -117812,9 +117910,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -117853,9 +117952,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Naveen Kukreja queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -117988,9 +118093,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -118089,9 +118195,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Shridhar Narayanan queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -118198,9 +118310,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -118263,9 +118376,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Tushar Vyas queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -118372,9 +118491,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -118437,9 +118557,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Krishnan Vishwanathan queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -118533,9 +118659,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -118574,9 +118701,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Mousumi Kapoor queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -118683,9 +118816,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -118748,9 +118882,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Sameer Shariff queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119000,9 +119140,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -119041,9 +119182,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Gururaj Potnis queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119163,9 +119310,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -119240,9 +119388,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Jai Anand queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119349,9 +119503,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -119414,9 +119569,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Anirudh Mittal queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119510,9 +119671,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -119551,9 +119713,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Jayant Sitaram Karve queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119699,9 +119867,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C3",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -119806,9 +119975,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Rama Tadepalli queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -119928,9 +120103,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -120011,9 +120187,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Shadman Anwer queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -120277,9 +120459,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -120360,9 +120543,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Vivek Mohindra queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -120482,9 +120671,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -120565,9 +120755,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Tony Kernan queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -120661,9 +120857,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -120702,9 +120899,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Ashutosh Kumar queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -120811,9 +121014,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -120876,9 +121080,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Amarjit Bakshi queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -121024,9 +121234,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -121107,9 +121318,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Pranay Gupta queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -121203,9 +121420,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -121244,9 +121462,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Sid Yog queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -121353,9 +121577,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -121400,9 +121625,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Vivek Srivastava queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -121522,9 +121753,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C1",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -121575,9 +121807,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Rajesh Mirjankar queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -121697,9 +121935,10 @@
    ],
    "referrals": [],
    "followup": {
-    "due": false,
-    "kind": null,
-    "since": null
+    "due": true,
+    "kind": "followup1",
+    "contact_id": "C2",
+    "since": "2026-12-03T07:45:17+05:30"
    },
    "notes": [],
    "timeline": [
@@ -121750,9 +121989,15 @@
      "actor": "campaign",
      "event": "drafted",
      "detail": "followup1 to Ishpreet Singh Gandhi queued (template)"
+    },
+    {
+     "at": "2026-12-03T07:45:17+05:30",
+     "actor": "follow-up",
+     "event": "followup_due",
+     "detail": "followup1 is due"
     }
    ],
-   "updated_at": "2026-12-03T00:05:22+05:30",
+   "updated_at": "2026-12-03T07:45:17+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

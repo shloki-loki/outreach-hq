@@ -340459,13 +340459,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 75,
-    "research": null,
-    "total": 75,
+    "research": 15,
+    "total": 39,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -340475,15 +340475,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "Accenture corporate strategy role asks 10+ years total and 3-5 in strategy or consulting; far beyond your 1.3 years.",
+    "fit_notes": "Read from Accenture's Workday posting data on 3 Dec 2026: 10+ yrs total, 3-5 in strategy or consulting, MBA preferred.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:41:56+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -340507,9 +340509,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "hiringcafe: rule score 75"
+    },
+    {
+     "at": "2026-12-03T09:41:56+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 39: rejected (Posting requires 10+ years of total work experience)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30"
+   "updated_at": "2026-12-03T09:41:56+05:30",
+   "reject_reason": "Posting requires 10+ years of total work experience"
   }
  ]
 }

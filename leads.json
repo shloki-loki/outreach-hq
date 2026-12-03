@@ -325845,7 +325845,7 @@
    "posted_at": "2026-12-02T12:05:21+00:00",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
-   "open": true,
+   "open": false,
    "jd": "Job Title: Product Manager \n Experience: 2–4 Years\n Employment Type: Full-time\n Location: Bengaluru\n About TapMind \n TapMind is a forward-thinking AdTech company operating at the intersection of innovation, intelligence, and growth. We empower publishers and advertisers by blending creativity, data, and technology to deliver meaningful results. TapMind offers solutions in Marketplace, Ad Platform, User Growth, and App Publishing to simplify complexity, maximize yield, and drive measurable impact. Our vision is to be the synonym of growth for digital publishers across Asia & the Middle East, fostering innovation, collaboration, and better user experiences. At TapMind, growth isn’t just an outcome; it's embedded in our DNA, helping partners tap into what's next.\n For more details, please visit: tapmind.com \n Overview \n We are hiring a Product Manager who is deeply technical and measured by what ships and works.\n At TapMind, the quality of a product is set long before the first line of code. A precise specification gives engineers, and the AI agents they work with, what they need to build the right thing, first time. A vague one cannot be rescued by great engineering. You will own that quality, from the spec to the release and through to the results.\n The founders set the product vision and direction. You will work with a co-founder daily, who will guide you through the adtech domain as you go. Your job is to turn that direction into shipped, measurable outcomes.\n Key Responsibilities \n Write specifications engineers can build from. Define behaviour, edge cases, failure modes, constraints and acceptance criteria clearly enough that there is little left to guess.\n Own delivery end to end. Take features from idea to production: plan the work, unblock the team, make scope decisions quickly and ship on time.\n Own quality at release. Define test scenarios and release criteria, validate builds against the spec and run the post-release check.\n Let data lead your decisions. Query and analyse data yourself to validate problems, measure impact and catch regressions early.\n Work AI-first. Use AI every day to draft and pressure-test specs, prototype, analyse data and keep documentation current, always applying your own judgment.\n Keep documentation accurate and alive. Specs, product docs and changelogs should be something the team trusts and builds on.\n Bring the field into the product. Turn feedback from publishers, support, ops and sales into clear, prioritised work.\n What Success Looks Like \n Engineers rarely have to come back with basic questions, because the specs already answer them.\n Releases ship on plan and behave as specified in production.\n The team makes product decisions from data, and you are often the one bringing it.\n Specs, docs and changelogs are current without a scramble.\n Within your first year, you own a meaningful part of the product roadmap's delivery with minimal supervision.\n You Will Thrive Here If You \n Have 2 to 4 years of product management experience. For each product on your resume, tell us what it was, the technology behind it, what you owned, and what shipped.\n Are technically strong, and your resume shows it. We want to see specifics: the systems, APIs, platforms or data pipelines you worked with, the technical decisions you made or influenced, and the tools you used (for example SQL, Postman, logs, analytics or debugging tools). Prior engineering experience is a plus.\n Come from advertising, ad tech, marketing technology or a related space, or you learn new domains fast. Adtech depth is not required, and we will help you build it.\n Write with exceptional clarity. An engineer or an AI agent should be able to implement your spec correctly the first time.\n Are comfortable with data: SQL, dashboards, quick analyses and prototypes.\n Use AI tools daily in your own work and can show how.\n Take ownership of results, including when they go wrong.\n Verify before you trust, whether it comes from an AI tool or from us.\n Bonus Pointers \n Exposure to SDKs, ad servers, mediation or header bidding.\n Experience with high-volume products.\n Experience defining success criteria for ML or AI-driven features.\n Familiarity with Asian markets and their diversity of devices and networks.\n Why TapMind \n Real ownership from day one. You own outcomes, not tickets.\n Daily access to a co-founder. Direct context, fast decisions and a short path from idea to production.\n AI-native from the ground up. Help define how product and engineering work together in the AI era, instead of inheriting a legacy process.\n A clear ambition in a large, fast-growing market. Asia is where we focus.",
    "exp_min": 2.0,
    "exp_max": 4.0,
@@ -325856,13 +325856,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 74,
-    "research": null,
-    "total": 74,
+    "research": 20,
+    "total": 42,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -325872,15 +325872,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "TapMind product manager role is closed to applications on LinkedIn; it asked 2-4 years of technical product work.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Marked 'No longer accepting applications'.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:42:01+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -325904,9 +325906,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 74"
+    },
+    {
+     "at": "2026-12-03T09:42:01+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 42: rejected (Posting no longer accepting applications)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:42:01+05:30",
+   "reject_reason": "Posting no longer accepting applications"
   },
   {
    "id": "L2351",

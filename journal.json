@@ -21563,6 +21563,15 @@
    "title": "Diagnosis: 128 second follow-ups held: instructions disagree",
    "detail": "Shlok decides one follow-up or two. Then update follow-up.md (or voice.md, settings.toml and the code) to match.",
    "ref": "I0144"
+  },
+  {
+   "id": "J2397",
+   "at": "2026-12-03T20:16:04+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Drafts waiting more than 3 days for approval",
+   "detail": "Shlok approves, edits or skips them on the Approvals page, oldest first.",
+   "ref": "I0145"
   }
  ]
 }

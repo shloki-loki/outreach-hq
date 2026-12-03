@@ -1617,12 +1617,12 @@
    "severity": "error",
    "title": "Sending M0921 failed",
    "detail": "SMTPServerDisconnected: Connection unexpectedly closed: The read operation timed out",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-27T16:01:28+05:30",
    "last_seen": "2026-11-27T16:01:28+05:30",
    "count": 1,
-   "remedy": "Cause: Gmail SMTP read timeout at 16:01 on 27 Nov, same as I0115. M0921 (sumit@neuraldefend.com) is back to approved, not sent, and will go on the next run after the daily cap resets. Recurring SMTP timeouts: consider a retry with backoff in the sender.",
-   "resolved_at": null
+   "remedy": "Verified 3 Dec: M0921 shows sent (28 Nov 13:18).",
+   "resolved_at": "2026-12-03T20:14:25+05:30"
   },
   {
    "id": "I0117",

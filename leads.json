@@ -247752,9 +247752,21 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Ashwin Srinivasan: ashwin.srinivasan@moengage.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-03T10:43:05+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Pushkar Dongare: pushkar.dongare@moengage.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-03T10:43:05+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Ashwin Srinivasan: ashwin.srinivasan@moengage.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-02T10:52:03+05:30",
+   "updated_at": "2026-12-03T10:43:05+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

@@ -20960,6 +20960,15 @@
    "title": "Solved: Manual 'scout' refresh on the Mac runs over 30 minutes",
    "detail": "Run finished with exit 0 after roughly 18 minutes (6 new, 14 minus 6 = 8 updated; instahyre 429 twice). Slow, not hung. Start it with a longer or background timeout.",
    "ref": "I0140"
+  },
+  {
+   "id": "J2330",
+   "at": "2026-12-03T09:47:12+05:30",
+   "by": "lead-scout",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "12 researched, 1 qualified (L2349 Scapia PM), 11 rejected, 2 emails found (Reoon-verified first-name mailboxes). L1610 Hevo re-verified; 1 of the stale list only, PhonePe 429. Source refresh: 6 new, instahyre 429 twice. Naukri 403, Apify skipped (over cap). Code fast-forwarded to c7c7f8cd.",
+   "ref": ""
   }
  ]
 }

@@ -21320,6 +21320,15 @@
    "title": "Solved: Sending M0438 failed",
    "detail": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
    "ref": "I0104"
+  },
+  {
+   "id": "J2370",
+   "at": "2026-12-03T20:14:15+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Sending M0115 failed",
+   "detail": "Verified 3 Dec: M0115 shows sent (26 Nov 14:10).",
+   "ref": "I0107"
   }
  ]
 }

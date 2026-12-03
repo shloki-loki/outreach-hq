@@ -20825,6 +20825,15 @@
    "title": "Follow-ups: 6 queued",
    "detail": "generic follow-up template",
    "ref": "M1830"
+  },
+  {
+   "id": "J2315",
+   "at": "2026-12-03T07:45:34+05:30",
+   "by": "send-track/send",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "outside the sending window; 6 approved email(s) wait for the next run",
+   "ref": ""
   }
  ]
 }

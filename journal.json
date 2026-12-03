@@ -20798,6 +20798,15 @@
    "title": "Template followup-v1 stopped",
    "detail": "64 approved emails pulled back before sending",
    "ref": "M1766"
+  },
+  {
+   "id": "J2312",
+   "at": "2026-12-03T07:41:25+05:30",
+   "by": "claude",
+   "kind": "fix",
+   "title": "Pulled back 64 old follow-ups the Mac queued overnight",
+   "detail": "3 Dec 07:40 IST check (Shlok, 2 Dec: keep sending paused). The Mac still runs its old checkout with followup-v1 on: at 00:05 it queued 64 template follow-ups (followup1, approved by template, none sent). Ran campaign stop --template followup-v1: 64 pulled back, marked skipped. Nothing Shlok approved himself was touched; no other approved emails. Risk left: the old code's daily cap (70) counts these, so the Mac can still queue up to 6 more and send them from 08:00. Fix: git pull in the Mac's outreach-hq folder (main has every template off since PR #32).",
+   "ref": "followup-v1"
   }
  ]
 }

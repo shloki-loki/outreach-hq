@@ -67,7 +67,7 @@
    "opened_at": "2026-11-13T20:13:19+05:30",
    "last_seen": "2026-11-16T22:04:32+05:30",
    "count": 4,
-   "remedy": "Still happening on 2 Dec: as of 20:24 IST, Track and send had no scheduled run since 03:29 IST (hourly slots 08:20-19:20 missed) and Lead scout none since 23:35 IST on 1 Dec (07:10, 12:10, 17:10 missed), so lead-scout/scrape is about 20 hours old against an 8 hour limit. All runs that did happen succeeded. Options for Shlok: let the Mac trigger 'gh workflow run cycle.yml' and 'scout.yml' at fixed times, or a free external cron calling workflow_dispatch.",
+   "remedy": "Still happening on 3 Dec: at 20:13 IST lead-scout/scrape was last run at 09:46 (about 10.5 h, limit 8 h). GitHub ran Lead scout once (04:51 IST) and Track and send once (06:38 IST) all day; every run that did happen succeeded. Options for Shlok: let the Mac trigger scout.yml and cycle.yml at fixed times, or a free external cron calling workflow_dispatch.",
    "resolved_at": null
   },
   {

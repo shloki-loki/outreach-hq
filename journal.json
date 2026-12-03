@@ -21419,6 +21419,15 @@
    "title": "Solved: Inbox scan failed",
    "detail": "Today's 18:15 timeout: the Mac woke from sleep at 18:14:46 (lid opened, battery 11%) and the scan ran about a minute later. The next runs from 18:25 to 20:05 all succeeded. It can recur right after a wake; a retry in the inbox scan would stop the noise.",
    "ref": "I0106"
+  },
+  {
+   "id": "J2381",
+   "at": "2026-12-03T20:14:50+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: GitHub scheduled workflows run hours late or are dropped",
+   "detail": "Still happening on 3 Dec: at 20:13 IST lead-scout/scrape was last run at 09:46 (about 10.5 h, limit 8 h). GitHub ran Lead scout once (04:51 IST) and Track and send once (06:38 IST) all day; every run that did happen succeeded. Options for Shlok: let the Mac trigger scout.yml and cycle.yml at fixed times, or a free external cron calling workflow_dispatch.",
+   "ref": "I0005"
   }
  ]
 }

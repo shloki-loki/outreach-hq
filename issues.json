@@ -1929,7 +1929,7 @@
    "opened_at": "2026-12-03T03:55:29+05:30",
    "last_seen": "2026-12-03T03:55:29+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: Gemini returned HTTP 503 (model overloaded) in the 3 Dec 03:50-04:00 run. No PDF exists yet. Re-run resume-tailor for this lead; a code fix would retry 503s after a pause.",
    "resolved_at": null
   },
   {

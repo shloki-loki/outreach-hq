@@ -21473,6 +21473,15 @@
    "title": "Diagnosis: could not tailor the resume for L2254",
    "detail": "Cause: Gemini returned HTTP 503 (model overloaded) in the 3 Dec 03:50-04:00 run. No PDF exists yet. Re-run resume-tailor for this lead; a code fix would retry 503s after a pause.",
    "ref": "I0137"
+  },
+  {
+   "id": "J2387",
+   "at": "2026-12-03T20:15:13+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: could not tailor the resume for L0109",
+   "detail": "Cause: Gemini returned HTTP 503 (model overloaded) in the 3 Dec 03:50-04:00 run. No PDF exists yet. Re-run resume-tailor for this lead; a code fix would retry 503s after a pause.",
+   "ref": "I0138"
   }
  ]
 }

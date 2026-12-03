@@ -325813,6 +325813,19 @@
      "confidence": 0,
      "why": "Product person at Scapia seen in search results around a product launch and a product hiring repost; reporting line for this role not confirmed",
      "found_at": "2026-12-03T09:43:09+05:30"
+    },
+    {
+     "id": "C2",
+     "name": "Rajesh S.",
+     "title": "Building HR at Scapia",
+     "role_type": "recruiter",
+     "linkedin_url": "https://in.linkedin.com/in/rajesh-s-4562aa33",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "HR lead at Scapia per LinkedIn search result title",
+     "found_at": "2026-12-03T09:43:14+05:30"
     }
    ],
    "referrals": [],
@@ -325840,9 +325853,15 @@
      "actor": "email-finder",
      "event": "contact_added",
      "detail": "Vignesh Narayanan (hiring_manager)"
+    },
+    {
+     "at": "2026-12-03T09:43:14+05:30",
+     "actor": "email-finder",
+     "event": "contact_added",
+     "detail": "Rajesh S. (recruiter)"
     }
    ],
-   "updated_at": "2026-12-03T09:43:09+05:30",
+   "updated_at": "2026-12-03T09:43:14+05:30",
    "reject_reason": null
   },
   {

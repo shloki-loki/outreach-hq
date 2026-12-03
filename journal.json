@@ -21527,6 +21527,15 @@
    "title": "38 qualified leads have no contact person",
    "detail": "3 Dec 20:15: 38 of 128 qualified-stage leads have no contacts; 27 still open, 32 last updated before 1 Dec, 9 already applied to. By source: linkedin 26, instahyre 7, greenhouse 2, manual 2, lever 1. Amazon accounts for 7.",
    "ref": "I0143"
+  },
+  {
+   "id": "J2393",
+   "at": "2026-12-03T20:15:35+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "128 second follow-ups held: instructions disagree",
+   "detail": "3 Dec: .claude/agents/follow-up.md allows one follow-up (27 Nov); config/voice.md, settings.toml and the code allow two (2 Dec). The follow-up agent held all 128 second follow-ups. Shlok to decide, then align follow-up.md.",
+   "ref": "I0144"
   }
  ]
 }

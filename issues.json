@@ -2001,6 +2001,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0144",
+   "key": "supervisor:128 second follow-ups held: instructions disagree",
+   "agent": "supervisor",
+   "severity": "warn",
+   "title": "128 second follow-ups held: instructions disagree",
+   "detail": "3 Dec: .claude/agents/follow-up.md allows one follow-up (27 Nov); config/voice.md, settings.toml and the code allow two (2 Dec). The follow-up agent held all 128 second follow-ups. Shlok to decide, then align follow-up.md.",
+   "status": "open",
+   "opened_at": "2026-12-03T20:15:35+05:30",
+   "last_seen": "2026-12-03T20:15:35+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

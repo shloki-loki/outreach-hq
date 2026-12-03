@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T02:45:14+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 5 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 5
-   }
-  },
-  {
    "at": "2026-11-30T02:45:23+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3616,6 +3603,19 @@
    "ok": true,
    "summary": "12 researched, 1 qualified (L2349 Scapia PM), 11 rejected, 2 emails found (Reoon-verified first-name mailboxes). L1610 Hevo re-verified; 1 of the stale list only, PhonePe 429. Source refresh: 6 new, instahyre 429 twice. Naukri 403, Apify skipped (over cap). Code fast-forwarded to c7c7f8cd.",
    "stats": {}
+  },
+  {
+   "at": "2026-12-03T10:05:22+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 158 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 158
+   }
   }
  ]
 }

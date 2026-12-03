@@ -1845,7 +1845,7 @@
    "opened_at": "2026-12-02T04:59:53+05:30",
    "last_seen": "2026-12-02T04:59:53+05:30",
    "count": 1,
-   "remedy": "Cause: Gemini returned a cut-off JSON reply for L0004 at 04:59 on 2 Dec; 13 other resumes in the same run worked. No L0004 PDF exists yet. Re-run resume-tailor for L0004; if it repeats, raise the reply length limit or retry on unparseable JSON.",
+   "remedy": "Still no PDF for L0004 on 3 Dec. Re-run resume-tailor; if it repeats, raise the reply length limit and retry on unparsable JSON.",
    "resolved_at": null
   },
   {

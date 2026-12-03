@@ -21491,6 +21491,15 @@
    "title": "Diagnosis: could not tailor the resume for L0364",
    "detail": "Cause: Gemini's reply for L0364 was cut off mid-JSON (same pattern as I0132). No PDF exists yet. Re-run resume-tailor; if it repeats, raise the reply length limit and retry on unparsable JSON.",
    "ref": "I0139"
+  },
+  {
+   "id": "J2389",
+   "at": "2026-12-03T20:15:22+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: could not tailor the resume for L0004",
+   "detail": "Still no PDF for L0004 on 3 Dec. Re-run resume-tailor; if it repeats, raise the reply length limit and retry on unparsable JSON.",
+   "ref": "I0132"
   }
  ]
 }

@@ -21455,6 +21455,15 @@
    "title": "Diagnosis: Follow-ups send without Shlok reading them, and Skip does not stop them",
    "detail": "3 Dec 20:15: every template is active=false, the Mac checkout is at c7c7f8cd and no message is waiting as approved. 64 old follow-ups were pulled back at 07:40; 6 more went out 08:05-08:14. Not yet observed: that the 00:05 run on 4 Dec queues nothing. Resolve after that run. The Skip behaviour was not retested.",
    "ref": "I0136"
+  },
+  {
+   "id": "J2385",
+   "at": "2026-12-03T20:15:05+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: lead list crashes: L2345/L2346 have empty pay",
+   "detail": "Still crashing on 3 Dec at 20:12 (KeyError 'fit' at outreach/cli.py line 58). Fix in a coding session: use (lead.get('pay') or {}).get('fit') in cmd_lead_list, and save a complete pay object in addManualJob (web/app/actions.js).",
+   "ref": "I0133"
   }
  ]
 }

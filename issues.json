@@ -1859,7 +1859,7 @@
    "opened_at": "2026-12-02T09:38:21+05:30",
    "last_seen": "2026-12-02T09:38:21+05:30",
    "count": 1,
-   "remedy": "Cause found: the website's add-a-job action (web/app/actions.js line 228, addManualJob) saves pay as {}, and cli.py line 58 reads lead['pay']['fit']. Still crashing at 20:2x on 2 Dec (L2345 Cashfree, L2346 River). Fix: use lead.get('pay', {}).get('fit', '') in cli.py and have the website write a full pay object; needs a branch and pull request.",
+   "remedy": "Still crashing on 3 Dec at 20:12 (KeyError 'fit' at outreach/cli.py line 58). Fix in a coding session: use (lead.get('pay') or {}).get('fit') in cmd_lead_list, and save a complete pay object in addManualJob (web/app/actions.js).",
    "resolved_at": null
   },
   {

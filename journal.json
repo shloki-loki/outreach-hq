@@ -21446,6 +21446,15 @@
    "title": "Diagnosis: Sending M1448 failed (30 Nov 18:11)",
    "detail": "Still failed on 3 Dec. Press Skip, not Retry: this is a followup1 with the old followup-v1 wording, which has since been switched off because replies said it read as AI-written. The automatic retry covers cold emails only.",
    "ref": "I0128"
+  },
+  {
+   "id": "J2384",
+   "at": "2026-12-03T20:15:01+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Follow-ups send without Shlok reading them, and Skip does not stop them",
+   "detail": "3 Dec 20:15: every template is active=false, the Mac checkout is at c7c7f8cd and no message is waiting as approved. 64 old follow-ups were pulled back at 07:40; 6 more went out 08:05-08:14. Not yet observed: that the 00:05 run on 4 Dec queues nothing. Resolve after that run. The Skip behaviour was not retested.",
+   "ref": "I0136"
   }
  ]
 }

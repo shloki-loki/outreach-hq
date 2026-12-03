@@ -21554,6 +21554,15 @@
    "title": "Diagnosis: 38 qualified leads have no contact person",
    "detail": "Run people-finder or add contacts by hand for the open ones not yet applied to; skip large-company leads (Amazon, Google) where only a portal application is realistic.",
    "ref": "I0143"
+  },
+  {
+   "id": "J2396",
+   "at": "2026-12-03T20:16:01+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: 128 second follow-ups held: instructions disagree",
+   "detail": "Shlok decides one follow-up or two. Then update follow-up.md (or voice.md, settings.toml and the code) to match.",
+   "ref": "I0144"
   }
  ]
 }

@@ -21797,6 +21797,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 156 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2423",
+   "at": "2026-12-04T02:46:20+05:30",
+   "by": "follow-up/track",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "inbox scan failed: abort: socket error: [SSL: BAD_LENGTH] bad length (_ssl.c:2406)",
+   "ref": ""
   }
  ]
 }

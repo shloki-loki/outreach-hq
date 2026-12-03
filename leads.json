@@ -119918,7 +119918,13 @@
     "kind": null,
     "since": null
    },
-   "notes": [],
+   "notes": [
+    {
+     "at": "2026-12-03T11:53:15+05:30",
+     "by": "follow-up",
+     "text": "Before approving M1848: delete ', which meant getting teams to change how they worked day to day' (not a recorded fact). Use: '...from scratch and cut stock-outs by 20%.'"
+    }
+   ],
    "timeline": [
     {
      "at": "2026-11-15T00:59:25+05:30",
@@ -119993,7 +119999,7 @@
      "detail": "followup1 email to Sameer Shariff awaiting approval"
     }
    ],
-   "updated_at": "2026-12-03T11:50:38+05:30",
+   "updated_at": "2026-12-03T11:53:15+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T03:25:20+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 5 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 5
-   }
-  },
-  {
    "at": "2026-11-30T03:25:29+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3622,6 +3609,19 @@
    "ok": true,
    "summary": "1 email drafted (M1836 Scapia), 0 referral notes (no connections matched), 3 application kits (Instawork, Gushwork, Tekion; pay/notice left NEEDS SHLOK); 12 leads not drafted (guess or catch-all address, or contact already has a waiting draft).",
    "stats": {}
+  },
+  {
+   "at": "2026-12-03T11:05:20+05:30",
+   "agent": "follow-up/track",
+   "ok": true,
+   "summary": "0 replies, 0 bounces, 158 follow-ups due",
+   "stats": {
+    "replies": 0,
+    "auto_replies": 0,
+    "bounces": 0,
+    "settled": 0,
+    "followups_due": 158
+   }
   }
  ]
 }

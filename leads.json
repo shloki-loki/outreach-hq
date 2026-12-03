@@ -206144,9 +206144,21 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "First Name": "Shlok",
+     "Last Name": "Agrawal",
+     "Email": "111shlokagrawal@gmail.com",
+     "Phone": "+91-9343806463",
+     "Resume/CV": "Attach the resume tailored to this job (the tailored PDF if it exists, else the base resume).",
+     "Cover Letter": "The Product Operations Analyst role is about taking manual work out of operations, which is the part I enjoy most. As a Technical Product Intern at InsuranceDekho, I built a Flask REST API with a Chrome extension that autofilled forms. It cut response times by 40% and saved 30 minutes each time.\n\nAt Ola Electric I owned production planning over Rs 200 Cr of inventory and 3-month rolling plans, and cut working capital by 40% in 2.5 months. I also built a lotting algorithm for truck dispatches that took order-to-delivery from 32 days to 14.\n\nI work in SQL, Excel, Python and Flask. At Instawork I'd start by finding where the data goes wrong or gets re-keyed by hand, and automate those steps first.",
+     "LinkedIn Profile": "https://www.linkedin.com/in/shlok-agrawal-iitg/",
+     "Website": "https://shlokagrawal-portfolio.vercel.app",
+     "What is your notice period in your current org?": "NEEDS SHLOK",
+     "What is your proficiency level in  SQL?": "NEEDS SHLOK (SQL is on your skills list; pick the level yourself)",
+     "Qualification and College?": "B.Tech, Electrical and Electronics Engineering, IIT Guwahati (2021-2025)"
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -206215,9 +206227,21 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 68 -> 72"
+    },
+    {
+     "at": "2026-12-03T10:52:53+05:30",
+     "actor": "send-track",
+     "event": "apply",
+     "detail": "kit_ready"
+    },
+    {
+     "at": "2026-12-03T10:52:53+05:30",
+     "actor": "send-track",
+     "event": "apply_kit",
+     "detail": "application answers prepared"
     }
    ],
-   "updated_at": "2026-12-03T04:02:26+05:30",
+   "updated_at": "2026-12-03T10:52:53+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

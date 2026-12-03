@@ -293960,9 +293960,15 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Sahana Bhat: sahana.bhat@leapscholar.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-03T10:43:14+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Sahana Bhat: sahana.bhat@leapscholar.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-02T10:52:08+05:30",
+   "updated_at": "2026-12-03T10:43:14+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "live",

@@ -20789,6 +20789,15 @@
    "title": "Ran",
    "detail": "outside the sending window; 64 approved email(s) wait for the next run",
    "ref": ""
+  },
+  {
+   "id": "J2311",
+   "at": "2026-12-03T07:41:08+05:30",
+   "by": "campaign",
+   "kind": "update",
+   "title": "Template followup-v1 stopped",
+   "detail": "64 approved emails pulled back before sending",
+   "ref": "M1766"
   }
  ]
 }

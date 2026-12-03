@@ -325566,16 +325566,16 @@
    "stretch": false,
    "pay": {
     "stated": null,
-    "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "min_lpa": 5.3,
+    "max_lpa": 13.8,
+    "basis": "estimate",
+    "source": "AmbitionBox Swiggy Assistant Manager, all functions, <1 to 12 yrs, seen via web search summary 3 Dec 2026",
+    "fit": "Below range (estimate)"
    },
    "score": {
     "rules": 77,
-    "research": null,
-    "total": 77,
+    "research": 35,
+    "total": 52,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -325586,15 +325586,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "Swiggy Dineout supply planning, 2-4 yrs and SQL; AmbitionBox puts Swiggy Assistant Managers at Rs 5.3-13.8 LPA, under your floor.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Asks 2-4 yrs in business analytics, growth or revenue at a consumer internet company, Excel and SQL. S&OP planning maps partly; the work is targets and sales scorecards for Digital Menu.",
+    "pay_notes": "Weak evidence: the figure covers every function and the page itself refused a direct fetch (403). Sample size not seen.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:41:45+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -325618,9 +325620,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 77"
+    },
+    {
+     "at": "2026-12-03T09:41:45+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 52: rejected (Pay evidence is far below the Rs 24.5 LPA floor; role is restaurant-partner supply and sales planning)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:41:45+05:30",
+   "reject_reason": "Pay evidence is far below the Rs 24.5 LPA floor; role is restaurant-partner supply and sales planning"
   },
   {
    "id": "L2348",

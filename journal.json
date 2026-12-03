@@ -21500,6 +21500,15 @@
    "title": "Diagnosis: could not tailor the resume for L0004",
    "detail": "Still no PDF for L0004 on 3 Dec. Re-run resume-tailor; if it repeats, raise the reply length limit and retry on unparsable JSON.",
    "ref": "I0132"
+  },
+  {
+   "id": "J2390",
+   "at": "2026-12-03T20:15:25+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Check the GitHub repository visibility setting",
+   "detail": "Confirmed on 3 Dec: GitHub reports the repository as PUBLIC (0 forks, 0 stars), although HANDOFF.md says private. Treat this as urgent. Shlok: change visibility to private in the repository settings, then rotate the keys mentioned in I0025. Before or after switching, check the Actions minutes allowance for private repositories and that the website can still read its data.",
+   "ref": "I0141"
   }
  ]
 }

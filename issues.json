@@ -1971,7 +1971,7 @@
    "opened_at": "2026-12-03T10:55:02+05:30",
    "last_seen": "2026-12-03T10:55:02+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Confirmed on 3 Dec: GitHub reports the repository as PUBLIC (0 forks, 0 stars), although HANDOFF.md says private. Treat this as urgent. Shlok: change visibility to private in the repository settings, then rotate the keys mentioned in I0025. Before or after switching, check the Actions minutes allowance for private repositories and that the website can still read its data.",
    "resolved_at": null
   },
   {

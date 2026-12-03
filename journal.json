@@ -21437,6 +21437,15 @@
    "title": "Diagnosis: Sending M1438 failed",
    "detail": "Still failed on 3 Dec. Press Skip, not Retry: this is a followup1 with the old followup-v1 wording, which has since been switched off because replies said it read as AI-written. The automatic retry covers cold emails only.",
    "ref": "I0127"
+  },
+  {
+   "id": "J2383",
+   "at": "2026-12-03T20:14:57+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Sending M1448 failed (30 Nov 18:11)",
+   "detail": "Still failed on 3 Dec. Press Skip, not Retry: this is a followup1 with the old followup-v1 wording, which has since been switched off because replies said it read as AI-written. The automatic retry covers cold emails only.",
+   "ref": "I0128"
   }
  ]
 }

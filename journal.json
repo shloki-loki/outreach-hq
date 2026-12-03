@@ -21572,6 +21572,15 @@
    "title": "Diagnosis: Drafts waiting more than 3 days for approval",
    "detail": "Shlok approves, edits or skips them on the Approvals page, oldest first.",
    "ref": "I0145"
+  },
+  {
+   "id": "J2398",
+   "at": "2026-12-03T20:16:07+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Supervisor check 3 Dec 20:10-20:20: state of runs, messages and site",
+   "detail": "Mode live. Site /login answered HTTP 200 with the password page. Of 1861 messages: 1206 sent, 527 skipped, 56 bounced, 41 draft, 29 replied, 2 failed (M1438, M1448), none stuck in sending, none approved and waiting. No draft is on a closed or replied lead, and no cold draft goes to an address already emailed. The last 40 data commits show no repair commit or mass deletion. The 17:11 supervisor/check failure is only M1438 and M1448. Gap in Mac runs 15:45-17:27 fits the Mac sleeping. lead list still crashes (I0133). Doctor's only gap: 0 LinkedIn connections imported, so no referral notes can be matched.",
+   "ref": ""
   }
  ]
 }

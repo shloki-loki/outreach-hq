@@ -121236,7 +121236,13 @@
     "kind": null,
     "since": null
    },
-   "notes": [],
+   "notes": [
+    {
+     "at": "2026-12-03T11:53:21+05:30",
+     "by": "follow-up",
+     "text": "Before approving M1853: delete ', where a lot had to run live and on time' (not a recorded fact)."
+    }
+   ],
    "timeline": [
     {
      "at": "2026-11-15T00:59:25+05:30",
@@ -121329,7 +121335,7 @@
      "detail": "followup1 email to Rohit Kumar awaiting approval"
     }
    ],
-   "updated_at": "2026-12-03T11:51:26+05:30",
+   "updated_at": "2026-12-03T11:53:21+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

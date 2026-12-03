@@ -20906,6 +20906,15 @@
    "title": "Mac checkout updated to main c7c7f8cd; followup-v1 now off here",
    "detail": "At about 09:30 IST 3 Dec the scheduled scout fast-forwarded ~/Claude/Projects/outreach-hq (the folder com.shlok.outreach-hq.sender runs from) from e1485140 to c7c7f8cd, per SUPERVISOR.md 'use a current checkout' and the 08:20 fix note. grep shows followup-v1, followup-v2, founder-v2, founder-v3, job-apply-v1, job-apply-v2 all active=false. The 00:05 4 Dec run should queue no template follow-ups; not yet observed.",
    "ref": "followup-v1"
+  },
+  {
+   "id": "J2324",
+   "at": "2026-12-03T09:44:47+05:30",
+   "by": "lead-scout",
+   "kind": "debug",
+   "title": "Scout 3 Dec: unreadable sources and lead list workaround",
+   "detail": "lead list still crashes on L2345/L2346 (pay={}); used a read-only in-memory wrapper, data not changed. Naukri L2501 Snabbit and L2502 Urban Company returned 403; L2222 Suguna not tried; Schneider L2365 and PhonePe L1921 LinkedIn 429. All left unresearched / unverified. AmbitionBox 403 via WebFetch. Apify skipped (monthly spend over cap), so no LinkedIn-post or Naukri sourcing.",
+   "ref": ""
   }
  ]
 }

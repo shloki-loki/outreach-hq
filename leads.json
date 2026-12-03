@@ -296068,6 +296068,11 @@
      "at": "2026-12-02T10:52:40+05:30",
      "by": "send-track",
      "text": "Not drafted 2 Dec: address is still a guess and the free verifier quota ran out. Recheck on a later run."
+    },
+    {
+     "at": "2026-12-03T10:53:27+05:30",
+     "by": "send-track",
+     "text": "Not drafted 3 Dec: address is still a guess, no verifier quota left, score under 80. Needs a verified address."
     }
    ],
    "timeline": [
@@ -296120,7 +296125,7 @@
      "detail": "Gopal Kumar: gopal.kumar@super.money (guess, 35)"
     }
    ],
-   "updated_at": "2026-12-03T10:42:31+05:30",
+   "updated_at": "2026-12-03T10:53:27+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:13+05:30",
    "live_check": {

@@ -1953,12 +1953,12 @@
    "severity": "warn",
    "title": "Manual 'scout' refresh on the Mac runs over 30 minutes",
    "detail": "3 Dec: python3 -m outreach scout started 09:27 IST was still running past 09:55, alternating sleeps and SSL reads with little CPU (sampled). It did not hold the data lock during fetching. GitHub already scraped at 05:13 the same day.",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-12-03T09:44:51+05:30",
    "last_seen": "2026-12-03T09:44:51+05:30",
    "count": 1,
-   "remedy": "Correction: the title and detail overstate the time. The run started 09:27 IST and had been going about 17 minutes at 09:45, past the 600 s command limit, not over 30 minutes. See the run log for its final outcome.",
-   "resolved_at": null
+   "remedy": "Run finished with exit 0 after roughly 18 minutes (6 new, 14 minus 6 = 8 updated; instahyre 429 twice). Slow, not hung. Start it with a longer or background timeout.",
+   "resolved_at": "2026-12-03T09:47:08+05:30"
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

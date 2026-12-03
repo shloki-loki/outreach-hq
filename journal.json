@@ -20951,6 +20951,15 @@
    "title": "Ran",
    "detail": "7101 jobs read, 395 passed rules, 6 new leads",
    "ref": ""
+  },
+  {
+   "id": "J2329",
+   "at": "2026-12-03T09:47:08+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Manual 'scout' refresh on the Mac runs over 30 minutes",
+   "detail": "Run finished with exit 0 after roughly 18 minutes (6 new, 14 minus 6 = 8 updated; instahyre 429 twice). Slow, not hung. Start it with a longer or background timeout.",
+   "ref": "I0140"
   }
  ]
 }

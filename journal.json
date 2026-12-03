@@ -20861,6 +20861,15 @@
    "title": "6 old follow-ups went out 08:05-08:14; Mac still not updated",
    "detail": "3 Dec 08:20 IST check. As warned at 07:40, the Mac's old checkout (followup-v1 on) queued 6 more after the 64 were pulled back, and sent them 08:05-08:14 (M1830-M1835, followup1, generic followup-v1 text). That fills the old code's 70-a-day cap, so nothing more goes today; nothing approved is waiting now. The Mac will queue up to 70 again at 00:05 on 4 Dec unless its outreach-hq folder is pulled (git pull). A check at 07:40 IST on 4 Dec pulls back anything it queues.",
    "ref": "M1830-M1835"
+  },
+  {
+   "id": "J2319",
+   "at": "2026-12-03T08:26:24+05:30",
+   "by": "follow-up/track",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "0 replies, 0 bounces, 30 follow-ups due",
+   "ref": ""
   }
  ]
 }

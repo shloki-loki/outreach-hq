@@ -1659,12 +1659,12 @@
    "severity": "error",
    "title": "Bounces 28 Nov: 7 in one day, two at updraft.com",
    "detail": "follow-up/track logged bounces at 11:54 (3), 12:45 (1), 13:05 (1), 14:05 (1), 16:45 (1) and 19:46 (1) on 28 Nov. That is more than 2 in a day. Domain notes show updraft.com (M1109 david@, M1190 matt.millar@, both cold) and listed.fans. Overall bounce rate is 4.2% (38 bounces of 896 sent), under the 5% line, but 130 emails went out today from the founder-v2 campaign at 10 per run, so bounces will keep arriving.",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-28T20:11:08+05:30",
    "last_seen": "2026-11-28T20:11:08+05:30",
    "count": 1,
-   "remedy": "Bounces come from the founder-v2 campaign addresses. Check which email grade the bouncing addresses carry (guess vs verified) and pause guess-grade addresses in the campaign if bounce rate passes 5%. Updraft.com is already recorded as a bouncing domain, so both its remaining addresses should be skipped. Shlok decides on the pause.",
-   "resolved_at": null
+   "remedy": "Checked 3 Dec: no message sent on 1, 2 or 3 Dec (146 sends) is marked bounced, and the overall rate is 4.3% (56 of 1291), under the 5% limit. Most bounces came from the old founder list. Reopen if the rate passes 5% again or more than 2 bounce in a day.",
+   "resolved_at": "2026-12-03T20:14:34+05:30"
   },
   {
    "id": "I0120",

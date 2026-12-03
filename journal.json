@@ -21374,6 +21374,15 @@
    "title": "Solved: Bounce rate 5.9% (9 of 153), 2 more bounces on 21 Nov",
    "detail": "Checked 3 Dec: no message sent on 1, 2 or 3 Dec (146 sends) is marked bounced, and the overall rate is 4.3% (56 of 1291), under the 5% limit. Most bounces came from the old founder list. Reopen if the rate passes 5% again or more than 2 bounce in a day.",
    "ref": "I0040"
+  },
+  {
+   "id": "J2376",
+   "at": "2026-12-03T20:14:34+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Bounces 28 Nov: 7 in one day, two at updraft.com",
+   "detail": "Checked 3 Dec: no message sent on 1, 2 or 3 Dec (146 sends) is marked bounced, and the overall rate is 4.3% (56 of 1291), under the 5% limit. Most bounces came from the old founder list. Reopen if the rate passes 5% again or more than 2 bounce in a day.",
+   "ref": "I0119"
   }
  ]
 }

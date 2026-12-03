@@ -21599,6 +21599,15 @@
    "title": "Supervisor run: commands used beyond the allowed list",
    "detail": "3 Dec: besides the listed commands this run used read-only gh repo view and gh api (repository visibility), git fetch of main, read-only Python and shell reads of data, config and code, the Mac power log, launchctl list, and one web fetch of the site login page. Nothing was edited, sent, committed or pushed by hand. An untracked SUMMARY.md sits in the Mac checkout and was left alone.",
    "ref": ""
+  },
+  {
+   "id": "J2401",
+   "at": "2026-12-03T20:16:17+05:30",
+   "by": "supervisor",
+   "kind": "review",
+   "title": "Daily review 2026-12-03",
+   "detail": "AGENTS: ran today: live-check 03:03, research-worker 03:49 (22 researched, 2 qualified, 9 errors), resume-tailor 04:03 (failed: 11 done, 3 failed, 1 unreadable), people-finder 04:04 (0 added), writer 04:05 (0 drafts, Gemini free quota used), lead-scout/scrape 09:46, lead-scout 09:47 (12 researched, 1 qualified), send-track 10:55 (1 draft, 3 application kits), follow-up 11:53 (25 first follow-ups drafted, 128 second held), follow-up/track to 20:05, digest 06:55, GitHub supervisor check 17:11 (failed on M1438, M1448). Stale: lead-scout/scrape, about 10.5 h against 8 h (I0005). PROBLEMS: URGENT, repository visibility is public (I0141, open, needs Shlok). 64 old follow-ups queued overnight were pulled back and 6 went out 08:05-08:14; Mac updated 09:30, templates all off (I0136, open until the 4 Dec 00:05 run is seen). Inbox scan timeout 18:15 after wake (resolved). Resume failures from Gemini 503 and cut-off reply (I0132, I0137-I0139, open, diagnosed). 12 qualified leads blocked on addresses (I0142, I0135). lead list crash (I0133, open). New: I0143 qualified leads without contacts, I0144 follow-up rule conflict, I0145 old drafts. CHANGES: Mac checkout moved to c7c7f8cd; supervisor changed no code or config. Resolved 14 issues after checking: 7 old SMTP failures, 4 bounce alerts, 2 verifier key errors, 1 inbox scan. 48 open. FUNNEL: leads 2514, researched 1075, qualified 128, cold emails 648, all emails 1291 (6 today), applied 33, people replied 23, interviews 2, offers 0. Reply rate 3.5%, bounce rate 4.3% (56). By source, leads replied/emailed: founder list 18/334, LinkedIn posts 3/17, LinkedIn 1/4, hiringcafe 1/1; nearly all replies are tier 1. VERIFIER: Reoon 6 credits counted today, 15 yesterday; Apify paused (I0130). NEEDS SHLOK: make the repository private and rotate keys; approve or skip 41 drafts (edit M1846, M1848, M1853); Skip M1438 and M1448; decide one or two follow-ups and approve or reject the new template wording.",
+   "ref": ""
   }
  ]
 }

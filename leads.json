@@ -114469,10 +114469,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C2",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -114595,9 +114594,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Umang Rustagi queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -114890,10 +114895,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -114986,9 +114990,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Movin Jain queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115095,10 +115105,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [
     {
@@ -115191,9 +115200,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Shashvat Nakrani queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115300,10 +115315,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [
     {
@@ -115396,9 +115410,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Pritesh Kumar queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -115884,10 +115904,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C1",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -115932,9 +115951,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Rajeshree Deotalu queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",
@@ -116054,10 +116079,9 @@
    ],
    "referrals": [],
    "followup": {
-    "due": true,
-    "kind": "followup1",
-    "contact_id": "C2",
-    "since": "2026-12-03T07:45:17+05:30"
+    "due": false,
+    "kind": null,
+    "since": null
    },
    "notes": [],
    "timeline": [
@@ -116156,9 +116180,15 @@
      "actor": "follow-up",
      "event": "followup_due",
      "detail": "followup1 is due"
+    },
+    {
+     "at": "2026-12-03T07:45:27+05:30",
+     "actor": "campaign",
+     "event": "drafted",
+     "detail": "followup1 to Ronak Agrawal queued (template)"
     }
    ],
-   "updated_at": "2026-12-03T07:45:17+05:30",
+   "updated_at": "2026-12-03T07:45:27+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

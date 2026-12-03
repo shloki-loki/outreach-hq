@@ -282261,6 +282261,11 @@
      "at": "2026-12-02T10:52:35+05:30",
      "by": "send-track",
      "text": "Not drafted 2 Dec: address is still a guess and the free verifier quota ran out. Recheck on a later run."
+    },
+    {
+     "at": "2026-12-03T10:53:35+05:30",
+     "by": "send-track",
+     "text": "Not drafted 3 Dec: only catch-all addresses after recheck and score under 80. Needs a verified or published address."
     }
    ],
    "timeline": [
@@ -282343,7 +282348,7 @@
      "detail": "Sai Pawan: sai.pawan@zynga.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-03T10:42:17+05:30",
+   "updated_at": "2026-12-03T10:53:35+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",

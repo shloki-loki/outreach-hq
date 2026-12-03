@@ -296000,9 +296000,15 @@
      "actor": "resume-tailor (gemini-3.5-flash-lite)",
      "event": "resume tailored",
      "detail": "ATS 66 -> 51"
+    },
+    {
+     "at": "2026-12-03T10:42:31+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Gopal Kumar: gopal.kumar@super.money (guess, 35)"
     }
    ],
-   "updated_at": "2026-12-03T04:02:52+05:30",
+   "updated_at": "2026-12-03T10:42:31+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:47:13+05:30",
    "live_check": {

@@ -2015,6 +2015,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0145",
+   "key": "supervisor:Drafts waiting more than 3 days for approval",
+   "agent": "supervisor",
+   "severity": "warn",
+   "title": "Drafts waiting more than 3 days for approval",
+   "detail": "3 Dec 20:15: 41 drafts wait (28 followup1, 12 cold, 1 followup2). Older than 3 days: M0681, M0682 (25 Nov), M0867 (26 Nov), M1014 (27 Nov). M1846, M1848 and M1853 need an edit before approval.",
+   "status": "open",
+   "opened_at": "2026-12-03T20:15:38+05:30",
+   "last_seen": "2026-12-03T20:15:38+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

@@ -21536,6 +21536,15 @@
    "title": "128 second follow-ups held: instructions disagree",
    "detail": "3 Dec: .claude/agents/follow-up.md allows one follow-up (27 Nov); config/voice.md, settings.toml and the code allow two (2 Dec). The follow-up agent held all 128 second follow-ups. Shlok to decide, then align follow-up.md.",
    "ref": "I0144"
+  },
+  {
+   "id": "J2394",
+   "at": "2026-12-03T20:15:38+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "Drafts waiting more than 3 days for approval",
+   "detail": "3 Dec 20:15: 41 drafts wait (28 followup1, 12 cold, 1 followup2). Older than 3 days: M0681, M0682 (25 Nov), M0867 (26 Nov), M1014 (27 Nov). M1846, M1848 and M1853 need an edit before approval.",
+   "ref": "I0145"
   }
  ]
 }

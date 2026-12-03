@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T02:25:13+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 5 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 5
-   }
-  },
-  {
    "at": "2026-11-30T02:25:22+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3603,6 +3590,31 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 158
+   }
+  },
+  {
+   "at": "2026-12-03T09:46:56+05:30",
+   "agent": "lead-scout/scrape",
+   "ok": true,
+   "summary": "7101 jobs read, 395 passed rules, 6 new leads",
+   "stats": {
+    "fetched": 7101,
+    "passed_rules": 395,
+    "new": 6,
+    "updated": 8,
+    "closed": 0,
+    "by_source": {
+     "alerts": 33,
+     "greenhouse": 3690,
+     "lever": 117,
+     "ashby": 2012,
+     "linkedin": 794,
+     "instahyre": 297,
+     "yc": 171,
+     "naukri": 0,
+     "wellfound": 0,
+     "hiringcafe": 0
+    }
    }
   }
  ]

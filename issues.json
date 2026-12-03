@@ -2029,6 +2029,20 @@
    "count": 1,
    "remedy": "Shlok approves, edits or skips them on the Approvals page, oldest first.",
    "resolved_at": null
+  },
+  {
+   "id": "I0146",
+   "key": "inbox-scan-failed",
+   "agent": "follow-up",
+   "severity": "error",
+   "title": "Inbox scan failed",
+   "detail": "TimeoutError: The read operation timed out",
+   "status": "open",
+   "opened_at": "2026-12-04T01:50:30+05:30",
+   "last_seen": "2026-12-04T01:50:30+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

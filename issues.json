@@ -1775,7 +1775,7 @@
    "opened_at": "2026-11-30T18:10:58+05:30",
    "last_seen": "2026-11-30T18:10:58+05:30",
    "count": 1,
-   "remedy": "Still failed at 20:xx 1 Dec: not in Gmail Sent, nothing went out. Press Retry on M1438 (Paras Batra, leafstudios.in) on the Approvals page. Recurs because the sender has no retry after an SMTP read timeout; left for Shlok.",
+   "remedy": "Still failed on 3 Dec. Press Skip, not Retry: this is a followup1 with the old followup-v1 wording, which has since been switched off because replies said it read as AI-written. The automatic retry covers cold emails only.",
    "resolved_at": null
   },
   {

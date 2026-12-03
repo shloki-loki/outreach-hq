@@ -21428,6 +21428,15 @@
    "title": "Diagnosis: GitHub scheduled workflows run hours late or are dropped",
    "detail": "Still happening on 3 Dec: at 20:13 IST lead-scout/scrape was last run at 09:46 (about 10.5 h, limit 8 h). GitHub ran Lead scout once (04:51 IST) and Track and send once (06:38 IST) all day; every run that did happen succeeded. Options for Shlok: let the Mac trigger scout.yml and cycle.yml at fixed times, or a free external cron calling workflow_dispatch.",
    "ref": "I0005"
+  },
+  {
+   "id": "J2382",
+   "at": "2026-12-03T20:14:54+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: Sending M1438 failed",
+   "detail": "Still failed on 3 Dec. Press Skip, not Retry: this is a followup1 with the old followup-v1 wording, which has since been switched off because replies said it read as AI-written. The automatic retry covers cold emails only.",
+   "ref": "I0127"
   }
  ]
 }

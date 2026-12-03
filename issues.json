@@ -1943,7 +1943,7 @@
    "opened_at": "2026-12-03T03:58:59+05:30",
    "last_seen": "2026-12-03T03:58:59+05:30",
    "count": 1,
-   "remedy": "",
+   "remedy": "Cause: Gemini's reply for L0364 was cut off mid-JSON (same pattern as I0132). No PDF exists yet. Re-run resume-tailor; if it repeats, raise the reply length limit and retry on unparsable JSON.",
    "resolved_at": null
   },
   {

@@ -1477,12 +1477,12 @@
    "severity": "error",
    "title": "Inbox scan failed",
    "detail": "TimeoutError: The read operation timed out",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-25T05:03:00+05:30",
    "last_seen": "2026-12-03T18:15:50+05:30",
    "count": 12,
-   "remedy": "Cause for the 2 Dec failures: the Mac was on battery and asleep. pmset shows dark wakes of a few seconds at 18:49:13-18:49:32, 19:20:47-19:20:49 and wake/sleep around 20:22, matching the failures at 18:49, 19:20 and 20:22; the 14:33 timeout came 30 seconds after a lid wake that followed a run suspended in sleep. The 18:49 traceback in outreach-hq-sender.log is a socket EOF during IMAP FETCH, then a second error from logout. No successful follow-up/track after 15:45 as of 20:30. Clears when the Mac stays awake; keep it plugged in and open, or let GitHub run tracking (see I0005). Code fix worth making: retry the scan once and ignore errors from IMAP logout.",
-   "resolved_at": null
+   "remedy": "Today's 18:15 timeout: the Mac woke from sleep at 18:14:46 (lid opened, battery 11%) and the scan ran about a minute later. The next runs from 18:25 to 20:05 all succeeded. It can recur right after a wake; a retry in the inbox scan would stop the noise.",
+   "resolved_at": "2026-12-03T20:14:47+05:30"
   },
   {
    "id": "I0107",

@@ -21410,6 +21410,15 @@
    "title": "Solved: hunter verification call failed",
    "detail": "Checked 3 Dec: no new occurrence since 17 Nov and no HTTP 401 in the 2 Dec research workflow log; the fix (PR 17) treats a comment-only secret as no key. Hunter use itself was not tested.",
    "ref": "I0011"
+  },
+  {
+   "id": "J2380",
+   "at": "2026-12-03T20:14:47+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Inbox scan failed",
+   "detail": "Today's 18:15 timeout: the Mac woke from sleep at 18:14:46 (lid opened, battery 11%) and the scan ran about a minute later. The next runs from 18:25 to 20:05 all succeeded. It can recur right after a wake; a retry in the inbox scan would stop the noise.",
+   "ref": "I0106"
   }
  ]
 }

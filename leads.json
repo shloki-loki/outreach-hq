@@ -325948,13 +325948,13 @@
     "min_lpa": null,
     "max_lpa": null,
     "basis": "unknown",
-    "source": "",
+    "source": "no company and title evidence found, checked 3 Dec 2026",
     "fit": "Unknown"
    },
    "score": {
     "rules": 75,
-    "research": null,
-    "total": 75,
+    "research": 34,
+    "total": 50,
     "reasons": [
      "1 - Strategy & Ops role (+40)",
      "Bengaluru (+20)",
@@ -325964,15 +325964,17 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
+    "done": true,
+    "headline": "CleanStart founder's office is mostly outbound sales and CEO follow-ups; header asks 3-6 yrs (body says 2-5) and CRM experience.",
+    "fit_notes": "Posting read on LinkedIn's logged-out job page on 3 Dec 2026. Header says 3-6 yrs, qualifications say 2-5 yrs in BD, sales ops, customer success or founder's office. Needs HubSpot/Salesforce/Zoho; shift follows CEO hours. Working with Ola's CEO and COO maps only to the shadowing part.",
+    "pay_notes": "Not checked beyond the posting; the posting states no pay.",
     "culture_notes": "",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-03T09:41:51+05:30",
+    "by": "lead-scout"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -325996,9 +325998,16 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 75"
+    },
+    {
+     "at": "2026-12-03T09:41:51+05:30",
+     "actor": "lead-scout",
+     "event": "researched",
+     "detail": "score 50: rejected (Outbound business development and CEO-shadowing role needing CRM and client-facing experience)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:02+05:30"
+   "updated_at": "2026-12-03T09:41:51+05:30",
+   "reject_reason": "Outbound business development and CEO-shadowing role needing CRM and client-facing experience"
   },
   {
    "id": "L2352",

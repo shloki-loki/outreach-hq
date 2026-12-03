@@ -325800,7 +325800,21 @@
    },
    "first_contacted_at": null,
    "replied_at": null,
-   "contacts": [],
+   "contacts": [
+    {
+     "id": "C1",
+     "name": "Vignesh Narayanan",
+     "title": "Product leader at Scapia (confirm current title)",
+     "role_type": "hiring_manager",
+     "linkedin_url": "https://www.linkedin.com/in/vignesh-narayanan-pm/",
+     "email": "",
+     "email_status": "none",
+     "email_source": "",
+     "confidence": 0,
+     "why": "Product person at Scapia seen in search results around a product launch and a product hiring repost; reporting line for this role not confirmed",
+     "found_at": "2026-12-03T09:43:09+05:30"
+    }
+   ],
    "referrals": [],
    "followup": {
     "due": false,
@@ -325820,9 +325834,15 @@
      "actor": "lead-scout",
      "event": "researched",
      "detail": "score 69: qualified"
+    },
+    {
+     "at": "2026-12-03T09:43:09+05:30",
+     "actor": "email-finder",
+     "event": "contact_added",
+     "detail": "Vignesh Narayanan (hiring_manager)"
     }
    ],
-   "updated_at": "2026-12-03T09:42:49+05:30",
+   "updated_at": "2026-12-03T09:43:09+05:30",
    "reject_reason": null
   },
   {

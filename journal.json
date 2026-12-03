@@ -21518,6 +21518,15 @@
    "title": "Diagnosis: send-track 3 Dec: 12 qualified leads still blocked on email addresses",
    "detail": "Same cause as I0135: only guessed or catch-all addresses below score 80, which the rules rightly block. Needs a named verified contact (people-finder or by hand) or Shlok's approval for a specific address.",
    "ref": "I0142"
+  },
+  {
+   "id": "J2392",
+   "at": "2026-12-03T20:15:32+05:30",
+   "by": "supervisor",
+   "kind": "issue",
+   "title": "38 qualified leads have no contact person",
+   "detail": "3 Dec 20:15: 38 of 128 qualified-stage leads have no contacts; 27 still open, 32 last updated before 1 Dec, 9 already applied to. By source: linkedin 26, instahyre 7, greenhouse 2, manual 2, lever 1. Amazon accounts for 7.",
+   "ref": "I0143"
   }
  ]
 }

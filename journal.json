@@ -21509,6 +21509,15 @@
    "title": "Diagnosis: Check the GitHub repository visibility setting",
    "detail": "Confirmed on 3 Dec: GitHub reports the repository as PUBLIC (0 forks, 0 stars), although HANDOFF.md says private. Treat this as urgent. Shlok: change visibility to private in the repository settings, then rotate the keys mentioned in I0025. Before or after switching, check the Actions minutes allowance for private repositories and that the website can still read its data.",
    "ref": "I0141"
+  },
+  {
+   "id": "J2391",
+   "at": "2026-12-03T20:15:28+05:30",
+   "by": "supervisor",
+   "kind": "debug",
+   "title": "Diagnosis: send-track 3 Dec: 12 qualified leads still blocked on email addresses",
+   "detail": "Same cause as I0135: only guessed or catch-all addresses below score 80, which the rules rightly block. Needs a named verified contact (people-finder or by hand) or Shlok's approval for a specific address.",
+   "ref": "I0142"
   }
  ]
 }

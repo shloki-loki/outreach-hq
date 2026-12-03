@@ -21212,6 +21212,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 149 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2358",
+   "at": "2026-12-03T17:11:57+05:30",
+   "by": "supervisor/check",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "M1438: failed; needs investigation; M1448: failed; needs investigation",
+   "ref": ""
   }
  ]
 }

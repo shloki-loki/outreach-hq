@@ -51452,9 +51452,31 @@
    "outcome": null,
    "applied_at": null,
    "apply": {
-    "status": "not_started",
+    "status": "kit_ready",
     "notes": "",
-    "answers": {}
+    "answers": {
+     "Name": "Shlok Agrawal",
+     "Name as per Aadhaar card": "NEEDS SHLOK",
+     "Resume File": "Attach the resume tailored to this job (the tailored PDF if it exists, else the base resume).",
+     "Email": "111shlokagrawal@gmail.com",
+     "Phone Number": "+91-9343806463",
+     "Gender": "NEEDS SHLOK",
+     "Preferred Pronoun": "NEEDS SHLOK",
+     "Nationality": "NEEDS SHLOK",
+     "Location": "Bengaluru",
+     "Cover Letter File": "Optional; leave blank",
+     "Education History": "B.Tech, Electrical and Electronics Engineering, IIT Guwahati (2021-2025)",
+     "Total Years of Work Experience": "1.3",
+     "LinkedIn Profile (Strongly Preferred)": "https://www.linkedin.com/in/shlok-agrawal-iitg/",
+     "Are you currently a Tekion employee?": "No",
+     "Have you previously worked at Tekion as an employee or contractor?": "No",
+     "Contractor or consultant for Tekion: dates and agency": "Not applicable",
+     "Are you related to, or in a relationship with, anyone that works for Tekion?": "NEEDS SHLOK",
+     "What is your notice period?": "NEEDS SHLOK",
+     "What type of compensation do you currently receive?": "NEEDS SHLOK",
+     "Current Compensation Details": "NEEDS SHLOK",
+     "Applicant and Candidate Privacy Notice agreement": "NEEDS SHLOK (read and tick it yourself)"
+    }
    },
    "first_contacted_at": null,
    "replied_at": null,
@@ -51525,9 +51547,21 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Saanya Singh (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-12-03T10:53:05+05:30",
+     "actor": "send-track",
+     "event": "apply",
+     "detail": "kit_ready"
+    },
+    {
+     "at": "2026-12-03T10:53:05+05:30",
+     "actor": "send-track",
+     "event": "apply_kit",
+     "detail": "application answers prepared"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-12-03T10:53:05+05:30",
    "live_check": {
     "at": "2026-12-03T03:03:02+05:30",
     "state": "unknown",

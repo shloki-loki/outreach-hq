@@ -1025,14 +1025,13 @@
     "applied": 27,
     "closed": 5,
     "new": 1142,
-    "contacted": 165,
+    "contacted": 291,
     "rejected": 895,
     "replied": 20,
     "skipped": 4,
     "qualified": 73,
-    "followup_due": 128,
     "interview": 2,
-    "to_approve": 47
+    "to_approve": 49
    },
    "by_source": {
     "linkedin_post": 58,
@@ -1069,7 +1068,7 @@
    "interviews": 2,
    "offers": 0,
    "to_approve": 15,
-   "followups_due": 128,
+   "followups_due": 0,
    "new_leads_7d": 381
   }
  }

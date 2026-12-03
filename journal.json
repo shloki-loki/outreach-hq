@@ -21311,6 +21311,15 @@
    "title": "Solved: Sending M0437 failed",
    "detail": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
    "ref": "I0103"
+  },
+  {
+   "id": "J2369",
+   "at": "2026-12-03T20:14:12+05:30",
+   "by": "supervisor",
+   "kind": "fix",
+   "title": "Solved: Sending M0438 failed",
+   "detail": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
+   "ref": "I0104"
   }
  ]
 }

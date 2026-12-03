@@ -1449,12 +1449,12 @@
    "severity": "error",
    "title": "Sending M0438 failed",
    "detail": "SMTPServerDisconnected: Connection unexpectedly closed",
-   "status": "open",
+   "status": "resolved",
    "opened_at": "2026-11-24T12:27:09+05:30",
    "last_seen": "2026-11-24T12:27:09+05:30",
    "count": 1,
-   "remedy": "Same as I0102: SMTP connection closed. M0438 is back to approved and will be retried by the next send runs (max 3 tries). Resolve once M0436-M0438 show sent.",
-   "resolved_at": null
+   "remedy": "Verified 3 Dec: M0436, M0437 and M0438 all show sent (25-26 Nov) after the automatic retry.",
+   "resolved_at": "2026-12-03T20:14:12+05:30"
   },
   {
    "id": "I0105",

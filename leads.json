@@ -283103,9 +283103,21 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Sai Pawan: sai.pawan@zynga.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:43:31+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Gaurav Sagar: gaurav.sagar@zynga.com (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:43:31+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Sai Pawan: sai.pawan@zynga.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-03T10:53:35+05:30",
+   "updated_at": "2026-12-04T11:43:31+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",

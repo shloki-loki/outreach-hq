@@ -2043,6 +2043,20 @@
    "count": 3,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0147",
+   "key": "resume-fail:L2441",
+   "agent": "resume-tailor",
+   "severity": "warn",
+   "title": "could not tailor the resume for L2441",
+   "detail": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+   "status": "open",
+   "opened_at": "2026-12-04T07:38:10+05:30",
+   "last_seen": "2026-12-04T07:38:10+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

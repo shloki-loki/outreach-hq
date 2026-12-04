@@ -21896,6 +21896,15 @@
    "title": "Ran",
    "detail": "22 researched (3 qualified, 19 rejected), 1 closed postings binned, 12 left for a person, 5 errors (first: Gemini HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try agai)",
    "ref": ""
+  },
+  {
+   "id": "J2434",
+   "at": "2026-12-04T07:38:10+05:30",
+   "by": "resume-tailor",
+   "kind": "issue",
+   "title": "could not tailor the resume for L2441",
+   "detail": "Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}",
+   "ref": "I0147"
   }
  ]
 }

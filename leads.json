@@ -331441,15 +331441,15 @@
    "key": "lenovo|manager product operations rel|bengaluru",
    "type": "job",
    "company": "Lenovo",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "lenovo.com",
+   "company_url": "https://www.lenovo.com",
    "company_linkedin": "https://www.linkedin.com/company/lenovo",
    "company_note": "",
    "title": "Manager Product Operations - REL",
    "tier": "2 - Product / Program / BD",
    "location": "Bangalore Rural, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "hybrid",
    "source": "linkedin",
    "source_id": "4497602326",
    "source_url": "https://in.linkedin.com/jobs/view/manager-product-operations-rel-at-lenovo-4497602326",
@@ -331465,7 +331465,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "We are Lenovo. We do what we say. We own what we do. We WOW our customers.\nLenovo is a US$83 billion revenue global technology powerhouse, ranked #153 in the Fortune Global 500, and serving millions of customers every day in 180 markets. Focused on a bold vision to deliver Smarter Technology for All, Lenovo has built on its success as the world’s largest PC company with a full-stack portfolio of AI-enabled, AI-ready, and AI-optimized devices (PCs, workstations, smartphones, tablets), infrastructure (server, storage, edge, high performance computing and software defined infrastructure), software, solutions, and services. Lenovo’s continued investment in world-changing innovation is building a more equitable, trustworthy, and smarter future for everyone, everywhere. Lenovo is listed on the Hong Kong stock exchange under Lenovo Group Limited (HKSE: 992) (ADR: LNVGY).\nThis transformation together with Lenovo’s world-changing innovation is building a more inclusive, trustworthy, and smarter future for everyone, everywhere. To find out more visit www.lenovo.com, and read about the latest news via our StoryHub.\nWill share with recruiter later.\n We are an Equal Opportunity Employer and do not discriminate against any employee or applicant for employment because of race, color, sex, age, religion, sexual orientation, gender identity, national origin, status as a veteran, and basis of disability or any federal, state, or local protected class.\nSeniority level Not Applicable | Employment type Full-time | Industries IT Services and IT Consulting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -331480,8 +331480,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -331491,15 +331491,56 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Manager Product Operations at Lenovo, asks no experience or pay; lacks evidence of Rs 24.5 LPA fixed pay.",
+    "fit_notes": "The posting asks for 'Manager Product Operations - REL' at Lenovo with 'Seniority level Not Applicable' and 'Employment type Full-time'. No specific years of experience or salary are stated in the posting text. Shlok's background in supply chain operations and planning at Ola Electric ([sop], [ceo-coo]) maps to product operations, but without pay evidence meeting the Rs 24.5 LPA floor or a clear Strategy & Operations mandate, this does not qualify.",
+    "pay_notes": "Pay is not stated in the posting and no salary data was found in the search evidence.",
+    "culture_notes": "Lenovo is a Fortune Global 500 company (ranked #153, US$83 billion revenue), but no specific employee ratings, review counts, or culture flags were found in the search evidence.",
+    "hook": "Lenovo recently launched AI Express to speed enterprise AI deployment with NVIDIA, offering systems from 15 days.",
+    "hook_source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHkwQWViM2dkUW1EQUdjS3FnQUhtOWJHTm5faW1yN2xBUUhsV2w2Q3MweTVxdkVaaU55WmJ2bkMtdkd6QzBCUlI5c3EwNFRmcnBhUHA0NllRSEZoUFg5WlMyQXJCbUZ0aGlUNWtSSlBhS1NiZDVPNTRwcW14d0pqMG9namRpamVvZEFyNVdCb1VGV01wcG5wNUlUY2JVYkZUclEyN0JxSFA1OWRmVWhfc1dPOHlzS2xZQk5BYkxURGtDVldwZFZIc2pDbEc?oc=5",
+    "researched_at": "2026-12-04T07:33:30+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Lenovo Expands Personal AI with Colorful New IdeaPad Vibe Series and IdeaCentre All-in-One AI PCs - Lenovo StoryHub",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNzFndEkwOC1ZX0ZQZUhOanIwM0Zfblo1MHhxc0g5OUIzbUIxMjIwOURnNVl6NVhpYUR1NnktbG02TXNxWDVVVXB2U3lOMFRlLXpCSlhVc0dtOVlBQ0kxWVlhUy16YkdlRElrZHFudkctOElpbzNuakk4SEh1VTIzang4WGNkZHlMVU5SVE4zc3RZVlBGYnZnUXhCSEs?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "New AMD-powered Lenovo laptop launches globally with 120Hz OLED and up to 32GB RAM - Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQjhIMFNRM0FjeE1jcm5OMW84MTI1VWhnQXpaYlRIcV9lQnhGSFJBNFg5V2pQemdSWHMyd2JQTS1oUHpVNllUSE5nWHB4Zk1Eb2Q1ZU5HOEc4OHpPMWpQZkpLNXF1X0o3V1RXVFZUcGpxRGhrbVcyV3Y1TERscXJwbkNNVXZQZy14VTFpYUg3NENjQVBTRkZqUElRZk5IN2lzWHpYS0doemhCV3NmOF9NbkpEMFg5cWVydUpfRTlrUnpsZ1Fac1E?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "How a hole in Lenovo's login system let hackers walk into 5,000 Dropbox accounts - Bitdefender",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdXE3aFkyNGpoVE1hbnBJWExVbEN1N0pkS2xGRWpKRnJVdVdRSFNzQndZX1N0VVQ3UF80aTZXMTJXd2VwaVVJY0lXblNFZ0JveEp0VXhzNmV4ejdHM3ZJUDVZb2s3MGVRMk1xWElVZU9wczI3YXZLYUdWbHpuRExXR2NXVG5tYUQzaEZJcEk0Tkc3M2s?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "UNESCO, Motorola and Lenovo Foundation renew collaboration for Indigenous languages - UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZWNuV0xrYV9JSUR3VUJmYUx6SHhWRXZlRVB5UnRGYjNKcXR0dFBnVzNidVczMjVqZ1FSZE15c1hudG5adUpyQ0dobUxUR1NzTjhXT0MyWjNoRG92WVFqSXRyLW9GcFl5NURtelBYUk1JNU00R3p4a2hTUHc5YnRSSXNZM3kydHdhbFVpdVc2UG4zS1dTRURuajFudTFHdW1qNVVOYnVYb1oyWnFKSVRwUDB3Yw?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Lenovo launches AI Express to speed enterprise AI deployment with NVIDIA, offering systems from 15 days - varindia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHkwQWViM2dkUW1EQUdjS3FnQUhtOWJHTm5faW1yN2xBUUhsV2w2Q3MweTVxdkVaaU55WmJ2bkMtdkd6QzBCUlI5c3EwNFRmcnBhUHA0NllRSEZoUFg5WlMyQXJCbUZ0aGlUNWtSSlBhS1NiZDVPNTRwcW14d0pqMG9namRpamVvZEFyNVdCb1VGV01wcG5wNUlUY2JVYkZUclEyN0JxSFA1OWRmVWhfc1dPOHlzS2xZQk5BYkxURGtDVldwZFZIc2pDbEc?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "India’s Festive Season Sets the Stage for Lenovo Yoga Slim 7x, Snapdragon X2 Plus - Counterpoint Research",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtCQnFrUU5OSS10VVBqUlVsa1B6WlFuYWtVS3NfVVRnWGluU0tXMWxZNUQtaTBudWpUeWN5U3FDZTZocGEzV1ZpZ3FnblFGc3JiSWRLdTM1VjZQR1JyWkhxT2lPcUJMSFpxcXI2MEM5dGF2M3pUV3c5RUJRZUVnenBIcnZpeXlGVFNjWl9TYmwzM2p2dnFqQTlhM2NabG1LOG9kMmVtY0xIckRqZXk1WFREZkJyek1HcWlnVEh1NDJPdw?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "sop",
+     "ceo-coo"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -331523,14 +331564,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:33:30+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The posting states Seniority level Not Applicable and provides no specific years or pay, but 'Manager Product Operations' at Lenovo with no stated compensation or clear strategic mandate does not meet Shlok's Rs 24.5 LPA fixed pay threshold or role priority.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:33:30+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting states Seniority level Not Applicable and provides no specific years or pay, but 'Manager Product Operations' at Lenovo with no stated compensation or clear strategic mandate does not meet Shlok's Rs 24.5 LPA fixed pay threshold or role priority."
   },
   {
    "id": "L2386",

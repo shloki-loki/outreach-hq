@@ -327551,14 +327551,59 @@
      "actor": "send-track",
      "event": "drafted",
      "detail": "cold email to Vignesh Narayanan awaiting approval"
+    },
+    {
+     "at": "2026-12-04T07:42:29+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 58 -> 59"
     }
    ],
-   "updated_at": "2026-12-03T10:44:34+05:30",
+   "updated_at": "2026-12-04T07:42:29+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-12-04T07:42:29+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 59,
+    "base_score": 58,
+    "missing": [
+     "product management",
+     "product analytics",
+     "requirements gathering",
+     "market research",
+     "problem solving",
+     "ownership",
+     "ambiguity",
+     "attention to detail",
+     "engineering design",
+     "travel"
+    ],
+    "changes": 3,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", new words: product, strategy",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Ola: reworded \"Worked with COO and CEO on...\", now says communication",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Outreach: \"Runs continuous A/B tests, giving each...\" moved to the top",
+     "MirrorBot: \"Picks moves to match that accuracy...\" moved to the top",
+     "Skills, Strategy and Operations: added Cross-functional Collaboration, Stakeholder Management, Program Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP ERP (MM, PP), SAP Ariba, PowerPoint, Notion",
+     "Skills, Tech and AI: added Data Analysis, Experimentation, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: communication"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2349.pdf",
+    "notes": [
+     "ola-6: kept the original (longer than the original (the page must stay one page))",
+     "skills: left out JIRA (a confirmed skill goes on only when the JD names it, one per resume)"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

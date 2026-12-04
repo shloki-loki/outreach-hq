@@ -328699,7 +328699,7 @@
    "posted_at": "2026-12-02",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
-   "open": true,
+   "open": false,
    "jd": "We’re hiring a Product Manage r for Gen AI at Needl.ai, and this job isn’t about writing specs and waiting.\n You’ll own one AI product and the customers who use it. That covers the prompts, the eval set that proves the output is right, the interface, the release, and the proof of concept that becomes a contract.\n Our customers are private equity firms, private credit funds, banks and credit rating agencies. They act on what our product produces. At one rating agency we’ve generated more than 1,000 credit reports, so a figure without a source counts as a bug.\n A normal fortnight here:\n → Prototype a feature in Claude Code or Lovable before engineering commits to it\n → Read model output next to the source documents, the way an analyst would\n → Catch an eval regression before a customer does\n → Sit in a demo with a bank and agree up front what “accurate enough” means\n You’ll fit if you have:\n 3 to 5 years in product, with at least a year shipping LLM features to real users, not just demos\n Written prompts and run evals, and you know how models fail: invented numbers, drift between versions, latency, cost\n Taken a B2B pilot to a paid contract, security review included\n A working grasp of APIs, RAG, agents and MCP\n You get bonus points if you can read a credit report or an IC memo.\n Location: Bengaluru, full-time.\n To apply, email careers@needl.ai with the subject “Product Manager – Gen AI Application”. Include a link to an AI product or prototype you built, plus two lines on what you’d change in it.\n Know someone who’d be great at this? Tag them below.\n #Hiring #ProductManager #GenerativeAI #AIProductManagement",
    "exp_min": null,
    "exp_max": null,
@@ -328758,13 +328758,24 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:21:38+05:30",
+     "actor": "research-worker",
+     "event": "posting_closed",
+     "detail": "moved to the Bin: the posting says \"No longer accepting applications\""
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:21:38+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "bin": {
+    "at": "2026-12-04T07:21:38+05:30",
+    "reason": "the posting says \"No longer accepting applications\"",
+    "by": "research-worker"
    }
   },
   {

@@ -21941,6 +21941,15 @@
    "title": "Morning check 4 Dec: sending stays paused; Mac confirmed on new code",
    "detail": "4 Dec 07:50 IST check. Nothing approved or sending, nothing created or sent since midnight (last send 3 Dec 08:14). The Mac ran every 20 minutes through the night (inbox scans 05:45-06:45) and queued no followup-v1 messages, which the old code would have done for the 64 threads pulled back on 3 Dec. So the Mac now runs main, where every template is off. No more safety checks scheduled.",
    "ref": ""
+  },
+  {
+   "id": "J2439",
+   "at": "2026-12-04T08:11:56+05:30",
+   "by": "lead-scout/scrape",
+   "kind": "run",
+   "title": "Ran",
+   "detail": "6539 jobs read, 187 passed rules, 20 new leads",
+   "ref": ""
   }
  ]
 }

@@ -2057,6 +2057,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0148",
+   "key": "send-track:lead list --stage qualified crashes on leads with empty pay",
+   "agent": "send-track",
+   "severity": "warn",
+   "title": "lead list --stage qualified crashes on leads with empty pay",
+   "detail": "4 Dec: 'lead list --stage qualified' raises KeyError 'fit' (outreach/cli.py line 58) because L2345 and L2346 (added by hand 2 Dec) have pay = {}. Worked around by reading data/leads.json read-only. --needs-draft was not affected.",
+   "status": "open",
+   "opened_at": "2026-12-04T11:47:31+05:30",
+   "last_seen": "2026-12-04T11:47:31+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

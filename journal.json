@@ -22049,6 +22049,15 @@
    "title": "All Outreach HQ schedules paused at Shlok's request",
    "detail": "Shlok, 4 Dec: pause all schedules. Off: GitHub workflows Track and send, Morning digest, Founder emails, Live check, Research and write, Lead scout, Supervisor checks (gh workflow disable); the Mac sender (launchctl disable + bootout com.shlok.outreach-hq.sender, stays off after a restart); Claude scheduled tasks outreach-lead-scout, outreach-follow-up, outreach-send-track, outreach-supervisor. Left on: Tests (runs on pull requests only), Mail test (manual only). Nothing is approved and waiting. Last sends: 6 follow-ups on 3 Dec. To resume: gh workflow enable <name>, launchctl enable + bootstrap the plist, re-enable the scheduled tasks.",
    "ref": ""
+  },
+  {
+   "id": "J2451",
+   "at": "2026-12-04T11:47:31+05:30",
+   "by": "send-track",
+   "kind": "issue",
+   "title": "lead list --stage qualified crashes on leads with empty pay",
+   "detail": "4 Dec: 'lead list --stage qualified' raises KeyError 'fit' (outreach/cli.py line 58) because L2345 and L2346 (added by hand 2 Dec) have pay = {}. Worked around by reading data/leads.json read-only. --needs-draft was not affected.",
+   "ref": "I0148"
   }
  ]
 }

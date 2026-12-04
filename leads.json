@@ -12865,9 +12865,21 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Jeevesh Jain: jeevesh.jain@composio.dev (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:43:45+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Palash Kala: palash.kala@composio.dev (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:43:45+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Jeevesh Jain: jeevesh.jain@composio.dev (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-03T10:54:16+05:30",
+   "updated_at": "2026-12-04T11:43:45+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "live",

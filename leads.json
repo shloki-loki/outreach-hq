@@ -328873,6 +328873,11 @@
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "research_attempt": {
+    "at": "2026-12-04T07:22:18+05:30",
+    "why": "could not open the posting: HTTP 429 for https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/4469752039",
+    "by": "research-worker"
    }
   },
   {

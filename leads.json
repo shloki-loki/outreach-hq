@@ -342683,15 +342683,15 @@
    "key": "mediassist|business analyst|bengaluru",
    "type": "job",
    "company": "Medi Assist",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "mediassist.in",
+   "company_url": "https://www.mediassist.in",
    "company_linkedin": "",
    "company_note": "AmbitionBox 3.4 (2201 reviews, via Naukri)",
    "title": "Business Analyst",
    "tier": "3 - APM / Analyst",
    "location": "Bengaluru",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "naukri",
    "source_id": "061126012573",
    "source_url": "https://www.naukri.com/job-listings-business-analyst-medi-assist-bengaluru-1-to-2-years-061126012573",
@@ -342722,8 +342722,8 @@
    },
    "score": {
     "rules": 64,
-    "research": null,
-    "total": 64,
+    "research": 42,
+    "total": 51,
     "reasons": [
      "3 - APM / Analyst role (+18)",
      "Bengaluru (+20)",
@@ -342733,15 +342733,56 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Business Analyst at Medi Assist (Bengaluru), asks 1-2 yrs exp; your InsuranceDekho product intern work [idekho] maps to API and insurtech workflows.",
+    "fit_notes": "Posting requires 1-2 years of experience as a BA/Product Analyst in healthtech, insurtech, or TPA domains, writing PRDs, user stories, API specifications, and performing SQL analysis. MBA is preferred. Shlok's technical product internship at InsuranceDekho [idekho] covers Flask REST API development and workflow automation in insurtech, backed by SQL proficiency [ranks]. However, his full-time experience is in S&OP/operations rather than full-time BA product management.",
+    "pay_notes": "Pay is not stated in the job posting and no salary data for Medi Assist is present in the evidence. TPA analyst roles at 1-2 years YOE typically fall significantly short of Rs 24.5 LPA fixed.",
+    "culture_notes": "AmbitionBox rating of 3.4/5 from 2,201 reviews indicates mediocre employee feedback.",
+    "hook": "Medi Assist recently integrated UIDAI Aadhaar Offline Verification into its health benefits platform to streamline paperless onboarding.",
+    "hook_source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWVfTUgzNFhVWU52MlpwdENCNHlVNDluS0F2S0JhUGhNX0hqTkI0cTN3UVlNNDVqODZQRVpkQkNtLWFpbGhxRVhqSlFqY0E4NWh2X0NwLWhwUnM4cEdLMUZWbEdTVmNZRElkU3lOaHhVdi1Tci16a3IxYy1yZV9nLUFvOXpPMGpCM1RHWFdGY2xpbVk0Y1F6S3I4RTZHeXlxZmczZmFBcUJveHR0UnQ2SHNHZldCckZ6Y24zQWhfajRxNEFJd2IzV3JxX1BkZw?oc=5",
+    "researched_at": "2026-12-04T07:11:36+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Medi Assist integrates UIDAI Aadhaar Offline Verification into health benefits platform - Express Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWVfTUgzNFhVWU52MlpwdENCNHlVNDluS0F2S0JhUGhNX0hqTkI0cTN3UVlNNDVqODZQRVpkQkNtLWFpbGhxRVhqSlFqY0E4NWh2X0NwLWhwUnM4cEdLMUZWbEdTVmNZRElkU3lOaHhVdi1Tci16a3IxYy1yZV9nLUFvOXpPMGpCM1RHWFdGY2xpbVk0Y1F6S3I4RTZHeXlxZmczZmFBcUJveHR0UnQ2SHNHZldCckZ6Y24zQWhfajRxNEFJd2IzV3JxX1BkZw?oc=5"
+     },
+     {
+      "id": "S2",
+      "title": "Medi Assist: India's largest TPA and its retail claims problem - Value Research",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQW9OZmtsWXdwck96allIMGJzbzdTellRWmw3bHo2R0pwSnpiNEF2dHEyT1piMDRGcGNLLXhhamhjdE1pc0hiMWZnUkp1TE9ia3ZscEZYbW5ZakVZYk1CZE5naE1kU2Vldlh4X1JpeHk0MElKZzB4eGtSOXdyZ2JiWE1KV0xzeGx1QW4tYUhvcGdtMHNKMEF4MnZ5UU5LWkMyY2pYSjNaOTFpT2c?oc=5"
+     },
+     {
+      "id": "S3",
+      "title": "Medi Assist Q1 FY27 Revenue Rises 24.1% To Rs 236.5 Cr - BW Healthcare World",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcU9ydk4zSmFJYnRDanNzQnBhM3UxN1dtbG1BY1RIUllPdzNjWnoyQXBjT2VKSmVOUHh0NUdNdERzNXlYQkdrVmJ5SUh3M2Z1U1RoU2ZTei0wbTRGcVJqaFNkMjZPbWdzdXZPS2dSbVVWZHJlS3dIR1NaWkZOOXVISkxKcTRGZHVJRlB3OW13VmVwd0s3bjdWaWR0elh2OWZpVzU0Tw?oc=5"
+     },
+     {
+      "id": "S4",
+      "title": "Broker’s Call: Medi Assist Healthcare Services (Buy) - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU1qT0RHWDhPRGRsNmFaX0hmQ1RQZ2taVm50TTFmLXdXN3hpSlBkZE03SGdJTXROam4xcXB5WnoxU2lhQnRVVUpDM3RlT0pEOGZsU1lCQ1NTcGZzZ1Z2THhUQjdqdmZpX1pmTzJDS3lJSU5HTEpwV2E0dHowakFnQ0Zmb05McWU1aGF4TFZNTndHeU92anZPY1NXX1BVRnUtMi1nY3p6empEMzZTWVVLYTlRc9IBugFBVV95cUxOcmtfRGoxbVdCcFlSQnlwUVRyRkliMkRtc1g2aGJpT1dLVTI5d0JDY090djJ1Y1pCSmNna0xMTnpKZzdMeHR3dnMwZk03c21COTUyNzdGWW51cU95RHRfM00zWWRjMURuZ2JMTk85T3J6V2pjRW84dmtUYVJaRGZycjJkeWJLZHIwTEs4ZUJqdFBKZE9VVmlSVjdTWVVhdjdMT2VTVVphNnRpLW9OcFB4MWtjMzdVcVFWV3c?oc=5"
+     },
+     {
+      "id": "S5",
+      "title": "Medi Assist names Gaurav Bhatnagar as chief TPA officer - Medical Buyer",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM00xQ2QzbGV5OHhDemMydUc2RGNOVm83Q0xNZFp2X2pqbUtKUVdMY3FyYnRheHE2Y3BwQXlibjVIV3NZdUwyYzF4RHRHOHlrOE5rV3MtbHBiTWI3TFpZbW1wbGdkdVNmdXZ4aW03MkdJZVhsTkdsOHZfOHFQQlJ3REo1VlVFUFdLS09j?oc=5"
+     },
+     {
+      "id": "S6",
+      "title": "Medi Assist post ₹478 in H1 FY27, ebitda climbs 19% - ETHealthworld.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGZvRWkxMXVyalVMY0d3SXRGbWxxQVZxZUoxMWUzUW1jOWlIYjB0R3dMaDVFUHBzUzZILUdNNUdfTGQ5X3JRRHZSNlNtRFB6WkFZN0pCVFV2SVUyZGdSR18tY080MjliTDZ1enlaajZLb2dPRmV2em5yVWZLUFQ0YjkwcTh4WDRCbWw3eTVpd1Z3UHU3UW9IMXNReDBVM3NxMGszbWZNWFNtV1ZrQy1kTUNYbkswMjdV0gG-AUFVX3lxTE1jdGZqb21LVVZTMVNxcUlpbW1pSXYxazVieHZMeU8xcWVYa3dyZGZxYmJzVGpMSWd4YXNHLUZaX01pbm9NTXc4cGljMUZ2S1RSVkw3c2hac25OdF8tanhvc1hCd0ZiNjRlamlTcVBPTk9hTmhpeTNKMWx0a29xOXo1YXo4VV9tU2M5cXQxczdldjRfRk1iZllicnhDUFJIcG0wd2NWbU5JR3drRHdOcVRXajNtaGxneGNjWVlkU0E?oc=5"
+     }
+    ],
+    "matched_facts": [
+     "idekho",
+     "ranks"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -342765,14 +342806,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "naukri: rule score 64"
+    },
+    {
+     "at": "2026-12-04T07:11:36+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 51: rejected (score 51 is under 60)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:11:36+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "live",
     "why": ""
-   }
+   },
+   "reject_reason": "score 51 is under 60"
   },
   {
    "id": "L2505",

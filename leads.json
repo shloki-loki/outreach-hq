@@ -328991,7 +328991,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4495179082",
    "source_url": "https://in.linkedin.com/jobs/view/supply-chain-manager-d2c-electronics-at-good-theory-4495179082",
@@ -329007,7 +329007,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Good Theory is a VC-backed beauty-tech startup focused on building India’s next category-defining beauty-tech brand. The company operates at the intersection of beauty, science, wellness, and technology to deliver next-generation at-home beauty solutions for Indian consumers. As beauty-tech becomes one of the fastest-growing segments of the global beauty industry, Good Theory aims to establish a homegrown leader combining cutting-edge technology, dermatological expertise, and thoughtful product innovation. The team is committed to shaping the category, setting new standards of trust and efficacy, and redefining how people in India experience beauty and self-care.\n Role Description The Supply Chain Manager will oversee end-to-end supply chain operations for Good Theory’s direct-to-consumer electronics products, ensuring reliable product availability and high service levels. This full-time, on-site role based in Bengaluru includes responsibilities such as demand forecasting, inventory planning, and coordinating production and procurement to support launch timelines and ongoing sales. The role involves managing relationships with suppliers, manufacturers, and logistics partners, monitoring lead times and costs, and resolving supply disruptions proactively. The Supply Chain Manager will track key performance metrics, analyze data to improve efficiency, and implement process improvements across warehousing, fulfillment, and reverse logistics. Collaboration with product, finance, and customer experience teams is essential to align supply chain decisions with business goals, quality standards, and customer expectations.\n Qualifications \n Candidates should possess strong demand planning and analytical skills to forecast requirements, interpret data, and support decision-making.\n Candidates should possess supply management and procurement skills to manage vendors, negotiate contracts, and secure reliable sourcing.\n Candidates should possess hands-on experience in inventory management to maintain optimal stock levels, reduce stockouts, and minimize excess inventory.\n Candidates should possess knowledge of D2C operations, including e-commerce fulfillment, last-mile logistics, and returns management.\n Proven experience managing supply chains for consumer electronics or hardware products, preferably in a fast-paced startup or D2C environment.\n Comfort with using ERP systems, planning tools, and spreadsheets; ability to build and track supply chain KPIs and dashboards.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Retail Health and Personal Care Products",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -329022,8 +329022,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 40,
+    "total": 48,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -329033,15 +329033,28 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
-    "hook": "",
-    "hook_source": "",
-    "researched_at": null
+    "done": true,
+    "headline": "Supply Chain Manager at Good Theory (beauty-tech startup), asks unstated yrs; your S&OP, inventory and fulfilment work at Ola Electric fits well.",
+    "fit_notes": "The posting asks for demand planning, inventory management, vendor management/procurement, and logistics/fulfillment for D2C electronics/hardware products. Does not mandate an MBA or consulting experience. No explicit minimum years of experience stated. Shlok's background in S&OP production planning [sop], end-to-end finished goods inventory and fulfilment operations [ceo-coo], MSL inventory buffers [msl], and O2D logistics optimization [o2d] at Ola Electric provides strong direct alignment.",
+    "pay_notes": "No pay details provided in the job description or found in public sources for this company.",
+    "culture_notes": "Early/VC-backed beauty-tech startup based in Bengaluru. No third-party employee reviews or ratings found.",
+    "hook": "Good Theory is building India's next category-defining beauty-tech brand at the intersection of beauty, science, wellness, and technology.",
+    "hook_source": "https://in.linkedin.com/jobs/view/supply-chain-manager-d2c-electronics-at-good-theory-4495179082",
+    "researched_at": "2026-12-04T07:23:32+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "ceo-coo",
+     "msl",
+     "o2d",
+     "mrp"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -329065,14 +329078,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:23:32+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 48: rejected (score 48 is under 60)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:23:32+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "score 48 is under 60"
   },
   {
    "id": "L2364",

@@ -328030,15 +328030,52 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 64: qualified"
+    },
+    {
+     "at": "2026-12-04T07:43:13+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 61 -> 61"
     }
    ],
-   "updated_at": "2026-12-04T07:15:59+05:30",
+   "updated_at": "2026-12-04T07:43:13+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "resume": {
+    "made_at": "2026-12-04T07:43:13+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 61,
+    "base_score": 61,
+    "missing": [
+     "ownership",
+     "ambiguity",
+     "messy problem",
+     "admissions training",
+     "priorities shift",
+     "learner outcomes",
+     "whereas",
+     "problems",
+     "change",
+     "you'll"
+    ],
+    "changes": 2,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says founder's office",
+     "Ola: reworded \"Worked with COO and CEO on...\", new words: closely",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: left out SAP Ariba, SQL, Tableau, Notion",
+     "Skills, Tech and AI: added AI Agents, Workflow Automation, Data Analysis; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2352.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
+   }
   },
   {
    "id": "L2353",

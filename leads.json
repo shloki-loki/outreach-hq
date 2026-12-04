@@ -330010,7 +330010,7 @@
    "key": "highpoints|program manager|bengaluru",
    "type": "job",
    "company": "HighPoints Technologies India (P) Ltd",
-   "company_domain": "",
+   "company_domain": "highpointstech.com",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/highpointstechnologiesindiapltd",
    "company_note": "",
@@ -330018,7 +330018,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4496289060",
    "source_url": "https://in.linkedin.com/jobs/view/program-manager-at-highpoints-technologies-india-p-ltd-4496289060",
@@ -330034,7 +330034,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "Domain: Semiconductor / ASIC / SoC Development \n Key Skill Requirements: \n End-to-end ASIC/SoC development lifecycle experience \n Program/Project Management within semiconductor product development \n Risk management, change control, and milestone tracking \n Strong stakeholder management and cross-functional collaboration \n Experience with JIRA, Confluence, MS Project, or similar tools \n Python/Shell scripting and automation capabilities. \n Ability to lead and coordinate AI initiatives across ASIC/SoC development programs\nSeniority level Mid-Senior level | Employment type Full-time | Industries Staffing and Recruiting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -330049,8 +330049,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 15,
+    "total": 33,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -330060,15 +330060,28 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Program Manager for Semiconductor/ASIC development at HighPoints Technologies, but asks end-to-end ASIC/SoC lifecycle experience you do not have.",
+    "fit_notes": "The posting asks for \"End-to-end ASIC/SoC development lifecycle experience\", \"Program/Project Management within semiconductor product development\", and \"Python/Shell scripting and automation capabilities\". While he has Python skills and program management experience at Ola Electric (e.g., [cell], [sop]), the core profession requires domain-specific semiconductor/ASIC development experience which he lacks.",
+    "pay_notes": "Pay is not stated in the posting, and no pay evidence was found.",
+    "culture_notes": "Headcount, ratings, funding stage, and culture flags were not found in the provided evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-04T07:31:13+05:30",
+    "by": "research-worker",
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Climber is First to Summit All 35 Country Highpoints of the Americas - Gripped Climbing Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQWpySDJteU5YQlRBSjhEMmxibVJBMTdPZVFjdi16UEJJb3dOd2VYSnFWN1c0UERQSWdQQ3QtLXE1UGRZYVZBUThWU1ZfbUNGZnBpNHZ5cEJnN2xnWHFwUXRsMmJOZF9NRFYxalJoc1NnRUxfQUF0WTZ4cWpNcXBSeVNZTjR6SW5PMmM5MXJ6blphRWtOeDRHV053?oc=5"
+     }
+    ],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "fetched (website + Google News; no web search)"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -330092,14 +330105,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:31:13+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 33: rejected (The core of the job is semiconductor ASIC/SoC technical development and engineering program management, which is outside his generalist strategy, operations, and product background.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:31:13+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The core of the job is semiconductor ASIC/SoC technical development and engineering program management, which is outside his generalist strategy, operations, and product background."
   },
   {
    "id": "L2372",

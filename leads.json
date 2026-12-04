@@ -334023,7 +334023,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4495158716",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-savvy-intern-4495158716",
@@ -334039,7 +334039,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "Company Description Savvy Intern is dedicated to bridging the gap between academic learning and industry needs through online, skill-based internships. The organization focuses on empowering students with practical knowledge, hands-on project experience, and real-world exposure. Programs are designed around emerging technologies and key business domains, helping learners become job-ready. Savvy Intern collaborates with industry professionals and partners to create meaningful, outcome-driven learning experiences for participants.\n Role Description The Business Development Manager role is a full-time, on-site position based in Bengaluru. This role involves identifying and pursuing new partnership opportunities with universities, training institutes, and industry organizations, as well as nurturing existing relationships to grow the internship ecosystem. The Business Development Manager will conduct market research, develop outreach strategies, prepare proposals, and negotiate agreements to expand Savvy Intern’s reach. Day-to-day responsibilities include meeting prospective clients, managing a sales pipeline, coordinating with internal teams to align offerings with market needs, and tracking performance metrics. The role also requires representing Savvy Intern at events, presentations, and meetings to promote its programs and build brand awareness.\n Qualifications \n Strong business development, sales, and relationship management skills, with the ability to build and maintain long-term partnerships.\n Experience in market research, lead generation, and pipeline management to support strategic growth initiatives.\n Excellent communication, presentation, and negotiation skills to engage stakeholders in academic and industry settings.\n Proven ability to plan and execute outreach campaigns, proposals, and business pitches in the education or training sector (preferred).\n Bachelor’s degree in Business, Marketing, Management, or a related field; an advanced degree is an advantage.\n Strong organizational and time-management skills, with the ability to work independently and collaborate within cross-functional teams.\n Comfort with productivity and CRM tools, data-driven decision-making, and reporting on key performance indicators.\n Prior experience in edtech, higher education partnerships, or internships/career services will be considered a plus.\nSeniority level Mid-Senior level | Employment type Full-time | Industries Education",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -334054,8 +334054,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -334065,15 +334065,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Savvy Intern in Bengaluru, but the role focuses on university partnerships and sales rather than strategy.",
+    "fit_notes": "The posting asks for 'Strong business development, sales, and relationship management skills' and to 'manage a sales pipeline'. While he has general execution and program management experience [alcheringa, sop], this role's core is sales and partnerships in the education sector rather than Strategy & Operations, Product, or BizOps. No pay is stated.",
+    "pay_notes": "Pay not stated in the posting; no evidence found.",
+    "culture_notes": "Company description indicates Savvy Intern is dedicated to bridging the gap between academic learning and industry needs through online, skill-based internships. No employee reviews or ratings found.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-04T07:35:49+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -334097,14 +334104,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:35:49+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The core of the job is sales quota-driven business development in the edtech/internship space, and pay is unstated with no evidence to meet the Rs 24.5 LPA floor.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:35:49+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The core of the job is sales quota-driven business development in the edtech/internship space, and pay is unstated with no evidence to meet the Rs 24.5 LPA floor."
   },
   {
    "id": "L2411",

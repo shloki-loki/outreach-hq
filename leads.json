@@ -28487,9 +28487,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Nisha Tandon (recruiter, LinkedIn search)"
+    },
+    {
+     "at": "2026-12-04T07:45:42+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 60 -> 70"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-12-04T07:45:42+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
@@ -28509,6 +28515,41 @@
     "job_url": "https://www.linkedin.com/jobs/view/4489093771/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-04T07:45:41+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 70,
+    "base_score": 60,
+    "missing": [
+     "requirements gathering",
+     "communication",
+     "problem solving",
+     "ownership",
+     "financial services",
+     "multi-product platform",
+     "millions",
+     "craft",
+     "user"
+    ],
+    "changes": 3,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says strategy, product strategy",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Ola: reworded \"Led a pan-India inventory rebalancing, redistributing...\", new words: analysing, data",
+     "Ola: \"Owned S&OP production planning, managing ₹200...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Cross-functional Collaboration; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, Tableau, PowerPoint, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0182.pdf",
+    "notes": [
+     "ola-7: kept the original (adds a tool the original does not use: sql)"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

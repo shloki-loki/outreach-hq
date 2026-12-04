@@ -333904,15 +333904,15 @@
    "key": "sunrise|business development manager|bengaluru",
    "type": "job",
    "company": "Sunrise Systems, Inc.",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "sunrisesys.com",
+   "company_url": "https://www.sunrisesys.com",
    "company_linkedin": "https://www.linkedin.com/company/sunrise-systems-inc",
    "company_note": "",
    "title": "Business Development Manager (BDM- US Staffing)",
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4497606774",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-bdm-us-staffing-at-sunrise-systems-inc-4497606774",
@@ -333928,7 +333928,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "Hi\n We are Hiring Business Development Manager (BDM- US Staffing) at Sunrise Biztech Systems Inc \n Location: Manyata Tech Park - Bangalore, KA (Onsite) \n Shift Timings: 6 PM to 3 AM (Sat & Sun fixed off)\n Share your CV at raghunandan.d@sunrisesys.com OR 6364863600 \n Key Responsibilities \n Identify and secure new enterprise and mid-market business opportunities across diverse industries in North America.\n Cultivate strong executive relationships with Procurement, HR, Talent Acquisition, and MSP/VMS stakeholders.\n Mentor a team of Business Development professionals to optimize pipeline growth and prospecting.\n Generate qualified meetings through account research, market intelligence, and multi-channel outreach.\n Position specialized staffing and workforce solutions tailored to specific client hiring landscapes.\n Partner with internal recruiting and delivery teams to ensure seamless client onboarding.\n Qualifications \n Possess 5 to 10 years of business development experience in staffing, MSP, or RPO environments.\n Track record of securing new business through strategic prospecting and consultative sales.\n Skilled at engaging and presenting to senior Procurement, HR, and Talent Acquisition leaders.\n Proven ability to manage, coach, and cultivate high-performing Business Development teams.\n Expert user of CRM and prospecting tools like Salesforce, LinkedIn Sales Navigator, and ZoomInfo.\n Highly organized professional capable of managing complex, multi-stakeholder sales cycles independently.\n Perks and Benefits: \n #Competitive Compensation #Multiple Level Incentives\n #Rewards & Bonus\n #Free Transport (Pickup & Drop)\n #Free Food (Snacks & Dinner)\n #Health Insurance & Accidental Insurance\n Sunrise Biztech Systems - A trusted name among Fortune 500 Companies and Government agencies across the United States of America.\n Be part of an awesome company certified by Great Place to Work (6 consecutive times 2021-2026). Be incredibly successful in your work and continue to learn the latest recruitment skills and technology tools\n Thanks & Regards,\n Raghunandan.DP\n Lead-Talent Acquisition Group \n Sunrise Biztech Systems \n H2Block |Mountain Ash | 6th Floor | Outer Ring Road |\n Manyata Embassy Business Tech Park |Bangalore - 560045, India\n Contact #: 080-67437819 OR 6364863600\n LinkedIN : http://www.linkedin.com/in/raghunandandabolepandurangarao \n Email: raghunandan.D@sunrisesys.com\nSeniority level Mid-Senior level | Employment type Full-time | Industries IT Services and IT Consulting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -333943,8 +333943,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -333954,15 +333954,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Sunrise Systems, asks 5-10 yrs in US staffing; your experience is 1.3 yrs with no sales team management.",
+    "fit_notes": "The posting asks for '5 to 10 years of business development experience in staffing, MSP, or RPO environments' and requires you to 'Mentor a team of Business Development professionals'. Shlok has about 1.3 years of experience and no people management of a full-time team.",
+    "pay_notes": "Pay not stated in the posting; lists 'Competitive Compensation' and 'Multiple Level Incentives' without specific figures.",
+    "culture_notes": "Certified by Great Place to Work (6 consecutive times 2021-2026) per the posting text.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-04T07:35:34+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -333986,14 +333993,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:35:34+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The posting requires 5 to 10 years of business development experience in staffing, MSP, or RPO environments, and involves people management of a team of Business Development professionals, which exceeds his experience and profile.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:35:34+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting requires 5 to 10 years of business development experience in staffing, MSP, or RPO environments, and involves people management of a team of Business Development professionals, which exceeds his experience and profile."
   },
   {
    "id": "L2410",

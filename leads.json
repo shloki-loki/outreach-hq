@@ -334268,15 +334268,15 @@
    "key": "embitel|business development manager|bengaluru",
    "type": "job",
    "company": "Embitel Technologies",
-   "company_domain": "",
-   "company_url": "",
+   "company_domain": "embitel.com",
+   "company_url": "https://www.embitel.com",
    "company_linkedin": "https://in.linkedin.com/company/embitel-technologies-india",
    "company_note": "",
    "title": "Business Development Manager",
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4495960955",
    "source_url": "https://in.linkedin.com/jobs/view/business-development-manager-at-embitel-technologies-4495960955",
@@ -334292,7 +334292,7 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "JOB DESCRIPTION \n Experience Range: 10 – 15 Years\n Location: Whitefield, Bangalore\n Job Summary :\n An Entrepreneurial driven person with 10+ years of experience in dealing with India/US/European Geography and handling Tier 1/Tier 2 suppliers of automotive industry.\n Should have a strong sales acumen, leadership, negotiation and analytical skills.\n Should have worked on all aspects of the sales cycle right from sales planning, lead generation, client acquisition, revenue optimization from existing clients & leading the sales team.\n Should have experience of selling services and solution in the engineering services domain, understanding of product development lifecycle for automotive embedded electronics is plus.\n What Role & Responsibility to Expect :\n To catalyze the business development in India/US region, by identifying the prospective clients for the Organization in technology companies.\n Study various verticals, identify potential customers and generate leads.\n Lead the sales team for overall unit growth\n Carry out marketing research, do sales forecasting, promotional planning and brand promotion.\n Track against targets and budget.\n Meet the profitability, revenue goals and provide customer satisfaction.\n Send regular updates to the management and actively participate in the decision-making process.\n Assist in marketing and pre-sales activities.\nSeniority level Not Applicable | Employment type Full-time | Industries IT Services and IT Consulting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
@@ -334307,8 +334307,8 @@
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 25,
+    "total": 39,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -334318,15 +334318,22 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Business Development Manager at Embitel Technologies, asks 10-15 yrs; your 1.3 years does not meet the minimum requirement.",
+    "fit_notes": "The posting asks for \"10 – 15 Years\" of experience in dealing with automotive tier 1/2 suppliers and leading a sales team. Shlok has about 1.3 years of experience and lacks senior sales leadership experience.",
+    "pay_notes": "Pay not stated in the posting.",
+    "culture_notes": "No company website or reviews found in the search evidence.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-04T07:36:25+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -334350,14 +334357,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:36:25+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 39: rejected (The role requires 10 to 15 years of experience, which far exceeds Shlok's 1.3 years and violates his maximum 3-year rule.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:36:25+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The role requires 10 to 15 years of experience, which far exceeds Shlok's 1.3 years and violates his maximum 3-year rule."
   },
   {
    "id": "L2413",

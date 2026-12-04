@@ -329493,7 +329493,7 @@
    "key": "unisoninternationalconsulting|planning manager|bengaluru",
    "type": "job",
    "company": "UNISON INTERNATIONAL CONSULTING (The Recruitment Company)",
-   "company_domain": "",
+   "company_domain": "unisoninternational.net",
    "company_url": "",
    "company_linkedin": "https://in.linkedin.com/company/unison-international-consulting-pvt.-ltd",
    "company_note": "",
@@ -329501,7 +329501,7 @@
    "tier": "2 - Product / Program / BD",
    "location": "Bengaluru, Karnataka, India",
    "location_bucket": "bengaluru",
-   "work_mode": "",
+   "work_mode": "onsite",
    "source": "linkedin",
    "source_id": "4496604989",
    "source_url": "https://in.linkedin.com/jobs/view/planning-manager-at-unison-international-consulting-the-recruitment-company-4496604989",
@@ -329517,23 +329517,23 @@
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
    "open": true,
-   "jd": "",
+   "jd": "📢 We're Hiring | Planning Manager – Footwear Brand \n We are looking for an experienced Planning Manager to join a leading footwear brand.\n 📍 Location: Bangalore\n 💰 CTC: Up to ₹25 LPA\n ⏳ Experience: 4+ Years\n Key Requirements: \n Strong experience in Merchandise Planning and OTB (Open-to-Buy).\n Expertise in inventory planning, demand forecasting and stock management.\n Experience in retail or footwear brands is preferred.\n Strong analytical and commercial understanding.\n Interested candidates can share their updated CVs at:\n 📩 Akshay Solanki \n akshay.solanki@unisoninternational.net\n Feel free to share this opportunity with relevant professionals in your network.\n #Hiring #PlanningManager #FootwearIndustry #MerchandisePlanning #OTB\nSeniority level Mid-Senior level | Employment type Full-time | Industries Staffing and Recruiting",
    "exp_min": null,
    "exp_max": null,
    "exp_text": "",
    "stretch": false,
    "pay": {
-    "stated": null,
+    "stated": "Up to ₹25 LPA",
     "min_lpa": null,
-    "max_lpa": null,
-    "basis": "unknown",
-    "source": "",
-    "fit": "Unknown"
+    "max_lpa": 25.0,
+    "basis": "stated",
+    "source": "posting",
+    "fit": "In range (stated)"
    },
    "score": {
     "rules": 59,
-    "research": null,
-    "total": 59,
+    "research": 35,
+    "total": 45,
     "reasons": [
      "2 - Product / Program / BD role (+28)",
      "Bengaluru (+20)",
@@ -329543,15 +329543,27 @@
     ]
    },
    "research": {
-    "done": false,
-    "fit_notes": "",
-    "pay_notes": "",
-    "culture_notes": "",
+    "done": true,
+    "headline": "Planning Manager at a footwear brand asks 4+ yrs exp and merchandise/OTB planning; exceeds your 3-yr exp limit.",
+    "fit_notes": "The job requires 4+ years of experience in Merchandise Planning and Open-to-Buy (OTB) for retail/footwear brands. While Shlok's S&OP planning [sop], SAP MRP implementation [mrp], and pan-India inventory rebalancing [rebalance] closely match inventory planning, the 4-year minimum requirement triggers an automatic reject.",
+    "pay_notes": "Posting lists CTC as 'Up to ₹25 LPA'. It is unclear how much is fixed vs variable.",
+    "culture_notes": "Posted by Unison International Consulting (recruiting firm) on behalf of an unnamed footwear brand; end-company culture cannot be evaluated.",
     "hook": "",
     "hook_source": "",
-    "researched_at": null
+    "researched_at": "2026-12-04T07:27:22+05:30",
+    "by": "research-worker",
+    "sources": [],
+    "matched_facts": [
+     "sop",
+     "mrp",
+     "rebalance",
+     "msl"
+    ],
+    "review": "pending",
+    "model": "gemini-3.8-flash",
+    "evidence_model": "gemini-2.5-flash"
    },
-   "stage": "new",
+   "stage": "rejected",
    "outcome": null,
    "applied_at": null,
    "apply": {
@@ -329575,14 +329587,21 @@
      "actor": "lead-scout",
      "event": "found",
      "detail": "linkedin: rule score 59"
+    },
+    {
+     "at": "2026-12-04T07:27:22+05:30",
+     "actor": "research-worker",
+     "event": "researched",
+     "detail": "score 45: rejected (The posting requires a minimum of 4 years of experience, exceeding Shlok's 3-year limit.)"
     }
    ],
-   "updated_at": "2026-12-03T05:13:03+05:30",
+   "updated_at": "2026-12-04T07:27:22+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
-   }
+   },
+   "reject_reason": "The posting requires a minimum of 4 years of experience, exceeding Shlok's 3-year limit."
   },
   {
    "id": "L2368",

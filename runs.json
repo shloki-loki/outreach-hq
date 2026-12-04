@@ -1,18 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T15:14:41+05:30",
-   "agent": "resume-tailor",
-   "ok": false,
-   "summary": "tailored 13 resumes; 1 without a readable posting; 1 failed",
-   "stats": {
-    "tailored": 13,
-    "no_posting": 1,
-    "failed": 1,
-    "out_of_quota": 0
-   }
-  },
-  {
    "at": "2026-11-30T15:14:43+05:30",
    "agent": "people-finder",
    "ok": true,
@@ -3697,6 +3685,13 @@
     "settled": 0,
     "followups_due": 156
    }
+  },
+  {
+   "at": "2026-12-04T09:16:48+05:30",
+   "agent": "follow-up/digest",
+   "ok": true,
+   "summary": "Outreach HQ 04 Dec: 41 to approve, 156 follow-ups due",
+   "stats": {}
   }
  ]
 }

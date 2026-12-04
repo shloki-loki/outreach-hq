@@ -22040,6 +22040,15 @@
    "title": "Ran",
    "detail": "0 replies, 0 bounces, 156 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2450",
+   "at": "2026-12-04T11:40:42+05:30",
+   "by": "claude",
+   "kind": "update",
+   "title": "All Outreach HQ schedules paused at Shlok's request",
+   "detail": "Shlok, 4 Dec: pause all schedules. Off: GitHub workflows Track and send, Morning digest, Founder emails, Live check, Research and write, Lead scout, Supervisor checks (gh workflow disable); the Mac sender (launchctl disable + bootout com.shlok.outreach-hq.sender, stays off after a restart); Claude scheduled tasks outreach-lead-scout, outreach-follow-up, outreach-send-track, outreach-supervisor. Left on: Tests (runs on pull requests only), Mail test (manual only). Nothing is approved and waiting. Last sends: 6 follow-ups on 3 Dec. To resume: gh workflow enable <name>, launchctl enable + bootstrap the plist, re-enable the scheduled tasks.",
+   "ref": ""
   }
  ]
 }

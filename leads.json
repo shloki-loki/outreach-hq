@@ -326323,14 +326323,54 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 63: qualified"
+    },
+    {
+     "at": "2026-12-04T07:44:54+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 59 -> 67"
     }
    ],
-   "updated_at": "2026-12-02T04:49:17+05:30",
+   "updated_at": "2026-12-04T07:44:54+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-12-04T07:44:53+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 67,
+    "base_score": 59,
+    "missing": [
+     "product analytics",
+     "requirements gathering",
+     "market research",
+     "automation",
+     "figma",
+     "amplitude",
+     "communication",
+     "ownership",
+     "analytical",
+     "global enterprises"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added JIRA, Dashboards; left out SAP Ariba, SQL, Tableau, PowerPoint, Notion",
+     "New skill you confirmed: JIRA (the JD asks for it)",
+     "Skills, Tech and AI: added AI Agents, Data Analysis, Experimentation; left out TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy, jira"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2338.pdf",
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

@@ -299622,6 +299622,11 @@
      "at": "2026-12-03T10:53:17+05:30",
      "by": "send-track",
      "text": "Not drafted 3 Dec: address is still a guess, no verifier quota left, score under 80. Needs a verified address."
+    },
+    {
+     "at": "2026-12-04T11:47:13+05:30",
+     "by": "send-track",
+     "text": "Not drafted 4 Dec: recheck found kartik.nawal@joinfrnd.com invalid; kartik@ is only a guess (no verifier quota left) and score is under 80. Needs a verified address."
     }
    ],
    "timeline": [
@@ -299704,7 +299709,7 @@
      "detail": "Kartik Nawal: kartik@joinfrnd.com (guess, 35)"
     }
    ],
-   "updated_at": "2026-12-04T11:42:10+05:30",
+   "updated_at": "2026-12-04T11:47:13+05:30",
    "reject_reason": null,
    "people_searched_at": "2026-11-26T03:46:52+05:30",
    "live_check": {

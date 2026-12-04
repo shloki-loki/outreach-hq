@@ -317630,9 +317630,15 @@
      "actor": "people-finder",
      "event": "people",
      "detail": "0 people found on LinkedIn"
+    },
+    {
+     "at": "2026-12-04T11:42:51+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Madhurima Sarkar: madhurima.sarkar@squareyards.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-04T07:46:30+05:30",
+   "updated_at": "2026-12-04T11:42:51+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",

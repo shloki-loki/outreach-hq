@@ -51665,9 +51665,15 @@
      "actor": "send-track",
      "event": "apply_kit",
      "detail": "application answers prepared"
+    },
+    {
+     "at": "2026-12-04T07:44:10+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 64 -> 69"
     }
    ],
-   "updated_at": "2026-12-03T10:54:55+05:30",
+   "updated_at": "2026-12-04T07:44:10+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
@@ -51692,7 +51698,42 @@
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
    },
-   "verified_at": "2026-11-27T13:52:18+05:30"
+   "verified_at": "2026-11-27T13:52:18+05:30",
+   "resume": {
+    "made_at": "2026-12-04T07:44:10+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 69,
+    "base_score": 64,
+    "missing": [
+     "requirements gathering",
+     "inventory management",
+     "machine learning",
+     "communication",
+     "problem solving",
+     "ownership",
+     "analytical",
+     "ambiguity",
+     "automotive retail",
+     "order management"
+    ],
+    "changes": 2,
+    "change_list": [
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: demand, forecasting",
+     "Ola: reworded \"Worked with COO and CEO on...\", now says stakeholder management",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Product Management, Product Strategy, Stakeholder Management; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, PowerPoint, Google Sheets, Notion",
+     "Skills, Tech and AI: added Generative AI, AI Agents, Workflow Automation; left out Python, TypeScript, React, Next.js, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product management, product strategy, automation"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0342.pdf",
+    "notes": [
+     "ola-1: kept the original (longer than the original (the page must stay one page))"
+    ],
+    "rules": "2026-11-30-no-headline"
+   }
   },
   {
    "id": "L0343",

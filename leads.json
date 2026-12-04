@@ -318526,6 +318526,11 @@
      "at": "2026-12-03T10:54:41+05:30",
      "by": "send-track",
      "text": "Not drafted 3 Dec: only catch-all addresses after recheck and score under 80. Needs a verified or published address."
+    },
+    {
+     "at": "2026-12-04T11:47:00+05:30",
+     "by": "send-track",
+     "text": "Not drafted 4 Dec: only catch-all addresses after recheck and score under 80. Needs a verified or published address."
     }
    ],
    "timeline": [
@@ -318608,7 +318613,7 @@
      "detail": "Vijay Kumar: vijay@credresolve.com (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-04T11:44:13+05:30",
+   "updated_at": "2026-12-04T11:47:00+05:30",
    "research_attempt": {
     "at": "2026-11-28T22:36:30+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",

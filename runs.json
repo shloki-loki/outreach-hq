@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T20:05:28+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-30T20:13:10+05:30",
    "agent": "supervisor",
    "ok": true,
@@ -3668,6 +3655,13 @@
    "agent": "send-track",
    "ok": true,
    "summary": "0 emails drafted, 0 referral notes (no qualified lead has a matched connection), 0 application kits (no form questions visible without login on those checked); 12 leads skipped (11 guess or catch-all address under score 80, L2191 contact already has waiting draft M1612). 41 drafts wait on Approvals (12 cold, 29 follow-ups). First emails and templates stay paused.",
+   "stats": {}
+  },
+  {
+   "at": "2026-12-04T11:48:37+05:30",
+   "agent": "follow-up",
+   "ok": true,
+   "summary": "0 follow-ups drafted (no new safe first follow-ups; 25 from 3 Dec still await approval), 133 second follow-ups held per follow-up.md, 5 first follow-ups skipped for doubtful address, 20 replied leads checked (no new replies since 3 Dec run, all have notes), 0 new bounces",
    "stats": {}
   }
  ]

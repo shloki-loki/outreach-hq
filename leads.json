@@ -225385,9 +225385,27 @@
      "actor": "email-finder",
      "event": "email_found",
      "detail": "Ankita Ghosh: ankita.ghosh@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:42:41+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Gaurav Agarwal: gaurav@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:42:41+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Kriti Panwar: kriti.panwar@nathabit.in (catch-all, 55)"
+    },
+    {
+     "at": "2026-12-04T11:42:41+05:30",
+     "actor": "email-finder",
+     "event": "email_found",
+     "detail": "Ankita Ghosh: ankita.ghosh@nathabit.in (catch-all, 55)"
     }
    ],
-   "updated_at": "2026-12-03T10:54:34+05:30",
+   "updated_at": "2026-12-04T11:42:41+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",

@@ -337698,15 +337698,22 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 72: qualified"
+    },
+    {
+     "at": "2026-12-04T07:46:05+05:30",
+     "actor": "people-finder",
+     "event": "people",
+     "detail": "0 people found on LinkedIn"
     }
    ],
-   "updated_at": "2026-12-04T06:55:57+05:30",
+   "updated_at": "2026-12-04T07:46:05+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
    },
-   "reject_reason": null
+   "reject_reason": null,
+   "people_searched_at": "2026-12-04T07:46:05+05:30"
   },
   {
    "id": "L2442",

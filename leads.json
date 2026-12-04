@@ -54502,9 +54502,15 @@
      "actor": "people-finder",
      "event": "contact_added",
      "detail": "Shubham Shah (team_lead, LinkedIn search)"
+    },
+    {
+     "at": "2026-12-04T07:42:57+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 47 -> 56"
     }
    ],
-   "updated_at": "2026-11-23T20:23:06+05:30",
+   "updated_at": "2026-12-04T07:42:57+05:30",
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
@@ -54529,6 +54535,42 @@
     "job_url": "https://www.linkedin.com/jobs/view/4489319669/",
     "template": "inmail-v1",
     "at": "2026-11-29T20:44:21+05:30"
+   },
+   "resume": {
+    "made_at": "2026-12-04T07:42:57+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 56,
+    "base_score": 47,
+    "missing": [
+     "financial modelling",
+     "pricing",
+     "problem solving",
+     "ownership",
+     "ambiguity",
+     "founders",
+     "launch",
+     "problems",
+     "turn",
+     "you'll"
+    ],
+    "changes": 4,
+    "change_list": [
+     "Ola: reworded \"Designed and deployed the Minimum Stock...\", now says product strategy",
+     "Ola: reworded \"Owned S&OP production planning, managing ₹200...\", new words: months, demand, forecasting.",
+     "Beltech: reworded \"Launched 2 new revenue streams beyond...\", now says go-to-market",
+     "Outreach: reworded \"Runs continuous A/B tests, giving each...\", now says a/b testing",
+     "Beltech: \"Launched 2 new revenue streams beyond...\" moved to the top",
+     "Sales: \"Devised and oversaw the Alcheringa Card...\" moved to the top",
+     "Skills, Strategy and Operations: added Program Management, Cross-functional Collaboration, Stakeholder Management; left out Production and Inventory planning, Working capital, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP ERP (MM, PP), SAP Ariba, Notion",
+     "Skills, Tech and AI: added Workflow Automation; left out React, Next.js, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: product strategy, automation"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L0364.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

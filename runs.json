@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T13:38:47+05:30",
-   "agent": "live-check",
-   "ok": true,
-   "summary": "1346 postings checked: 304 live, 9 moved to the Bin, 1779 could not be checked, 1 confirmed on the company's careers page",
-   "stats": {
-    "checked": 1346,
-    "live": 304,
-    "binned": 9,
-    "unknown": 1779,
-    "confirmed_on_careers_page": 1
-   }
-  },
-  {
    "at": "2026-11-30T13:45:49+05:30",
    "agent": "follow-up/track",
    "ok": true,
@@ -3692,6 +3679,18 @@
       "groq:openai/gpt-oss-120b"
      ]
     }
+   }
+  },
+  {
+   "at": "2026-12-04T07:46:00+05:30",
+   "agent": "resume-tailor",
+   "ok": false,
+   "summary": "tailored 12 resumes; 1 without a readable posting; 2 failed",
+   "stats": {
+    "tailored": 12,
+    "no_posting": 1,
+    "failed": 2,
+    "out_of_quota": 0
    }
   }
  ]

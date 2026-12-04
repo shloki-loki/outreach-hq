@@ -2071,6 +2071,20 @@
    "count": 1,
    "remedy": "",
    "resolved_at": null
+  },
+  {
+   "id": "I0149",
+   "key": "send-track:send-track 4 Dec: no email drafts and no application kits possible",
+   "agent": "send-track",
+   "severity": "warn",
+   "title": "send-track 4 Dec: no email drafts and no application kits possible",
+   "detail": "All 12 needs-draft leads are blocked: 11 on guess or catch-all addresses with score under 80, L2191 on a contact who already has draft M1612. No speculative leads in the queue. Application questions could not be listed for the leads checked: LinkedIn public pages show no form, L0245 Instahyre returned 403, L2314 LinkedIn and L0053 lnkd.in returned 429, the YC pages for L0273, L2251 and L0278 put Apply behind a login, and no exact title match was found on public Greenhouse, Lever, Ashby or SmartRecruiters boards for qualified leads. No kits invented. L2314 Otavo.ai (score 81) and L0245 Razorpay have no contact to write to.",
+   "status": "open",
+   "opened_at": "2026-12-04T11:47:34+05:30",
+   "last_seen": "2026-12-04T11:47:34+05:30",
+   "count": 1,
+   "remedy": "",
+   "resolved_at": null
   }
  ],
  "checked_at": "2026-11-12T15:57:46.254Z"

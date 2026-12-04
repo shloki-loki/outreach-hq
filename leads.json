@@ -319070,9 +319070,15 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 63: qualified"
+    },
+    {
+     "at": "2026-12-04T07:44:39+05:30",
+     "actor": "resume-tailor (gemini-3.5-flash-lite)",
+     "event": "resume tailored",
+     "detail": "ATS 68 -> 71"
     }
    ],
-   "updated_at": "2026-11-30T06:44:38+05:30",
+   "updated_at": "2026-12-04T07:44:39+05:30",
    "research_attempt": {
     "at": "2026-11-29T20:48:39+05:30",
     "why": "error: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
@@ -319083,6 +319089,36 @@
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "resume": {
+    "made_at": "2026-12-04T07:44:39+05:30",
+    "by": "resume-tailor (gemini-3.5-flash-lite)",
+    "base": "26882879e2",
+    "score": 71,
+    "base_score": 68,
+    "missing": [
+     "inventory management",
+     "p&l",
+     "communication",
+     "problem solving",
+     "ownership",
+     "ambiguity",
+     "dark store",
+     "store network",
+     "manpower productivity",
+     "store operations"
+    ],
+    "changes": 0,
+    "change_list": [
+     "Skills, Strategy and Operations: added Program Management, Stakeholder Management, Process Improvement; left out Production and Inventory planning, Working capital, GTM, Supply Chain Management",
+     "Skills, Business Tools: added Dashboards; left out SAP Ariba, SQL, Tableau, PowerPoint, Notion",
+     "Skills, Tech and AI: added Data Analysis, Workflow Automation; left out TypeScript, React, Next.js, LLM APIs, multi-agent workflows, GitHub Actions, Vercel",
+     "Keywords the ATS now finds: program management, process improvement"
+    ],
+    "pages": 1,
+    "pdf": "resumes/L2281.pdf",
+    "notes": [],
+    "rules": "2026-11-30-no-headline"
    }
   },
   {

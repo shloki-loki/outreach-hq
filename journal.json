@@ -21968,6 +21968,15 @@
    "title": "Ran",
    "detail": "Outreach HQ 04 Dec: 41 to approve, 156 follow-ups due",
    "ref": ""
+  },
+  {
+   "id": "J2442",
+   "at": "2026-12-04T10:00:26+05:30",
+   "by": "follow-up/track",
+   "kind": "failed",
+   "title": "Run failed",
+   "detail": "inbox scan failed: TimeoutError: The read operation timed out",
+   "ref": ""
   }
  ]
 }

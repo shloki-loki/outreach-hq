@@ -1,17 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T15:14:43+05:30",
-   "agent": "people-finder",
-   "ok": true,
-   "summary": "0 companies searched on LinkedIn, 0 people added; stopped: Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap",
-   "stats": {
-    "leads": 0,
-    "people_added": 0,
-    "skipped": "Apify spend this month is $5.00; one more run (up to $0.06) would pass the $3.50 cap"
-   }
-  },
-  {
    "at": "2026-11-30T15:17:29+05:30",
    "agent": "writer",
    "ok": true,
@@ -3691,6 +3680,13 @@
    "agent": "follow-up/digest",
    "ok": true,
    "summary": "Outreach HQ 04 Dec: 41 to approve, 156 follow-ups due",
+   "stats": {}
+  },
+  {
+   "at": "2026-12-04T10:00:26+05:30",
+   "agent": "follow-up/track",
+   "ok": false,
+   "summary": "inbox scan failed: TimeoutError: The read operation timed out",
    "stats": {}
   }
  ]

@@ -336690,6 +336690,11 @@
     "at": "2026-12-04T06:36:13+05:30",
     "state": "unknown",
     "why": "LinkedIn rate limit; skipped this run"
+   },
+   "research_attempt": {
+    "at": "2026-12-04T07:01:36+05:30",
+    "why": "error: Gemini unreachable: The read operation timed out",
+    "by": "research-worker"
    }
   },
   {

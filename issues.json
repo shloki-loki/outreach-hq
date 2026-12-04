@@ -2036,11 +2036,11 @@
    "agent": "follow-up",
    "severity": "error",
    "title": "Inbox scan failed",
-   "detail": "abort: socket error: [SSL: BAD_LENGTH] bad length (_ssl.c:2406)",
+   "detail": "TimeoutError: The read operation timed out",
    "status": "open",
    "opened_at": "2026-12-04T01:50:30+05:30",
-   "last_seen": "2026-12-04T02:46:26+05:30",
-   "count": 2,
+   "last_seen": "2026-12-04T05:42:16+05:30",
+   "count": 3,
    "remedy": "",
    "resolved_at": null
   }

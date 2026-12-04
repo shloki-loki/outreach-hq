@@ -21932,6 +21932,15 @@
    "title": "Ran",
    "detail": "0 cold emails, 0 follow-ups and 0 LinkedIn note sets drafted for approval; 0 dropped for failing checks; stopped early: free quota used for today on gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash (last: Gemini free quota used for today (gemini-3.5-flash) [limit 20: GenerateRequestsPerDayPerProjectPerModel-FreeTier])",
    "ref": ""
+  },
+  {
+   "id": "J2438",
+   "at": "2026-12-04T07:51:03+05:30",
+   "by": "claude",
+   "kind": "note",
+   "title": "Morning check 4 Dec: sending stays paused; Mac confirmed on new code",
+   "detail": "4 Dec 07:50 IST check. Nothing approved or sending, nothing created or sent since midnight (last send 3 Dec 08:14). The Mac ran every 20 minutes through the night (inbox scans 05:45-06:45) and queued no followup-v1 messages, which the old code would have done for the 64 threads pulled back on 3 Dec. So the Mac now runs main, where every template is off. No more safety checks scheduled.",
+   "ref": ""
   }
  ]
 }

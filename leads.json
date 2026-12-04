@@ -315652,16 +315652,23 @@
      "actor": "research-worker",
      "event": "researched",
      "detail": "score 69: qualified"
+    },
+    {
+     "at": "2026-12-04T07:46:24+05:30",
+     "actor": "people-finder",
+     "event": "people",
+     "detail": "0 people found on LinkedIn"
     }
    ],
-   "updated_at": "2026-12-03T03:44:49+05:30",
+   "updated_at": "2026-12-04T07:46:24+05:30",
    "reject_reason": null,
    "live_check": {
     "at": "2026-12-04T06:36:13+05:30",
     "state": "live",
     "why": ""
    },
-   "verified_at": "2026-12-04T06:36:13+05:30"
+   "verified_at": "2026-12-04T06:36:13+05:30",
+   "people_searched_at": "2026-12-04T07:46:24+05:30"
   },
   {
    "id": "L2255",

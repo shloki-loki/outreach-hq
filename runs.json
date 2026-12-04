@@ -1,19 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-30T12:05:26+05:30",
-   "agent": "follow-up/track",
-   "ok": true,
-   "summary": "0 replies, 0 bounces, 1 follow-ups due",
-   "stats": {
-    "replies": 0,
-    "auto_replies": 0,
-    "bounces": 0,
-    "settled": 0,
-    "followups_due": 1
-   }
-  },
-  {
    "at": "2026-11-30T12:23:20+05:30",
    "agent": "send-track/send",
    "ok": true,
@@ -3665,6 +3652,19 @@
     "bounces": 0,
     "settled": 0,
     "followups_due": 156
+   }
+  },
+  {
+   "at": "2026-12-04T06:36:17+05:30",
+   "agent": "live-check",
+   "ok": true,
+   "summary": "1363 postings checked: 318 live, 13 moved to the Bin, 1943 could not be checked, 1 confirmed on the company's careers page",
+   "stats": {
+    "checked": 1363,
+    "live": 318,
+    "binned": 13,
+    "unknown": 1943,
+    "confirmed_on_careers_page": 1
    }
   }
  ]
